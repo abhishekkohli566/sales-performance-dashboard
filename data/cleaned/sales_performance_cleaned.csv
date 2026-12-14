@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_ID,Segment,Region,City,Category,Product_Name,Unit_Price,Quantity,Discount_Pct,Sales_Amount,Profit,Payment_Mode,Is_Return,Year,Month,Month_Name
+ORD-10541,2026-03-21,CUST-1201,Corporate,North,Lucknow,Home & Kitchen,Electric Kettle,1299,2,5.0,2468.1,892.98,Debit Card,False,2026,3,2026-03
+ORD-10259,2025-02-06,CUST-1290,Corporate,North,Ghaziabad,Fashion,Denim Jacket,2499,2,10.0,4498.2,1332.06,Debit Card,False,2025,2,2025-02
+ORD-10043,2026-04-30,CUST-1319,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1266.75,Cash on Delivery,False,2026,4,2026-04
+ORD-11008,2026-05-18,CUST-1240,Corporate,West,Surat,Home & Kitchen,Mixer Grinder,3499,5,15.0,14870.75,2927.33,UPI,False,2026,5,2026-05
+ORD-10584,2025-06-19,CUST-1140,Consumer,North,Lucknow,Electronics,Wireless Earbuds,2499,3,15.0,6372.45,1450.17,Net Banking,False,2025,6,2025-06
+ORD-10310,2025-10-10,CUST-1299,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,1173.67,Net Banking,False,2025,10,2025-10
+ORD-10657,2026-05-28,CUST-1170,Consumer,East,Patna,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,2505.13,UPI,False,2026,5,2026-05
+ORD-10468,2026-08-31,CUST-1112,Corporate,West,Surat,Fashion,Denim Jacket,2499,1,0.0,2499.0,573.07,Credit Card,False,2026,8,2026-08
+ORD-10210,2025-02-22,CUST-1100,Small Business,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,3,0.0,5697.0,1763.71,Credit Card,False,2025,2,2025-02
+ORD-10155,2026-07-10,CUST-1091,Corporate,West,Mumbai,Office Supplies,Notebook Pack,499,4,10.0,1796.4,414.99,Net Banking,False,2026,7,2026-07
+ORD-10558,2025-05-31,CUST-1325,Small Business,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,2078.72,Net Banking,False,2025,5,2025-05
+ORD-10411,2025-04-16,CUST-1180,Small Business,South,Chennai,Electronics,USB-C Hub,1499,1,0.0,1499.0,497.71,Cash on Delivery,False,2025,4,2025-04
+ORD-11007,2025-08-13,CUST-1334,Consumer,South,Bengaluru,Electronics,Smart Watch,4999,1,5.0,4749.05,1186.06,UPI,False,2025,8,2025-08
+ORD-10493,2025-01-12,CUST-1123,Corporate,South,Bengaluru,Home & Kitchen,Air Fryer,6499,4,0.0,25996.0,9213.8,Cash on Delivery,False,2025,1,2025-01
+ORD-11067,2025-12-29,CUST-1322,Small Business,North,Delhi,Office Supplies,Notebook Pack,499,1,20.0,399.2,15.22,Debit Card,False,2025,12,2025-12
+ORD-10522,2026-10-26,CUST-1239,Small Business,East,Kolkata,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,656.87,Debit Card,False,2026,10,2026-10
+ORD-10543,2025-03-17,CUST-1217,Consumer,North,Jaipur,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,996.78,UPI,False,2025,3,2025-03
+ORD-10551,2025-03-10,CUST-1216,Consumer,North,Jaipur,Fashion,Denim Jacket,2499,1,15.0,2124.15,266.85,Net Banking,False,2025,3,2025-03
+ORD-10428,2026-09-30,CUST-1158,Consumer,West,Mumbai,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,289.99,Debit Card,False,2026,9,2026-09
+ORD-10422,2026-01-28,CUST-1094,Consumer,North,Ghaziabad,Electronics,Smart Watch,4999,2,10.0,8998.2,2568.76,Cash on Delivery,False,2026,1,2026-01
+ORD-10739,2026-11-05,CUST-1328,Consumer,West,Mumbai,Fashion,Cotton T-Shirt,799,1,0.0,799.0,257.74,Cash on Delivery,False,2026,11,2026-11
+ORD-10458,2025-10-16,CUST-1132,Consumer,West,Pune,Fashion,Running Shoes,2999,1,0.0,2999.0,1231.95,Credit Card,False,2025,10,2025-10
+ORD-11148,2026-03-11,CUST-1312,Corporate,South,Hyderabad,Electronics,USB-C Hub,1499,2,10.0,2698.2,447.91,Debit Card,False,2026,3,2026-03
+ORD-10423,2026-10-03,CUST-1319,Small Business,North,Lucknow,Electronics,Smart Watch,4999,2,5.0,9498.1,2749.27,Cash on Delivery,False,2026,10,2026-10
+ORD-10298,2025-02-02,CUST-1120,Corporate,North,Delhi,Electronics,USB-C Hub,1499,4,0.0,5996.0,1849.96,Credit Card,False,2025,2,2025-02
+ORD-11029,2026-03-17,CUST-1016,Small Business,West,Pune,Electronics,Mechanical Keyboard,3899,3,15.0,9942.45,2496.1,Net Banking,False,2026,3,2026-03
+ORD-10350,2026-07-24,CUST-1208,Corporate,North,Jaipur,Fashion,Backpack,1599,3,15.0,4077.45,837.22,UPI,False,2026,7,2026-07
+ORD-10652,2025-08-21,CUST-1177,Consumer,South,Bengaluru,Electronics,Smart Watch,4999,2,0.0,9998.0,2834.23,UPI,False,2025,8,2025-08
+ORD-10796,2025-04-03,CUST-1234,Consumer,North,Jaipur,Fashion,Backpack,1599,3,0.0,4797.0,1785.24,Debit Card,False,2025,4,2025-04
+ORD-10248,2026-09-03,CUST-1078,Corporate,South,Chennai,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,983.33,UPI,False,2026,9,2026-09
+ORD-10533,2026-08-19,CUST-1055,Consumer,West,Ahmedabad,Fashion,Denim Jacket,2499,1,0.0,2499.0,829.89,Credit Card,False,2026,8,2026-08
+ORD-10107,2025-02-10,CUST-1200,Consumer,North,Lucknow,Fashion,Cotton T-Shirt,799,2,10.0,1438.2,225.28,UPI,False,2025,2,2025-02
+ORD-10439,2025-03-17,CUST-1191,Corporate,West,Surat,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,350.47,UPI,False,2025,3,2025-03
+ORD-10884,2026-08-18,CUST-1293,Consumer,South,Kochi,Electronics,USB-C Hub,1499,1,10.0,1349.1,371.78,Debit Card,False,2026,8,2026-08
+ORD-10900,2026-05-18,CUST-1077,Consumer,South,Chennai,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2321.59,Debit Card,False,2026,5,2026-05
+ORD-10078,2026-04-07,CUST-1047,Small Business,North,Lucknow,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,1408.05,Cash on Delivery,False,2026,4,2026-04
+ORD-11090,2026-09-05,CUST-1092,Small Business,South,Chennai,Home & Kitchen,Electric Kettle,1299,2,5.0,2468.1,830.68,Credit Card,False,2026,9,2026-09
+ORD-10715,2026-10-07,CUST-1275,Consumer,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,1140.96,Debit Card,True,2026,10,2026-10
+ORD-10076,2025-09-28,CUST-1077,Corporate,West,Surat,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,455.8,UPI,False,2025,9,2025-09
+ORD-10770,2025-03-22,CUST-1273,Consumer,South,Bengaluru,Office Supplies,Unspecified Product,8999,1,5.0,8549.05,2835.22,Net Banking,False,2025,3,2025-03
+ORD-10044,2026-10-09,CUST-1320,Corporate,North,Lucknow,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,770.06,Debit Card,False,2026,10,2026-10
+ORD-11108,2026-07-29,CUST-1147,Corporate,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1285.62,Debit Card,False,2026,7,2026-07
+ORD-10864,2026-04-19,CUST-1185,Small Business,South,Bengaluru,Electronics,Smart Watch,4999,2,5.0,9498.1,1837.58,Debit Card,False,2026,4,2026-04
+ORD-10113,2026-05-18,CUST-1183,Consumer,East,Kolkata,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,281.03,UPI,False,2026,5,2026-05
+ORD-11174,2026-04-03,CUST-1188,Small Business,South,Hyderabad,Fashion,Denim Jacket,2499,4,5.0,9496.2,2498.97,Credit Card,False,2026,4,2026-04
+ORD-10265,2025-07-27,CUST-1168,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer,6499,2,10.0,11698.2,2337.38,UPI,False,2025,7,2025-07
+ORD-10415,2025-04-30,CUST-1330,Small Business,South,Bengaluru,Fashion,Running Shoes,2999,2,10.0,5398.2,1291.49,Credit Card,False,2025,4,2025-04
+ORD-10494,2026-08-30,CUST-1304,Small Business,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,883.05,Debit Card,False,2026,8,2026-08
+ORD-10644,2025-08-17,CUST-1259,Consumer,East,Kolkata,Fashion,Backpack,1599,1,0.0,1599.0,399.26,UPI,False,2025,8,2025-08
+ORD-10371,2025-02-05,CUST-1285,Small Business,East,Kolkata,Electronics,Smart Watch,4999,2,15.0,8498.3,1181.59,Net Banking,False,2025,2,2025-02
+ORD-10745,2025-08-24,CUST-1070,Consumer,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,3,10.0,3507.3,1032.37,Net Banking,False,2025,8,2025-08
+ORD-10240,2026-10-02,CUST-1313,Corporate,Unknown,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1725.47,Cash on Delivery,False,2026,10,2026-10
+ORD-10192,2026-05-25,CUST-1329,Consumer,South,Hyderabad,Fashion,Denim Jacket,2499,2,20.0,3998.4,899.17,UPI,False,2026,5,2026-05
+ORD-10707,2026-09-02,CUST-1033,Corporate,South,Kochi,Electronics,Mechanical Keyboard,3899,4,20.0,12476.8,919.87,Cash on Delivery,False,2026,9,2026-09
+ORD-10594,2026-05-11,CUST-1278,Consumer,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,499.58,Debit Card,False,2026,5,2026-05
+ORD-10585,2026-01-28,CUST-1100,Corporate,South,Bengaluru,Electronics,Smart Watch,4999,4,20.0,15996.8,3441.98,UPI,True,2026,1,2026-01
+ORD-10297,2026-10-02,CUST-1204,Consumer,West,Surat,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,980.46,Net Banking,False,2026,10,2026-10
+ORD-10319,2026-05-31,CUST-1278,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1735.5,UPI,False,2026,5,2026-05
+ORD-10590,2025-06-14,CUST-1068,Consumer,West,Pune,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,371.79,Debit Card,False,2025,6,2025-06
+ORD-10081,2025-12-04,CUST-1108,Corporate,West,Ahmedabad,Fashion,Running Shoes,2999,1,0.0,2999.0,1118.49,UPI,False,2025,12,2025-12
+ORD-10527,2026-11-26,CUST-1231,Consumer,North,Jaipur,Office Supplies,Ergonomic Chair,8999,1,5.0,8549.05,2737.08,Credit Card,False,2026,11,2026-11
+ORD-10768,2025-04-16,CUST-1048,Consumer,South,Chennai,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2489.01,UPI,False,2025,4,2025-04
+ORD-10049,2026-08-24,CUST-1003,Small Business,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,4,5.0,13296.2,2890.74,UPI,False,2026,8,2026-08
+ORD-10497,2026-05-14,CUST-1223,Small Business,West,Surat,Electronics,Smart Watch,4999,1,10.0,4499.1,1478.4,UPI,False,2026,5,2026-05
+ORD-10677,2025-06-27,CUST-1194,Small Business,West,Mumbai,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,355.72,Net Banking,False,2025,6,2025-06
+ORD-10409,2026-01-05,CUST-1070,Corporate,North,Jaipur,Fashion,Denim Jacket,2499,4,20.0,7996.8,1844.95,Debit Card,False,2026,1,2026-01
+ORD-10901,2026-09-16,CUST-1179,Corporate,North,Delhi,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,2040.76,Cash on Delivery,False,2026,9,2026-09
+ORD-10342,2025-07-10,CUST-1132,Small Business,North,Delhi,Electronics,Smart Watch,4999,3,5.0,14247.15,3276.95,UPI,False,2025,7,2025-07
+ORD-11119,2026-10-02,CUST-1244,Consumer,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,645.63,Debit Card,False,2026,10,2026-10
+ORD-10911,2025-02-09,CUST-1012,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1199.56,Debit Card,False,2025,2,2025-02
+ORD-10361,2026-01-28,CUST-1323,Corporate,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,4,0.0,25996.0,6320.38,Debit Card,False,2026,1,2026-01
+ORD-10353,2026-09-18,CUST-1242,Corporate,East,Kolkata,Fashion,Denim Jacket,2499,1,5.0,2374.05,844.05,Net Banking,False,2026,9,2026-09
+ORD-10070,2026-04-22,CUST-1143,Consumer,West,Surat,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,494.89,Debit Card,False,2026,4,2026-04
+ORD-10907,2026-10-26,CUST-1239,Small Business,West,Surat,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,1896.78,Debit Card,False,2026,10,2026-10
+ORD-10023,2025-07-11,CUST-1199,Small Business,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,2,15.0,2038.3,173.05,Net Banking,False,2025,7,2025-07
+ORD-10101,2026-11-06,CUST-1007,Small Business,East,Patna,Home & Kitchen,Mixer Grinder,3499,3,5.0,9972.15,2510.72,Net Banking,False,2026,11,2026-11
+ORD-10962,2025-11-25,CUST-1009,Small Business,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,5,5.0,16620.25,6439.21,UPI,False,2025,11,2025-11
+ORD-10058,2026-03-31,CUST-1270,Corporate,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1418.15,Cash on Delivery,False,2026,3,2026-03
+ORD-10829,2025-09-14,CUST-1308,Consumer,North,Delhi,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1556.82,Debit Card,False,2025,9,2025-09
+ORD-10927,2026-01-27,CUST-1217,Corporate,South,Hyderabad,Electronics,USB-C Hub,1499,2,15.0,2548.3,716.71,Debit Card,False,2026,1,2026-01
+ORD-10328,2026-04-22,CUST-1328,Small Business,South,Hyderabad,Electronics,Smart Watch,4999,1,20.0,3999.2,155.3,Credit Card,False,2026,4,2026-04
+ORD-11111,2026-08-25,CUST-1344,Corporate,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,806.45,Credit Card,False,2026,8,2026-08
+ORD-11023,2025-10-16,CUST-1191,Consumer,South,Kochi,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,477.97,Credit Card,False,2025,10,2025-10
+ORD-10218,2025-05-03,CUST-1331,Consumer,North,Jaipur,Fashion,Running Shoes,2999,5,15.0,12745.75,3977.89,UPI,False,2025,5,2025-05
+ORD-10296,2026-02-05,CUST-1278,Corporate,East,Kolkata,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,524.61,Cash on Delivery,False,2026,2,2026-02
+ORD-10989,2026-07-28,CUST-1160,Consumer,West,Surat,Home & Kitchen,Mixer Grinder,3499,4,5.0,13296.2,3338.2,Cash on Delivery,False,2026,7,2026-07
+ORD-10937,2026-06-16,CUST-1101,Small Business,West,Surat,Fashion,Backpack,1599,2,5.0,3038.1,768.46,Credit Card,False,2026,6,2026-06
+ORD-10231,2026-04-09,CUST-1141,Consumer,South,Chennai,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,691.55,Credit Card,False,2026,4,2026-04
+ORD-10762,2025-11-04,CUST-1270,Corporate,South,Kochi,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,816.06,UPI,False,2025,11,2025-11
+ORD-10945,2026-07-04,CUST-1054,Corporate,North,Jaipur,Fashion,Cotton T-Shirt,799,1,0.0,799.0,307.84,Debit Card,False,2026,7,2026-07
+ORD-11114,2025-07-29,CUST-1248,Small Business,West,Mumbai,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,3791.08,UPI,False,2025,7,2025-07
+ORD-10051,2025-01-14,CUST-1211,Corporate,East,Kolkata,Fashion,Denim Jacket,2499,1,0.0,2499.0,1039.15,Cash on Delivery,False,2025,1,2025-01
+ORD-10785,2026-10-25,CUST-1074,Small Business,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,1561.63,Credit Card,False,2026,10,2026-10
+ORD-10938,2025-04-23,CUST-1090,Small Business,South,Chennai,Fashion,Cotton T-Shirt,799,1,0.0,799.0,334.63,Net Banking,False,2025,4,2025-04
+ORD-10914,2025-08-11,CUST-1259,Small Business,West,Ahmedabad,Electronics,Smart Watch,4999,5,5.0,23745.25,8397.61,Credit Card,False,2025,8,2025-08
+ORD-10893,2025-11-11,CUST-1280,Consumer,West,Ahmedabad,Office Supplies,Notebook Pack,499,1,0.0,499.0,199.06,Cash on Delivery,False,2025,11,2025-11
+ORD-11164,2025-07-13,CUST-1294,Corporate,West,Ahmedabad,Home & Kitchen,Electric Kettle,1299,2,10.0,2338.2,392.08,Net Banking,False,2025,7,2025-07
+ORD-10109,2025-05-15,CUST-1228,Small Business,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,5,10.0,11245.5,3115.62,Net Banking,False,2025,5,2025-05
+ORD-10617,2025-08-08,CUST-1292,Consumer,North,Ghaziabad,Electronics,Smart Watch,4999,2,5.0,9498.1,2121.75,Cash on Delivery,False,2025,8,2025-08
+ORD-10123,2025-08-06,CUST-1310,Small Business,South,Kochi,Fashion,Cotton T-Shirt,799,1,0.0,799.0,229.63,Cash on Delivery,False,2025,8,2025-08
+ORD-10054,2026-07-19,CUST-1262,Small Business,South,Bengaluru,Home & Kitchen,Air Fryer,6499,1,10.0,5849.1,1302.76,Credit Card,False,2026,7,2026-07
+ORD-10969,2025-08-24,CUST-1263,Corporate,West,Surat,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,1747.81,Cash on Delivery,False,2025,8,2025-08
+ORD-11168,2025-08-10,CUST-1098,Small Business,South,Bengaluru,Electronics,Wireless Earbuds,2499,2,15.0,4248.3,945.86,Cash on Delivery,False,2025,8,2025-08
+ORD-10128,2025-01-15,CUST-1240,Small Business,West,Ahmedabad,Office Supplies,Desk Lamp,1199,2,5.0,2278.1,582.15,Debit Card,False,2025,1,2025-01
+ORD-10056,2025-04-02,CUST-1316,Consumer,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,3,5.0,18522.15,6249.84,UPI,False,2025,4,2025-04
+ORD-10086,2026-05-08,CUST-1067,Corporate,West,Surat,Fashion,Denim Jacket,2499,2,0.0,4998.0,1506.59,Net Banking,False,2026,5,2026-05
+ORD-10628,2026-05-20,CUST-1100,Corporate,South,Chennai,Electronics,Bluetooth Speaker,3299,1,15.0,2804.15,319.81,Debit Card,False,2026,5,2026-05
+ORD-10924,2026-07-28,CUST-1131,Consumer,North,Delhi,Electronics,USB-C Hub,1499,1,0.0,1499.0,582.02,Net Banking,False,2026,7,2026-07
+ORD-10275,2026-02-24,CUST-1177,Corporate,West,Mumbai,Fashion,Backpack,1599,4,20.0,5116.8,989.15,Credit Card,False,2026,2,2026-02
+ORD-11180,2025-06-27,CUST-1347,Consumer,South,Bengaluru,Electronics,USB-C Hub,1499,3,0.0,4497.0,1234.13,Credit Card,False,2025,6,2025-06
+ORD-10467,2026-03-18,CUST-1062,Corporate,North,Lucknow,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1237.83,Cash on Delivery,False,2026,3,2026-03
+ORD-10170,2025-09-16,CUST-1109,Consumer,West,Mumbai,Home & Kitchen,Water Purifier Filter,1899,2,15.0,3228.3,515.81,UPI,False,2025,9,2025-09
+ORD-10879,2025-04-21,CUST-1319,Consumer,South,Chennai,Electronics,Smart Watch,4999,2,0.0,9998.0,3945.14,Credit Card,False,2025,4,2025-04
+ORD-10778,2026-06-30,CUST-1189,Small Business,South,Kochi,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,352.48,Credit Card,False,2026,6,2026-06
+ORD-10591,2026-02-26,CUST-1031,Small Business,North,Lucknow,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,720.74,Credit Card,False,2026,2,2026-02
+ORD-10862,2025-08-19,CUST-1021,Consumer,East,Patna,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,1017.0,UPI,False,2025,8,2025-08
+ORD-10793,2025-07-14,CUST-1312,Consumer,West,Ahmedabad,Electronics,USB-C Hub,1499,1,5.0,1424.05,296.47,UPI,False,2025,7,2025-07
+ORD-10398,2025-09-21,CUST-1263,Small Business,South,Chennai,Electronics,Bluetooth Speaker,3299,3,5.0,9402.15,2216.49,Cash on Delivery,False,2025,9,2025-09
+ORD-10978,2025-11-16,CUST-1196,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1144.78,Cash on Delivery,False,2025,11,2025-11
+ORD-10894,2026-01-12,CUST-1062,Corporate,North,Jaipur,Fashion,Cotton T-Shirt,799,4,15.0,2716.6,565.96,Cash on Delivery,False,2026,1,2026-01
+ORD-10732,2025-02-03,CUST-1102,Corporate,South,Kochi,Home & Kitchen,Air Fryer,6499,4,0.0,25996.0,9670.78,Net Banking,False,2025,2,2025-02
+ORD-10890,2025-10-09,CUST-1168,Corporate,South,Kochi,Electronics,USB-C Hub,1499,2,15.0,2548.3,311.68,Credit Card,False,2025,10,2025-10
+ORD-11074,2026-09-08,CUST-1349,Corporate,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,2031.32,Cash on Delivery,False,2026,9,2026-09
+ORD-10717,2025-01-23,CUST-1144,Consumer,West,Pune,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1302.54,Net Banking,False,2025,1,2025-01
+ORD-11161,2026-08-13,CUST-1023,Consumer,East,Guwahati,Electronics,Wireless Earbuds,2499,4,5.0,9496.2,1793.14,Debit Card,False,2026,8,2026-08
+ORD-11075,2026-11-14,CUST-1016,Consumer,East,Guwahati,Office Supplies,Ergonomic Chair,8999,3,5.0,25647.15,7091.45,Credit Card,False,2026,11,2026-11
+ORD-10425,2026-09-26,CUST-1348,Small Business,South,Hyderabad,Fashion,Cotton T-Shirt,799,3,0.0,2397.0,656.36,UPI,False,2026,9,2026-09
+ORD-10535,2026-02-01,CUST-1258,Small Business,West,Surat,Electronics,Smart Watch,4999,5,5.0,23745.25,9177.18,Net Banking,False,2026,2,2026-02
+ORD-10567,2025-08-11,CUST-1090,Corporate,West,Ahmedabad,Office Supplies,Notebook Pack,499,1,15.0,424.15,61.19,Debit Card,False,2025,8,2025-08
+ORD-10536,2026-11-30,CUST-1197,Corporate,East,Kolkata,Office Supplies,Ergonomic Chair,8999,5,0.0,44995.0,10955.24,Net Banking,False,2026,11,2026-11
+ORD-10694,2025-01-05,CUST-1336,Corporate,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,2,0.0,3798.0,1173.36,UPI,False,2025,1,2025-01
+ORD-10376,2026-02-04,CUST-1159,Small Business,North,Lucknow,Electronics,Smart Watch,4999,1,5.0,4749.05,1732.37,UPI,False,2026,2,2026-02
+ORD-10286,2025-06-12,CUST-1232,Corporate,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1198.18,Debit Card,False,2025,6,2025-06
+ORD-10789,2026-06-04,CUST-1278,Corporate,West,Ahmedabad,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1215.95,UPI,False,2026,6,2026-06
+ORD-10756,2026-02-26,CUST-1200,Small Business,South,Bengaluru,Office Supplies,Notebook Pack,499,1,0.0,499.0,184.15,Debit Card,False,2026,2,2026-02
+ORD-10233,2026-10-22,CUST-1274,Consumer,South,Bengaluru,Electronics,Bluetooth Speaker,3299,5,5.0,15670.25,4925.01,Net Banking,False,2026,10,2026-10
+ORD-10355,2026-10-25,CUST-1145,Small Business,East,Guwahati,Home & Kitchen,Water Purifier Filter,1899,4,0.0,7596.0,2704.7,Debit Card,False,2026,10,2026-10
+ORD-10602,2025-10-28,CUST-1269,Corporate,West,Mumbai,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2120.88,Debit Card,False,2025,10,2025-10
+ORD-11039,2025-04-28,CUST-1157,Small Business,West,Pune,Office Supplies,Ergonomic Chair,8999,2,20.0,14398.4,3399.19,Debit Card,False,2025,4,2025-04
+ORD-10427,2025-04-06,CUST-1214,Consumer,East,Guwahati,Office Supplies,Notebook Pack,499,1,0.0,499.0,193.74,Credit Card,False,2025,4,2025-04
+ORD-10583,2025-06-17,CUST-1099,Corporate,West,Pune,Electronics,Smart Watch,4999,2,10.0,8998.2,1239.84,Credit Card,False,2025,6,2025-06
+ORD-10843,2025-12-31,CUST-1184,Corporate,North,Delhi,Electronics,Wireless Earbuds,2499,3,0.0,7497.0,1940.71,Debit Card,False,2025,12,2025-12
+ORD-11167,2025-04-24,CUST-1244,Corporate,East,Bhubaneswar,Fashion,Running Shoes,2999,3,10.0,8097.3,1893.44,Credit Card,False,2025,4,2025-04
+ORD-11009,2026-09-08,CUST-1114,Consumer,West,Mumbai,Fashion,Backpack,1599,2,5.0,3038.1,782.56,Cash on Delivery,False,2026,9,2026-09
+ORD-10714,2026-04-21,CUST-1115,Small Business,West,Mumbai,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,309.31,Credit Card,False,2026,4,2026-04
+ORD-10266,2025-05-11,CUST-1299,Corporate,West,Ahmedabad,Fashion,Denim Jacket,2499,1,5.0,2374.05,916.73,Debit Card,False,2025,5,2025-05
+ORD-10199,2026-11-30,CUST-1290,Small Business,West,Surat,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,403.91,Debit Card,False,2026,11,2026-11
+ORD-10174,2026-10-11,CUST-1155,Consumer,North,Ghaziabad,Electronics,Wireless Earbuds,2499,2,15.0,4248.3,625.78,Credit Card,False,2026,10,2026-10
+ORD-10842,2026-01-21,CUST-1333,Small Business,West,Surat,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1028.02,Net Banking,False,2026,1,2026-01
+ORD-10147,2025-03-27,CUST-1137,Small Business,East,Guwahati,Electronics,Mechanical Keyboard,3899,3,20.0,9357.6,568.77,UPI,False,2025,3,2025-03
+ORD-10746,2026-01-24,CUST-1156,Corporate,West,Pune,Electronics,Smart Watch,4999,2,5.0,9498.1,1760.76,Cash on Delivery,False,2026,1,2026-01
+ORD-10944,2025-11-16,CUST-1308,Small Business,North,Jaipur,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,407.68,Cash on Delivery,False,2025,11,2025-11
+ORD-10752,2026-08-01,CUST-1244,Consumer,North,Delhi,Office Supplies,Notebook Pack,499,3,5.0,1422.15,415.63,Cash on Delivery,False,2026,8,2026-08
+ORD-10948,2025-09-16,CUST-1232,Corporate,South,Kochi,Home & Kitchen,Electric Kettle,1299,1,20.0,1039.2,225.86,Net Banking,False,2025,9,2025-09
+ORD-11092,2025-12-12,CUST-1059,Corporate,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,1056.54,UPI,False,2025,12,2025-12
+ORD-10716,2026-03-13,CUST-1154,Corporate,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,271.98,UPI,False,2026,3,2026-03
+ORD-10977,2025-10-23,CUST-1110,Small Business,North,Delhi,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,308.64,Credit Card,False,2025,10,2025-10
+ORD-10618,2026-09-30,CUST-1060,Small Business,North,Delhi,Fashion,Backpack,1599,1,15.0,1359.15,241.9,Debit Card,False,2026,9,2026-09
+ORD-10626,2025-12-14,CUST-1024,Consumer,South,Hyderabad,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,387.43,Debit Card,False,2025,12,2025-12
+ORD-10394,2026-11-13,CUST-1260,Small Business,East,Bhubaneswar,Fashion,Cotton T-Shirt,799,2,10.0,1438.2,270.55,Debit Card,False,2026,11,2026-11
+ORD-11049,2025-02-16,CUST-1027,Consumer,South,Chennai,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,699.98,Credit Card,False,2025,2,2025-02
+ORD-10168,2026-09-25,CUST-1305,Consumer,South,Kochi,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,898.07,UPI,False,2026,9,2026-09
+ORD-10209,2025-05-10,CUST-1041,Small Business,West,Surat,Office Supplies,Ergonomic Chair,8999,1,20.0,7199.2,1079.16,Credit Card,False,2025,5,2025-05
+ORD-10560,2026-07-23,CUST-1048,Small Business,Unknown,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,3,20.0,8397.6,1356.37,Debit Card,False,2026,7,2026-07
+ORD-10135,2025-04-06,CUST-1160,Small Business,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,1180.29,Net Banking,False,2025,4,2025-04
+ORD-10184,2026-04-17,CUST-1224,Corporate,West,Mumbai,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,7447.8,Net Banking,False,2026,4,2026-04
+ORD-10899,2026-08-05,CUST-1207,Corporate,West,Pune,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,1016.89,Debit Card,False,2026,8,2026-08
+ORD-10333,2025-02-06,CUST-1190,Small Business,East,Patna,Office Supplies,Notebook Pack,499,1,5.0,474.05,104.65,Debit Card,False,2025,2,2025-02
+ORD-10839,2025-01-28,CUST-1244,Corporate,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,422.36,Credit Card,False,2025,1,2025-01
+ORD-10158,2026-10-02,CUST-1317,Consumer,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,4,0.0,13996.0,3908.56,UPI,False,2026,10,2026-10
+ORD-10140,2025-06-20,CUST-1294,Small Business,North,Lucknow,Home & Kitchen,Air Fryer,6499,2,0.0,12998.0,3413.35,Credit Card,False,2025,6,2025-06
+ORD-10736,2026-07-05,CUST-1311,Consumer,West,Mumbai,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,844.28,Debit Card,False,2026,7,2026-07
+ORD-10471,2025-01-16,CUST-1187,Small Business,South,Chennai,Electronics,Mechanical Keyboard,3899,3,20.0,9357.6,446.35,Net Banking,False,2025,1,2025-01
+ORD-10435,2025-07-08,CUST-1345,Consumer,North,Ghaziabad,Electronics,Smart Watch,4999,1,10.0,4499.1,1215.02,Cash on Delivery,False,2025,7,2025-07
+ORD-11133,2026-04-14,CUST-1054,Consumer,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,535.21,UPI,False,2026,4,2026-04
+ORD-10247,2025-10-25,CUST-1175,Consumer,South,Chennai,Fashion,Running Shoes,2999,3,10.0,8097.3,1570.77,UPI,False,2025,10,2025-10
+ORD-10380,2025-04-02,CUST-1182,Corporate,North,Ghaziabad,Fashion,Running Shoes,2999,1,0.0,2999.0,726.01,UPI,False,2025,4,2025-04
+ORD-11152,2025-10-12,CUST-1081,Corporate,South,Chennai,Office Supplies,Ergonomic Chair,8999,1,10.0,8099.1,2095.98,Net Banking,False,2025,10,2025-10
+ORD-10665,2025-12-24,CUST-1184,Consumer,West,Surat,Fashion,Backpack,1599,2,10.0,2878.2,421.32,Net Banking,False,2025,12,2025-12
+ORD-10344,2025-06-10,CUST-1113,Small Business,North,Lucknow,Fashion,Running Shoes,2999,1,0.0,2999.0,931.67,Net Banking,False,2025,6,2025-06
+ORD-11140,2025-12-08,CUST-1194,Consumer,West,Pune,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,851.66,Net Banking,False,2025,12,2025-12
+ORD-10362,2025-09-03,CUST-1291,Corporate,East,Guwahati,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,5143.49,UPI,False,2025,9,2025-09
+ORD-10208,2026-09-30,CUST-1201,Consumer,East,Kolkata,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,511.56,Net Banking,False,2026,9,2026-09
+ORD-10980,2025-12-15,CUST-1310,Corporate,East,Guwahati,Electronics,USB-C Hub,1499,5,0.0,7495.0,2464.17,Cash on Delivery,False,2025,12,2025-12
+ORD-10788,2026-01-09,CUST-1122,Small Business,West,Mumbai,Electronics,USB-C Hub,1499,3,0.0,4497.0,1085.93,Debit Card,False,2026,1,2026-01
+ORD-10163,2025-07-09,CUST-1021,Small Business,West,Pune,Fashion,Running Shoes,2999,1,0.0,2999.0,1157.26,Net Banking,False,2025,7,2025-07
+ORD-10479,2026-11-06,CUST-1013,Small Business,East,Guwahati,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,346.24,UPI,False,2026,11,2026-11
+ORD-10961,2026-09-05,CUST-1108,Consumer,South,Bengaluru,Office Supplies,Notebook Pack,499,3,10.0,1347.3,262.01,Net Banking,False,2026,9,2026-09
+ORD-10156,2025-12-06,CUST-1344,Corporate,South,Chennai,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,1427.86,Credit Card,False,2025,12,2025-12
+ORD-10327,2025-06-07,CUST-1205,Consumer,South,Hyderabad,Electronics,USB-C Hub,1499,2,10.0,2698.2,927.27,Net Banking,False,2025,6,2025-06
+ORD-10352,2026-11-17,CUST-1197,Corporate,South,Bengaluru,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2707.8,Credit Card,False,2026,11,2026-11
+ORD-10220,2025-10-21,CUST-1331,Small Business,South,Chennai,Home & Kitchen,Unspecified Product,1899,4,10.0,6836.4,924.69,Net Banking,False,2025,10,2025-10
+ORD-10196,2026-09-05,CUST-1128,Consumer,East,Kolkata,Fashion,Denim Jacket,2499,1,10.0,2249.1,415.37,UPI,False,2026,9,2026-09
+ORD-10965,2026-08-29,CUST-1240,Consumer,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,5,10.0,29245.5,5621.75,Debit Card,False,2026,8,2026-08
+ORD-10666,2026-02-12,CUST-1046,Corporate,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,20.0,5199.2,293.54,Debit Card,False,2026,2,2026-02
+ORD-10294,2025-05-15,CUST-1218,Corporate,North,Delhi,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,1625.22,Credit Card,False,2025,5,2025-05
+ORD-10198,2025-03-22,CUST-1066,Consumer,East,Kolkata,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,295.21,Credit Card,False,2025,3,2025-03
+ORD-11003,2026-07-29,CUST-1240,Corporate,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,904.6,Cash on Delivery,False,2026,7,2026-07
+ORD-10939,2025-05-20,CUST-1214,Consumer,West,Surat,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,309.76,Cash on Delivery,False,2025,5,2025-05
+ORD-11084,2025-02-20,CUST-1250,Consumer,East,Kolkata,Home & Kitchen,Mixer Grinder,3499,1,20.0,2799.2,529.38,Net Banking,False,2025,2,2025-02
+ORD-11019,2026-05-15,CUST-1039,Corporate,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,300.54,Cash on Delivery,False,2026,5,2026-05
+ORD-10529,2025-10-06,CUST-1296,Corporate,East,Kolkata,Electronics,USB-C Hub,1499,1,0.0,1499.0,505.34,Debit Card,False,2025,10,2025-10
+ORD-10290,2026-02-02,CUST-1207,Consumer,West,Pune,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,752.01,Net Banking,False,2026,2,2026-02
+ORD-10485,2025-09-25,CUST-1131,Corporate,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,200.21,UPI,False,2025,9,2025-09
+ORD-10987,2025-03-19,CUST-1326,Consumer,North,Jaipur,Fashion,Backpack,1599,1,20.0,1279.2,96.04,UPI,False,2025,3,2025-03
+ORD-10578,2025-09-10,CUST-1176,Small Business,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,15.0,2804.15,760.97,Credit Card,False,2025,9,2025-09
+ORD-10873,2025-03-08,CUST-1099,Corporate,North,Ghaziabad,Fashion,Cotton T-Shirt,799,4,0.0,3196.0,890.69,Credit Card,False,2025,3,2025-03
+ORD-10526,2026-01-04,CUST-1007,Consumer,South,Chennai,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,879.91,Net Banking,False,2026,1,2026-01
+ORD-10096,2025-03-04,CUST-1025,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer,6499,2,0.0,12998.0,4215.94,Net Banking,False,2025,3,2025-03
+ORD-10464,2025-06-29,CUST-1071,Corporate,West,Pune,Office Supplies,Notebook Pack,499,1,5.0,474.05,180.87,Credit Card,False,2025,6,2025-06
+ORD-10845,2026-06-10,CUST-1067,Consumer,North,Jaipur,Fashion,Cotton T-Shirt,799,1,0.0,799.0,285.39,Credit Card,True,2026,6,2026-06
+ORD-10178,2025-08-22,CUST-1313,Corporate,West,Ahmedabad,Fashion,Denim Jacket,2499,1,5.0,2374.05,739.12,Net Banking,False,2025,8,2025-08
+ORD-10031,2026-04-20,CUST-1045,Corporate,West,Mumbai,Office Supplies,Notebook Pack,499,2,0.0,998.0,243.19,UPI,False,2026,4,2026-04
+ORD-10442,2026-03-11,CUST-1209,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,499,2,20.0,798.4,141.01,Credit Card,False,2026,3,2026-03
+ORD-11185,2026-03-19,CUST-1244,Consumer,West,Surat,Home & Kitchen,Air Fryer,6499,1,10.0,5849.1,1661.99,UPI,False,2026,3,2026-03
+ORD-10513,2025-10-04,CUST-1219,Small Business,North,Ghaziabad,Office Supplies,Notebook Pack,499,1,5.0,474.05,169.86,Cash on Delivery,False,2025,10,2025-10
+ORD-10760,2026-03-11,CUST-1013,Small Business,North,Delhi,Fashion,Cotton T-Shirt,799,1,5.0,759.05,140.08,Net Banking,False,2026,3,2026-03
+ORD-10244,2026-04-18,CUST-1273,Small Business,North,Ghaziabad,Fashion,Running Shoes,2999,1,10.0,2699.1,670.66,UPI,False,2026,4,2026-04
+ORD-10332,2025-04-09,CUST-1288,Small Business,West,Mumbai,Fashion,Running Shoes,2999,3,10.0,8097.3,2491.27,Net Banking,False,2025,4,2025-04
+ORD-10631,2026-01-04,CUST-1323,Consumer,West,Ahmedabad,Electronics,Smart Watch,4999,2,20.0,7998.4,1040.25,Net Banking,False,2026,1,2026-01
+ORD-10323,2026-05-27,CUST-1310,Small Business,West,Mumbai,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1293.73,UPI,False,2026,5,2026-05
+ORD-10088,2025-06-06,CUST-1055,Consumer,North,Delhi,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,713.37,Net Banking,False,2025,6,2025-06
+ORD-11026,2026-02-24,CUST-1213,Corporate,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,5,0.0,32495.0,7158.01,Net Banking,False,2026,2,2026-02
+ORD-10381,2025-12-20,CUST-1298,Consumer,East,Guwahati,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,1071.23,Cash on Delivery,False,2025,12,2025-12
+ORD-10365,2026-04-22,CUST-1314,Corporate,North,Delhi,Home & Kitchen,Mixer Grinder,3499,3,15.0,8922.45,2657.57,UPI,False,2026,4,2026-04
+ORD-10490,2026-07-10,CUST-1216,Corporate,West,Pune,Fashion,Running Shoes,2999,4,5.0,11396.2,2741.62,Credit Card,False,2026,7,2026-07
+ORD-11118,2026-06-13,CUST-1085,Small Business,South,Kochi,Fashion,Cotton T-Shirt,799,1,20.0,639.2,61.13,Debit Card,False,2026,6,2026-06
+ORD-10941,2025-01-01,CUST-1337,Consumer,West,Surat,Electronics,Mechanical Keyboard,3899,2,15.0,6628.3,1332.34,Credit Card,False,2025,1,2025-01
+ORD-10413,2026-10-21,CUST-1134,Corporate,West,Pune,Electronics,Smart Watch,4999,3,5.0,14247.15,3071.59,UPI,False,2026,10,2026-10
+ORD-10634,2025-05-14,CUST-1012,Consumer,North,Delhi,Fashion,Backpack,1599,4,0.0,6396.0,1557.54,Credit Card,False,2025,5,2025-05
+ORD-10589,2025-01-29,CUST-1030,Corporate,East,Kolkata,Electronics,USB-C Hub,1499,5,0.0,7495.0,2699.06,Net Banking,False,2025,1,2025-01
+ORD-10743,2025-09-25,CUST-1207,Consumer,South,Kochi,Office Supplies,Desk Lamp,1199,2,0.0,2398.0,640.21,Net Banking,False,2025,9,2025-09
+ORD-10462,2026-06-06,CUST-1290,Small Business,East,Kolkata,Fashion,Running Shoes,2999,2,15.0,5098.3,1489.87,Credit Card,False,2026,6,2026-06
+ORD-10548,2026-05-21,CUST-1004,Small Business,North,Delhi,Fashion,Running Shoes,2999,1,5.0,2849.05,875.16,Debit Card,False,2026,5,2026-05
+ORD-10363,2025-06-25,CUST-1087,Corporate,South,Kochi,Fashion,Running Shoes,2999,5,0.0,14995.0,4487.92,UPI,False,2025,6,2025-06
+ORD-10724,2025-03-19,CUST-1004,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,3899,4,5.0,14816.2,3723.77,Cash on Delivery,False,2025,3,2025-03
+ORD-10534,2025-12-08,CUST-1337,Consumer,South,Hyderabad,Fashion,Backpack,1599,1,5.0,1519.05,300.74,Credit Card,False,2025,12,2025-12
+ORD-10010,2025-11-27,CUST-1201,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,977.21,Credit Card,False,2025,11,2025-11
+ORD-10986,2026-01-14,CUST-1150,Corporate,South,Kochi,Office Supplies,Ergonomic Chair,8999,4,0.0,35996.0,14497.39,Net Banking,False,2026,1,2026-01
+ORD-10420,2025-04-27,CUST-1043,Corporate,North,Jaipur,Office Supplies,Notebook Pack,499,2,0.0,998.0,233.92,Net Banking,False,2025,4,2025-04
+ORD-10243,2026-10-03,CUST-1287,Corporate,West,Surat,Fashion,Backpack,1599,2,10.0,2878.2,973.18,Credit Card,False,2026,10,2026-10
+ORD-10059,2026-03-04,CUST-1064,Corporate,South,Chennai,Electronics,USB-C Hub,1499,1,10.0,1349.1,267.79,Net Banking,False,2026,3,2026-03
+ORD-11073,2026-09-15,CUST-1210,Small Business,South,Hyderabad,Fashion,Cotton T-Shirt,799,1,0.0,799.0,229.89,Credit Card,False,2026,9,2026-09
+ORD-10063,2025-03-22,CUST-1178,Small Business,North,Ghaziabad,Electronics,USB-C Hub,1499,3,5.0,4272.15,1200.16,Net Banking,False,2025,3,2025-03
+ORD-10432,2026-05-03,CUST-1142,Corporate,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,1102.92,Debit Card,False,2026,5,2026-05
+ORD-10277,2025-04-14,CUST-1239,Consumer,East,Kolkata,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1190.32,Cash on Delivery,False,2025,4,2025-04
+ORD-10721,2025-03-24,CUST-1253,Small Business,South,Hyderabad,Fashion,Backpack,1599,3,5.0,4557.15,1312.85,Net Banking,False,2025,3,2025-03
+ORD-11062,2026-07-04,CUST-1261,Corporate,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,3,0.0,9897.0,3130.15,Cash on Delivery,False,2026,7,2026-07
+ORD-10678,2026-06-24,CUST-1127,Consumer,North,Delhi,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,2292.7,Debit Card,False,2026,6,2026-06
+ORD-10599,2026-05-26,CUST-1154,Consumer,South,Hyderabad,Fashion,Running Shoes,2999,2,5.0,5698.1,1024.88,UPI,False,2026,5,2026-05
+ORD-10306,2025-08-18,CUST-1210,Small Business,East,Kolkata,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,350.35,Debit Card,False,2025,8,2025-08
+ORD-10289,2026-08-03,CUST-1331,Corporate,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,2072.13,Debit Card,False,2026,8,2026-08
+ORD-10812,2025-12-12,CUST-1258,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1779.7,Cash on Delivery,False,2025,12,2025-12
+ORD-10596,2025-12-08,CUST-1190,Small Business,South,Hyderabad,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,998.54,Credit Card,False,2025,12,2025-12
+ORD-10367,2026-06-22,CUST-1241,Small Business,North,Lucknow,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,1029.89,Credit Card,False,2026,6,2026-06
+ORD-10270,2025-04-30,CUST-1168,Corporate,North,Jaipur,Home & Kitchen,Air Fryer,6499,4,10.0,23396.4,3984.44,Net Banking,False,2025,4,2025-04
+ORD-10661,2026-10-18,CUST-1123,Corporate,North,Ghaziabad,Fashion,Cotton T-Shirt,799,1,15.0,679.15,106.39,Cash on Delivery,False,2026,10,2026-10
+ORD-10713,2026-06-02,CUST-1139,Consumer,South,Kochi,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,418.19,Debit Card,False,2026,6,2026-06
+ORD-10308,2026-07-17,CUST-1112,Consumer,South,Kochi,Fashion,Backpack,1599,2,5.0,3038.1,576.44,Debit Card,False,2026,7,2026-07
+ORD-10292,2026-05-19,CUST-1215,Small Business,North,Lucknow,Fashion,Denim Jacket,2499,2,0.0,4998.0,1708.56,Debit Card,False,2026,5,2026-05
+ORD-11134,2025-02-18,CUST-1244,Consumer,North,Lucknow,Electronics,Smart Watch,4999,5,0.0,24995.0,6436.43,Credit Card,False,2025,2,2025-02
+ORD-10998,2026-06-10,CUST-1248,Corporate,West,Surat,Electronics,Mechanical Keyboard,3899,3,5.0,11112.15,3845.92,Net Banking,False,2026,6,2026-06
+ORD-10083,2025-08-05,CUST-1125,Small Business,East,Patna,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,1527.15,UPI,False,2025,8,2025-08
+ORD-10129,2026-07-08,CUST-1061,Corporate,East,Bhubaneswar,Fashion,Denim Jacket,2499,2,20.0,3998.4,896.7,Credit Card,False,2026,7,2026-07
+ORD-11137,2026-11-20,CUST-1168,Consumer,West,Pune,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,395.37,Net Banking,False,2026,11,2026-11
+ORD-10765,2026-04-26,CUST-1118,Corporate,North,Jaipur,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,3436.87,Cash on Delivery,False,2026,4,2026-04
+ORD-10926,2025-07-13,CUST-1193,Consumer,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,1641.01,UPI,False,2025,7,2025-07
+ORD-10676,2025-11-12,CUST-1297,Corporate,West,Mumbai,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,654.28,Debit Card,False,2025,11,2025-11
+ORD-10260,2025-06-09,CUST-1059,Corporate,South,Hyderabad,Fashion,Running Shoes,2999,2,5.0,5698.1,1588.56,Cash on Delivery,True,2025,6,2025-06
+ORD-10549,2026-01-02,CUST-1324,Corporate,West,Mumbai,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,707.49,Cash on Delivery,False,2026,1,2026-01
+ORD-10561,2025-02-08,CUST-1064,Consumer,East,Kolkata,Office Supplies,Desk Lamp,1199,1,20.0,959.2,200.58,Net Banking,False,2025,2,2025-02
+ORD-10904,2026-03-22,CUST-1316,Corporate,South,Chennai,Home & Kitchen,Water Purifier Filter,1899,5,5.0,9020.25,2654.45,Net Banking,False,2026,3,2026-03
+ORD-10718,2026-07-19,CUST-1112,Corporate,North,Delhi,Electronics,USB-C Hub,1499,1,0.0,1499.0,544.16,Credit Card,False,2026,7,2026-07
+ORD-10138,2025-08-19,CUST-1043,Consumer,North,Ghaziabad,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1239.36,UPI,False,2025,8,2025-08
+ORD-11068,2026-01-31,CUST-1290,Consumer,West,Surat,Fashion,Cotton T-Shirt,799,1,5.0,759.05,164.17,Cash on Delivery,False,2026,1,2026-01
+ORD-10141,2026-06-25,CUST-1068,Corporate,West,Ahmedabad,Fashion,Cotton T-Shirt,799,1,15.0,679.15,128.66,Net Banking,False,2026,6,2026-06
+ORD-10807,2026-02-09,CUST-1038,Consumer,West,Ahmedabad,Office Supplies,Desk Lamp,1199,3,15.0,3057.45,416.12,Debit Card,False,2026,2,2026-02
+ORD-11037,2026-06-01,CUST-1304,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1629.91,UPI,False,2026,6,2026-06
+ORD-10704,2025-08-05,CUST-1169,Corporate,West,Surat,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,907.04,Cash on Delivery,False,2025,8,2025-08
+ORD-10139,2026-10-17,CUST-1112,Consumer,South,Chennai,Electronics,Smart Watch,4999,1,0.0,4999.0,1154.07,Credit Card,False,2026,10,2026-10
+ORD-10968,2025-11-14,CUST-1179,Corporate,South,Hyderabad,Office Supplies,Ergonomic Chair,8999,3,20.0,21597.6,4300.87,Cash on Delivery,False,2025,11,2025-11
+ORD-11099,2026-10-23,CUST-1241,Small Business,North,Ghaziabad,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,823.53,Credit Card,False,2026,10,2026-10
+ORD-10224,2026-05-26,CUST-1294,Corporate,West,Ahmedabad,Fashion,Cotton T-Shirt,799,2,10.0,1438.2,486.99,Credit Card,False,2026,5,2026-05
+ORD-11078,2025-11-20,CUST-1245,Small Business,West,Surat,Fashion,Running Shoes,2999,2,10.0,5398.2,752.28,Cash on Delivery,False,2025,11,2025-11
+ORD-10274,2026-09-17,CUST-1061,Small Business,West,Mumbai,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1243.87,Credit Card,False,2026,9,2026-09
+ORD-10377,2026-10-16,CUST-1194,Consumer,South,Hyderabad,Electronics,USB-C Hub,1499,3,5.0,4272.15,1262.36,Cash on Delivery,False,2026,10,2026-10
+ORD-10405,2025-12-16,CUST-1218,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,1084.83,Credit Card,False,2025,12,2025-12
+ORD-11131,2026-10-28,CUST-1322,Consumer,South,Kochi,Electronics,Bluetooth Speaker,3299,3,0.0,9897.0,2181.47,UPI,False,2026,10,2026-10
+ORD-10382,2025-02-20,CUST-1242,Small Business,East,Patna,Electronics,USB-C Hub,1499,2,0.0,2998.0,1186.0,Debit Card,False,2025,2,2025-02
+ORD-10588,2026-06-01,CUST-1092,Consumer,South,Chennai,Electronics,Smart Watch,4999,1,15.0,4249.15,1272.95,Net Banking,False,2026,6,2026-06
+ORD-11081,2025-04-16,CUST-1104,Corporate,North,Jaipur,Electronics,Smart Watch,4999,3,10.0,13497.3,3075.66,Cash on Delivery,False,2025,4,2025-04
+ORD-10701,2025-06-26,CUST-1344,Corporate,North,Jaipur,Office Supplies,Ergonomic Chair,8999,2,20.0,14398.4,3945.77,UPI,False,2025,6,2025-06
+ORD-10825,2025-02-17,CUST-1080,Small Business,South,Chennai,Fashion,Backpack,1599,5,10.0,7195.5,1663.8,Cash on Delivery,False,2025,2,2025-02
+ORD-10673,2025-03-31,CUST-1228,Consumer,West,Pune,Fashion,Denim Jacket,2499,1,0.0,2499.0,1007.21,Cash on Delivery,False,2025,3,2025-03
+ORD-11110,2026-06-21,CUST-1056,Corporate,East,Patna,Fashion,Denim Jacket,2499,3,0.0,7497.0,1893.25,UPI,False,2026,6,2026-06
+ORD-10309,2026-03-14,CUST-1094,Consumer,East,Guwahati,Home & Kitchen,Water Purifier Filter,1899,5,5.0,9020.25,2585.5,Cash on Delivery,False,2026,3,2026-03
+ORD-10482,2026-11-22,CUST-1183,Consumer,West,Mumbai,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,273.65,Credit Card,False,2026,11,2026-11
+ORD-10610,2025-04-01,CUST-1085,Small Business,North,Jaipur,Fashion,Cotton T-Shirt,799,2,20.0,1278.4,304.31,Cash on Delivery,False,2025,4,2025-04
+ORD-10321,2025-07-11,CUST-1332,Corporate,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,1671.05,Debit Card,False,2025,7,2025-07
+ORD-10781,2025-07-24,CUST-1107,Small Business,West,Ahmedabad,Electronics,USB-C Hub,1499,1,5.0,1424.05,386.74,UPI,False,2025,7,2025-07
+ORD-10865,2025-05-06,CUST-1095,Corporate,North,Delhi,Fashion,Running Shoes,2999,2,10.0,5398.2,779.01,Credit Card,False,2025,5,2025-05
+ORD-10410,2026-09-28,CUST-1118,Corporate,South,Hyderabad,Office Supplies,Desk Lamp,1199,2,5.0,2278.1,498.94,Debit Card,False,2026,9,2026-09
+ORD-10039,2026-07-21,CUST-1084,Corporate,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,217.35,Debit Card,False,2026,7,2026-07
+ORD-10030,2026-07-15,CUST-1304,Consumer,West,Mumbai,Office Supplies,Notebook Pack,499,3,0.0,1497.0,581.63,Cash on Delivery,False,2026,7,2026-07
+ORD-10242,2025-12-04,CUST-1047,Corporate,East,Patna,Electronics,USB-C Hub,1499,2,15.0,2548.3,700.56,Net Banking,False,2025,12,2025-12
+ORD-10461,2025-01-23,CUST-1082,Small Business,North,Ghaziabad,Fashion,Denim Jacket,2499,1,0.0,2499.0,793.49,Debit Card,False,2025,1,2025-01
+ORD-10136,2026-04-30,CUST-1165,Corporate,North,Lucknow,Office Supplies,Desk Lamp,1199,3,10.0,3237.3,701.83,Cash on Delivery,False,2026,4,2026-04
+ORD-11006,2025-05-25,CUST-1128,Small Business,West,Surat,Electronics,USB-C Hub,1499,2,10.0,2698.2,579.64,Debit Card,False,2025,5,2025-05
+ORD-10433,2025-08-25,CUST-1237,Small Business,North,Jaipur,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1903.7,UPI,False,2025,8,2025-08
+ORD-10003,2025-04-17,CUST-1120,Small Business,South,Kochi,Electronics,Smart Watch,4999,3,0.0,14997.0,3693.86,UPI,False,2025,4,2025-04
+ORD-11181,2026-01-26,CUST-1334,Corporate,East,Patna,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,928.47,UPI,False,2026,1,2026-01
+ORD-10622,2026-04-01,CUST-1222,Small Business,South,Kochi,Office Supplies,Ergonomic Chair,8999,1,10.0,8099.1,2572.75,UPI,False,2026,4,2026-04
+ORD-11050,2025-11-20,CUST-1115,Consumer,West,Pune,Electronics,Smart Watch,4999,2,0.0,9998.0,3315.02,Cash on Delivery,False,2025,11,2025-11
+ORD-11132,2025-06-05,CUST-1213,Consumer,West,Surat,Electronics,USB-C Hub,1499,1,20.0,1199.2,245.46,Cash on Delivery,False,2025,6,2025-06
+ORD-10844,2026-10-28,CUST-1235,Consumer,South,Bengaluru,Fashion,Running Shoes,2999,1,10.0,2699.1,886.95,Net Banking,False,2026,10,2026-10
+ORD-11042,2025-08-04,CUST-1106,Consumer,West,Pune,Electronics,Smart Watch,4999,1,10.0,4499.1,1324.61,Credit Card,False,2025,8,2025-08
+ORD-10486,2026-07-31,CUST-1055,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,3899,3,0.0,11697.0,3898.16,Debit Card,False,2026,7,2026-07
+ORD-10314,2026-09-01,CUST-1058,Corporate,West,Surat,Office Supplies,Ergonomic Chair,8999,1,5.0,8549.05,3201.78,Debit Card,False,2026,9,2026-09
+ORD-10876,2025-05-26,CUST-1093,Consumer,North,Jaipur,Electronics,Wireless Earbuds,2499,3,0.0,7497.0,3146.02,Credit Card,False,2025,5,2025-05
+ORD-10668,2026-01-08,CUST-1113,Corporate,West,Ahmedabad,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1414.23,UPI,False,2026,1,2026-01
+ORD-10708,2025-04-15,CUST-1023,Consumer,South,Kochi,Home & Kitchen,Air Fryer,6499,2,0.0,12998.0,4797.14,Debit Card,False,2025,4,2025-04
+ORD-10005,2025-01-21,CUST-1041,Corporate,North,Delhi,Electronics,USB-C Hub,1499,1,15.0,1274.15,369.43,Credit Card,False,2025,1,2025-01
+ORD-10100,2026-01-27,CUST-1308,Consumer,North,Lucknow,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2912.33,Net Banking,False,2026,1,2026-01
+ORD-10753,2025-03-16,CUST-1309,Small Business,East,Patna,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,470.56,Net Banking,False,2025,3,2025-03
+ORD-10692,2025-08-30,CUST-1213,Consumer,South,Chennai,Electronics,Smart Watch,4999,2,5.0,9498.1,2981.4,Cash on Delivery,False,2025,8,2025-08
+ORD-10722,2025-05-25,CUST-1165,Small Business,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,486.22,Net Banking,False,2025,5,2025-05
+ORD-10832,2025-09-10,CUST-1235,Small Business,North,Delhi,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,1622.78,Credit Card,False,2025,9,2025-09
+ORD-10451,2025-07-23,CUST-1178,Small Business,West,Surat,Fashion,Cotton T-Shirt,799,1,15.0,679.15,107.6,Net Banking,False,2025,7,2025-07
+ORD-10771,2025-05-13,CUST-1170,Small Business,North,Ghaziabad,Fashion,Running Shoes,2999,1,5.0,2849.05,1018.79,UPI,False,2025,5,2025-05
+ORD-10331,2026-06-02,CUST-1180,Corporate,South,Kochi,Fashion,Cotton T-Shirt,799,2,5.0,1518.1,575.2,UPI,False,2026,6,2026-06
+ORD-10227,2025-07-20,CUST-1154,Corporate,South,Kochi,Electronics,Wireless Earbuds,2499,4,0.0,9996.0,3770.58,Net Banking,False,2025,7,2025-07
+ORD-10358,2026-05-05,CUST-1103,Corporate,North,Lucknow,Office Supplies,Notebook Pack,499,5,0.0,2495.0,605.7,Cash on Delivery,False,2026,5,2026-05
+ORD-10542,2025-08-21,CUST-1204,Corporate,West,Mumbai,Home & Kitchen,Electric Kettle,1299,4,20.0,4156.8,682.3,Debit Card,False,2025,8,2025-08
+ORD-11043,2026-11-27,CUST-1236,Corporate,East,Bhubaneswar,Fashion,Running Shoes,2999,2,5.0,5698.1,1764.42,UPI,False,2026,11,2026-11
+ORD-10597,2026-05-15,CUST-1279,Small Business,North,Jaipur,Fashion,Running Shoes,2999,1,10.0,2699.1,819.92,Credit Card,False,2026,5,2026-05
+ORD-10066,2025-01-02,CUST-1328,Consumer,East,Patna,Electronics,Smart Watch,4999,3,5.0,14247.15,5457.75,Net Banking,False,2025,1,2025-01
+ORD-10067,2026-01-25,CUST-1220,Corporate,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,1,10.0,1079.1,358.12,Credit Card,False,2026,1,2026-01
+ORD-10629,2025-07-10,CUST-1130,Small Business,North,Jaipur,Fashion,Running Shoes,2999,3,5.0,8547.15,3189.47,Net Banking,False,2025,7,2025-07
+ORD-10211,2026-11-15,CUST-1173,Consumer,North,Delhi,Office Supplies,Desk Lamp,1199,4,0.0,4796.0,1364.16,Credit Card,False,2026,11,2026-11
+ORD-10012,2025-03-29,CUST-1305,Consumer,North,Lucknow,Fashion,Backpack,1599,1,0.0,1599.0,570.97,UPI,False,2025,3,2025-03
+ORD-10523,2026-10-25,CUST-1195,Corporate,South,Hyderabad,Office Supplies,Desk Lamp,1199,2,10.0,2158.2,352.81,UPI,False,2026,10,2026-10
+ORD-10667,2026-10-30,CUST-1123,Corporate,East,Patna,Home & Kitchen,Electric Kettle,1299,5,10.0,5845.5,1518.55,Net Banking,False,2026,10,2026-10
+ORD-10299,2026-11-19,CUST-1077,Corporate,West,Mumbai,Office Supplies,Notebook Pack,499,2,10.0,898.2,232.25,Credit Card,False,2026,11,2026-11
+ORD-10834,2025-10-30,CUST-1229,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,926.5,UPI,False,2025,10,2025-10
+ORD-11120,2025-06-28,CUST-1263,Corporate,Unknown,Bhubaneswar,Electronics,USB-C Hub,1499,2,15.0,2548.3,401.18,Cash on Delivery,False,2025,6,2025-06
+ORD-11091,2026-02-09,CUST-1330,Corporate,East,Bhubaneswar,Fashion,Cotton T-Shirt,799,5,10.0,3595.5,663.22,Net Banking,False,2026,2,2026-02
+ORD-10735,2025-03-13,CUST-1013,Small Business,North,Delhi,Electronics,Smart Watch,4999,2,0.0,9998.0,4126.32,Debit Card,False,2025,3,2025-03
+ORD-10532,2025-03-03,CUST-1093,Small Business,South,Chennai,Office Supplies,Ergonomic Chair,8999,1,5.0,8549.05,2821.1,UPI,False,2025,3,2025-03
+ORD-11182,2025-12-15,CUST-1193,Small Business,North,Lucknow,Office Supplies,Notebook Pack,499,3,0.0,1497.0,409.77,UPI,False,2025,12,2025-12
+ORD-10598,2026-10-19,CUST-1269,Consumer,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,976.6,Debit Card,False,2026,10,2026-10
+ORD-10545,2026-03-31,CUST-1119,Corporate,West,Surat,Home & Kitchen,Air Fryer,6499,2,10.0,11698.2,3929.09,Credit Card,False,2026,3,2026-03
+ORD-10478,2026-11-21,CUST-1204,Consumer,South,Kochi,Electronics,Smart Watch,4999,5,10.0,22495.5,5176.99,Debit Card,False,2026,11,2026-11
+ORD-11136,2025-12-27,CUST-1320,Consumer,South,Chennai,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,724.95,Credit Card,False,2025,12,2025-12
+ORD-11000,2026-09-29,CUST-1288,Small Business,North,Ghaziabad,Fashion,Backpack,1599,3,5.0,4557.15,902.87,Debit Card,False,2026,9,2026-09
+ORD-10528,2026-06-09,CUST-1231,Corporate,South,Chennai,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,523.95,Cash on Delivery,False,2026,6,2026-06
+ORD-10273,2026-08-10,CUST-1084,Small Business,North,Delhi,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,171.27,Debit Card,False,2026,8,2026-08
+ORD-10390,2026-07-24,CUST-1251,Small Business,North,Jaipur,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1216.25,Cash on Delivery,True,2026,7,2026-07
+ORD-10237,2025-05-27,CUST-1041,Small Business,South,Kochi,Fashion,Cotton T-Shirt,799,1,0.0,799.0,241.12,Net Banking,False,2025,5,2025-05
+ORD-10438,2025-09-04,CUST-1146,Small Business,West,Surat,Electronics,Wireless Earbuds,2499,4,5.0,9496.2,2569.79,Credit Card,False,2025,9,2025-09
+ORD-10002,2025-09-28,CUST-1256,Corporate,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,703.16,UPI,False,2025,9,2025-09
+ORD-10006,2026-09-07,CUST-1313,Small Business,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,745.59,Debit Card,False,2026,9,2026-09
+ORD-10311,2025-01-27,CUST-1318,Small Business,North,Lucknow,Electronics,Wireless Earbuds,2499,2,15.0,4248.3,466.9,Cash on Delivery,False,2025,1,2025-01
+ORD-11045,2025-06-06,CUST-1085,Corporate,South,Chennai,Fashion,Denim Jacket,2499,2,0.0,4998.0,1878.13,Debit Card,False,2025,6,2025-06
+ORD-10818,2025-02-16,CUST-1084,Consumer,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,1,15.0,7649.15,814.3,UPI,False,2025,2,2025-02
+ORD-10990,2025-05-12,CUST-1188,Small Business,East,Guwahati,Fashion,Unspecified Product,799,4,0.0,3196.0,1000.27,Net Banking,False,2025,5,2025-05
+ORD-10630,2026-05-23,CUST-1123,Consumer,South,Chennai,Electronics,Bluetooth Speaker,3299,3,5.0,9402.15,2946.01,Debit Card,False,2026,5,2026-05
+ORD-10215,2026-03-15,CUST-1230,Consumer,South,Bengaluru,Office Supplies,Ergonomic Chair,8999,1,20.0,7199.2,1045.63,Net Banking,False,2026,3,2026-03
+ORD-10767,2026-06-26,CUST-1257,Consumer,North,Lucknow,Electronics,Smart Watch,4999,4,0.0,19996.0,8020.17,UPI,False,2026,6,2026-06
+ORD-10027,2025-11-10,CUST-1040,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,657.03,Cash on Delivery,False,2025,11,2025-11
+ORD-10966,2025-04-05,CUST-1279,Corporate,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,2359.47,Net Banking,False,2025,4,2025-04
+ORD-10552,2025-04-09,CUST-1057,Corporate,West,Mumbai,Electronics,USB-C Hub,1499,2,5.0,2848.1,834.67,Cash on Delivery,False,2025,4,2025-04
+ORD-10803,2026-04-11,CUST-1068,Small Business,North,Jaipur,Office Supplies,Desk Lamp,1199,2,0.0,2398.0,809.52,Net Banking,False,2026,4,2026-04
+ORD-10885,2026-07-08,CUST-1154,Consumer,West,Surat,Fashion,Cotton T-Shirt,799,5,0.0,3995.0,1180.33,UPI,False,2026,7,2026-07
+ORD-10772,2025-05-18,CUST-1088,Consumer,South,Hyderabad,Electronics,USB-C Hub,1499,5,10.0,6745.5,2218.64,Net Banking,False,2025,5,2025-05
+ORD-10755,2025-04-13,CUST-1061,Small Business,West,Surat,Home & Kitchen,Water Purifier Filter,1899,2,0.0,3798.0,1284.06,Cash on Delivery,False,2025,4,2025-04
+ORD-10553,2026-01-31,CUST-1116,Corporate,North,Lucknow,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2049.5,Debit Card,False,2026,1,2026-01
+ORD-10354,2025-10-15,CUST-1239,Small Business,South,Chennai,Fashion,Denim Jacket,2499,1,0.0,2499.0,743.3,UPI,False,2025,10,2025-10
+ORD-11066,2025-10-29,CUST-1318,Consumer,South,Kochi,Electronics,Smart Watch,4999,3,0.0,14997.0,5490.43,UPI,False,2025,10,2025-10
+ORD-10430,2026-07-14,CUST-1287,Consumer,South,Chennai,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,681.32,Credit Card,False,2026,7,2026-07
+ORD-10256,2025-09-11,CUST-1318,Consumer,West,Surat,Electronics,USB-C Hub,1499,5,0.0,7495.0,2326.77,Cash on Delivery,False,2025,9,2025-09
+ORD-10291,2025-10-04,CUST-1209,Small Business,East,Patna,Home & Kitchen,Water Purifier Filter,1899,3,15.0,4842.45,947.97,Cash on Delivery,False,2025,10,2025-10
+ORD-10025,2025-06-10,CUST-1178,Corporate,West,Mumbai,Electronics,Wireless Earbuds,2499,2,5.0,4748.1,1324.44,UPI,False,2025,6,2025-06
+ORD-10336,2026-05-12,CUST-1028,Corporate,West,Ahmedabad,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,2195.43,Cash on Delivery,False,2026,5,2026-05
+ORD-11159,2025-01-19,CUST-1143,Corporate,East,Guwahati,Fashion,Backpack,1599,1,10.0,1439.1,269.02,Net Banking,False,2025,1,2025-01
+ORD-10047,2025-10-01,CUST-1317,Small Business,West,Pune,Fashion,Backpack,1599,3,0.0,4797.0,1371.57,Debit Card,False,2025,10,2025-10
+ORD-10318,2026-10-21,CUST-1112,Corporate,South,Kochi,Electronics,Smart Watch,4999,2,0.0,9998.0,2951.41,UPI,False,2026,10,2026-10
+ORD-10106,2025-08-19,CUST-1097,Corporate,West,Mumbai,Electronics,Wireless Earbuds,2499,4,15.0,8496.6,2546.15,Credit Card,False,2025,8,2025-08
+ORD-10872,2026-01-29,CUST-1187,Small Business,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1793.85,UPI,False,2026,1,2026-01
+ORD-10055,2025-12-06,CUST-1282,Corporate,West,Pune,Office Supplies,Notebook Pack,499,2,10.0,898.2,173.03,Credit Card,False,2025,12,2025-12
+ORD-11089,2026-02-11,CUST-1068,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1304.29,Credit Card,False,2026,2,2026-02
+ORD-10213,2026-02-20,CUST-1044,Small Business,West,Surat,Electronics,USB-C Hub,1499,1,0.0,1499.0,474.92,Cash on Delivery,False,2026,2,2026-02
+ORD-10120,2026-04-07,CUST-1010,Consumer,East,Kolkata,Electronics,Bluetooth Speaker,3299,1,15.0,2804.15,756.11,Debit Card,False,2026,4,2026-04
+ORD-10582,2026-10-15,CUST-1188,Small Business,North,Lucknow,Fashion,Denim Jacket,2499,1,0.0,2499.0,834.17,Debit Card,False,2026,10,2026-10
+ORD-10506,2026-05-16,CUST-1343,Consumer,South,Chennai,Fashion,Backpack,1599,1,0.0,1599.0,554.28,Debit Card,False,2026,5,2026-05
+ORD-10538,2025-06-26,CUST-1188,Consumer,West,Ahmedabad,Electronics,Wireless Earbuds,2499,4,0.0,9996.0,3719.22,Debit Card,False,2025,6,2025-06
+ORD-10072,2026-07-10,CUST-1221,Corporate,East,Kolkata,Home & Kitchen,Electric Kettle,1299,5,15.0,5520.75,566.06,UPI,False,2026,7,2026-07
+ORD-10999,2026-11-22,CUST-1206,Small Business,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,4,0.0,13996.0,3428.43,UPI,False,2026,11,2026-11
+ORD-10181,2026-01-09,CUST-1325,Corporate,South,Kochi,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,3014.15,Debit Card,False,2026,1,2026-01
+ORD-10874,2025-08-21,CUST-1297,Consumer,South,Hyderabad,Fashion,Denim Jacket,2499,5,0.0,12495.0,4196.75,Debit Card,False,2025,8,2025-08
+ORD-10447,2025-03-10,CUST-1285,Corporate,West,Ahmedabad,Fashion,Cotton T-Shirt,799,1,10.0,719.1,104.67,UPI,False,2025,3,2025-03
+ORD-10922,2026-08-29,CUST-1260,Consumer,East,Guwahati,Office Supplies,Ergonomic Chair,8999,2,10.0,16198.2,4705.61,Cash on Delivery,False,2026,8,2026-08
+ORD-10808,2026-05-28,CUST-1076,Consumer,North,Lucknow,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,350.46,Cash on Delivery,False,2026,5,2026-05
+ORD-10830,2025-01-08,CUST-1234,Consumer,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1013.22,Net Banking,False,2025,1,2025-01
+ORD-10581,2025-06-23,CUST-1022,Corporate,West,Surat,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1540.41,Cash on Delivery,False,2025,6,2025-06
+ORD-10974,2026-08-11,CUST-1343,Small Business,West,Pune,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1231.38,Net Banking,False,2026,8,2026-08
+ORD-10519,2025-04-09,CUST-1226,Consumer,East,Kolkata,Office Supplies,Desk Lamp,1199,2,5.0,2278.1,573.8,Net Banking,False,2025,4,2025-04
+ORD-10325,2025-06-21,CUST-1256,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,4527.61,Net Banking,True,2025,6,2025-06
+ORD-10615,2025-06-22,CUST-1104,Corporate,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,2,20.0,5278.4,1179.02,UPI,False,2025,6,2025-06
+ORD-10958,2026-08-19,CUST-1046,Small Business,East,Patna,Fashion,Denim Jacket,2499,1,15.0,2124.15,282.93,Cash on Delivery,False,2026,8,2026-08
+ORD-10316,2026-04-26,CUST-1013,Consumer,South,Kochi,Electronics,Mechanical Keyboard,3899,3,5.0,11112.15,3500.45,Credit Card,False,2026,4,2026-04
+ORD-10801,2026-02-07,CUST-1004,Corporate,South,Kochi,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,739.99,Credit Card,False,2026,2,2026-02
+ORD-10855,2025-01-15,CUST-1249,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,2,0.0,9998.0,2354.38,Net Banking,False,2025,1,2025-01
+ORD-10554,2025-01-25,CUST-1226,Corporate,North,Jaipur,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2074.31,UPI,False,2025,1,2025-01
+ORD-10706,2026-04-06,CUST-1257,Small Business,South,Kochi,Electronics,USB-C Hub,1499,1,20.0,1199.2,313.37,Cash on Delivery,False,2026,4,2026-04
+ORD-11040,2025-06-08,CUST-1164,Small Business,Unknown,Hyderabad,Fashion,Backpack,1599,3,0.0,4797.0,1445.67,Net Banking,True,2025,6,2025-06
+ORD-10959,2025-11-17,CUST-1175,Corporate,South,Hyderabad,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,1580.59,Cash on Delivery,False,2025,11,2025-11
+ORD-10847,2025-11-08,CUST-1266,Corporate,North,Jaipur,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1932.13,UPI,False,2025,11,2025-11
+ORD-10060,2026-05-24,CUST-1312,Small Business,South,Hyderabad,Fashion,Running Shoes,2999,2,10.0,5398.2,1073.18,Net Banking,False,2026,5,2026-05
+ORD-10917,2026-04-13,CUST-1008,Consumer,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,3,10.0,3507.3,1163.03,Debit Card,False,2026,4,2026-04
+ORD-10092,2025-12-10,CUST-1316,Consumer,North,Ghaziabad,Fashion,Denim Jacket,2499,1,10.0,2249.1,512.5,Net Banking,False,2025,12,2025-12
+ORD-10886,2026-03-01,CUST-1074,Small Business,South,Bengaluru,Electronics,Bluetooth Speaker,3299,3,0.0,9897.0,2539.81,Net Banking,False,2026,3,2026-03
+ORD-10424,2025-02-27,CUST-1045,Consumer,North,Delhi,Fashion,Denim Jacket,2499,5,0.0,12495.0,3063.01,UPI,False,2025,2,2025-02
+ORD-10351,2025-11-19,CUST-1014,Small Business,South,Chennai,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,392.0,Cash on Delivery,False,2025,11,2025-11
+ORD-10964,2026-02-23,CUST-1311,Corporate,South,Chennai,Fashion,Cotton T-Shirt,799,1,0.0,799.0,267.17,Credit Card,False,2026,2,2026-02
+ORD-10280,2025-04-22,CUST-1137,Small Business,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,678.33,UPI,False,2025,4,2025-04
+ORD-10453,2026-04-19,CUST-1151,Corporate,West,Ahmedabad,Fashion,Running Shoes,2999,1,15.0,2549.15,374.65,Credit Card,False,2026,4,2026-04
+ORD-10429,2025-04-28,CUST-1088,Small Business,South,Hyderabad,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,937.32,Debit Card,False,2025,4,2025-04
+ORD-10359,2026-01-21,CUST-1098,Small Business,East,Bhubaneswar,Electronics,Smart Watch,4999,1,10.0,4499.1,1201.53,Cash on Delivery,False,2026,1,2026-01
+ORD-11048,2025-06-06,CUST-1335,Corporate,North,Delhi,Office Supplies,Notebook Pack,499,3,0.0,1497.0,481.97,Net Banking,False,2025,6,2025-06
+ORD-10566,2026-02-02,CUST-1257,Consumer,East,Patna,Electronics,Smart Watch,4999,1,0.0,4999.0,1444.2,Debit Card,False,2026,2,2026-02
+ORD-10859,2025-01-28,CUST-1012,Small Business,North,Jaipur,Office Supplies,Notebook Pack,499,1,15.0,424.15,100.15,UPI,False,2025,1,2025-01
+ORD-10738,2025-09-07,CUST-1201,Corporate,West,Surat,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,510.54,Credit Card,False,2025,9,2025-09
+ORD-10761,2026-03-23,CUST-1274,Small Business,South,Chennai,Electronics,USB-C Hub,1499,3,0.0,4497.0,1036.62,UPI,False,2026,3,2026-03
+ORD-11195,2026-02-22,CUST-1016,Corporate,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,295.74,UPI,False,2026,2,2026-02
+ORD-10182,2026-11-03,CUST-1051,Corporate,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,20.0,2799.2,479.96,Debit Card,False,2026,11,2026-11
+ORD-10848,2025-01-07,CUST-1157,Corporate,North,Delhi,Home & Kitchen,Water Purifier Filter,1899,5,20.0,7596.0,589.14,Net Banking,False,2025,1,2025-01
+ORD-10465,2025-08-11,CUST-1285,Consumer,South,Chennai,Electronics,Wireless Earbuds,2499,4,5.0,9496.2,1973.37,Credit Card,False,2025,8,2025-08
+ORD-10110,2025-07-20,CUST-1008,Corporate,East,Bhubaneswar,Fashion,Unspecified Product,2499,1,0.0,2499.0,719.56,Net Banking,False,2025,7,2025-07
+ORD-10370,2026-05-21,CUST-1284,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,3899,3,20.0,9357.6,2350.25,Cash on Delivery,False,2026,5,2026-05
+ORD-10239,2026-05-04,CUST-1181,Small Business,East,Kolkata,Fashion,Backpack,1599,3,5.0,4557.15,1330.41,Cash on Delivery,False,2026,5,2026-05
+ORD-10730,2026-03-25,CUST-1052,Corporate,North,Lucknow,Electronics,Wireless Earbuds,2499,2,5.0,4748.1,1100.89,UPI,False,2026,3,2026-03
+ORD-10650,2026-02-06,CUST-1273,Consumer,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,873.99,Net Banking,True,2026,2,2026-02
+ORD-10613,2025-05-06,CUST-1169,Consumer,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,5.0,1518.1,346.72,Debit Card,False,2025,5,2025-05
+ORD-10204,2026-07-20,CUST-1294,Consumer,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1823.1,Credit Card,False,2026,7,2026-07
+ORD-11183,2025-01-08,CUST-1269,Small Business,East,Kolkata,Electronics,Smart Watch,4999,3,10.0,13497.3,3706.65,Net Banking,False,2025,1,2025-01
+ORD-10261,2025-01-09,CUST-1248,Corporate,North,Jaipur,Electronics,Smart Watch,4999,2,0.0,9998.0,2321.42,Net Banking,False,2025,1,2025-01
+ORD-10514,2026-11-07,CUST-1300,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,3,15.0,9942.45,2414.48,Cash on Delivery,False,2026,11,2026-11
+ORD-10670,2025-05-02,CUST-1204,Consumer,South,Chennai,Office Supplies,Desk Lamp,1199,2,10.0,2158.2,469.04,Debit Card,False,2025,5,2025-05
+ORD-10339,2026-08-30,CUST-1137,Small Business,South,Kochi,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,349.94,Net Banking,False,2026,8,2026-08
+ORD-10741,2025-04-28,CUST-1339,Corporate,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,436.75,Credit Card,False,2025,4,2025-04
+ORD-10570,2025-06-12,CUST-1014,Consumer,North,Jaipur,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,1985.09,UPI,False,2025,6,2025-06
+ORD-10711,2026-01-20,CUST-1290,Small Business,North,Lucknow,Home & Kitchen,Electric Kettle,1299,3,10.0,3507.3,871.19,Credit Card,False,2026,1,2026-01
+ORD-10183,2026-08-31,CUST-1035,Small Business,North,Delhi,Electronics,USB-C Hub,1499,3,5.0,4272.15,1326.79,Net Banking,False,2026,8,2026-08
+ORD-10137,2026-02-11,CUST-1161,Corporate,North,Jaipur,Fashion,Running Shoes,2999,2,5.0,5698.1,1053.24,Cash on Delivery,False,2026,2,2026-02
+ORD-11177,2025-03-28,CUST-1281,Consumer,North,Lucknow,Fashion,Denim Jacket,2499,2,5.0,4748.1,898.93,Debit Card,False,2025,3,2025-03
+ORD-10728,2026-11-16,CUST-1307,Corporate,West,Surat,Fashion,Denim Jacket,2499,2,10.0,4498.2,643.76,UPI,False,2026,11,2026-11
+ORD-10858,2026-04-30,CUST-1243,Corporate,South,Hyderabad,Home & Kitchen,Air Fryer,6499,1,10.0,5849.1,1011.7,UPI,False,2026,4,2026-04
+ORD-10080,2025-10-23,CUST-1060,Small Business,Unknown,Surat,Home & Kitchen,Mixer Grinder,3499,3,0.0,10497.0,2681.74,Credit Card,False,2025,10,2025-10
+ORD-10643,2025-07-22,CUST-1191,Small Business,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1456.93,Debit Card,False,2025,7,2025-07
+ORD-10816,2025-03-14,CUST-1163,Small Business,East,Kolkata,Electronics,Wireless Earbuds,2499,1,20.0,1999.2,284.95,Debit Card,False,2025,3,2025-03
+ORD-11080,2025-05-07,CUST-1313,Small Business,East,Kolkata,Electronics,USB-C Hub,1499,1,10.0,1349.1,418.14,Credit Card,False,2025,5,2025-05
+ORD-10029,2025-09-10,CUST-1056,Corporate,North,Delhi,Electronics,USB-C Hub,1499,1,5.0,1424.05,307.39,Debit Card,False,2025,9,2025-09
+ORD-10572,2025-08-23,CUST-1129,Small Business,East,Bhubaneswar,Fashion,Running Shoes,2999,1,0.0,2999.0,854.0,Credit Card,False,2025,8,2025-08
+ORD-10165,2026-01-20,CUST-1061,Corporate,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,942.69,Credit Card,False,2026,1,2026-01
+ORD-10307,2025-12-31,CUST-1339,Consumer,North,Delhi,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,1748.09,Net Banking,False,2025,12,2025-12
+ORD-10811,2026-06-08,CUST-1333,Consumer,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,2,0.0,2398.0,995.71,Credit Card,False,2026,6,2026-06
+ORD-10481,2026-06-29,CUST-1318,Consumer,North,Lucknow,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,671.71,Net Banking,False,2026,6,2026-06
+ORD-10346,2025-11-19,CUST-1311,Consumer,South,Bengaluru,Electronics,Bluetooth Speaker,3299,3,0.0,9897.0,3014.91,Debit Card,False,2025,11,2025-11
+ORD-10334,2025-10-07,CUST-1056,Corporate,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,164.57,Credit Card,False,2025,10,2025-10
+ORD-10285,2025-12-04,CUST-1118,Consumer,East,Guwahati,Fashion,Running Shoes,2999,4,0.0,11996.0,4732.69,Cash on Delivery,False,2025,12,2025-12
+ORD-10982,2025-09-27,CUST-1080,Small Business,South,Kochi,Electronics,Bluetooth Speaker,3299,4,15.0,11216.6,1517.85,Credit Card,False,2025,9,2025-09
+ORD-10097,2025-05-19,CUST-1160,Consumer,North,Lucknow,Office Supplies,Ergonomic Chair,8999,4,15.0,30596.6,7719.32,Debit Card,False,2025,5,2025-05
+ORD-11106,2025-04-27,CUST-1180,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,679.53,Credit Card,False,2025,4,2025-04
+ORD-11053,2026-02-15,CUST-1263,Consumer,East,Patna,Electronics,Smart Watch,4999,2,10.0,8998.2,2138.07,Cash on Delivery,False,2026,2,2026-02
+ORD-10943,2026-10-16,CUST-1043,Consumer,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,1,20.0,3119.2,552.81,Cash on Delivery,False,2026,10,2026-10
+ORD-10621,2026-04-21,CUST-1120,Consumer,West,Pune,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,612.11,Credit Card,False,2026,4,2026-04
+ORD-11158,2026-02-28,CUST-1030,Corporate,North,Lucknow,Home & Kitchen,Electric Kettle,1299,5,0.0,6495.0,2563.5,Debit Card,False,2026,2,2026-02
+ORD-10887,2026-09-05,CUST-1202,Consumer,South,Kochi,Fashion,Cotton T-Shirt,799,1,0.0,799.0,324.45,UPI,False,2026,9,2026-09
+ORD-10868,2026-06-09,CUST-1042,Consumer,North,Ghaziabad,Electronics,Smart Watch,4999,3,5.0,14247.15,4633.43,Net Banking,False,2026,6,2026-06
+ORD-10780,2026-03-26,CUST-1242,Small Business,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,3,15.0,4842.45,877.6,UPI,True,2026,3,2026-03
+ORD-10710,2026-05-26,CUST-1020,Consumer,East,Patna,Fashion,Running Shoes,2999,1,10.0,2699.1,928.45,Credit Card,False,2026,5,2026-05
+ORD-10065,2026-01-23,CUST-1119,Corporate,North,Lucknow,Electronics,USB-C Hub,1499,5,0.0,7495.0,2156.11,Debit Card,True,2026,1,2026-01
+ORD-10813,2025-02-15,CUST-1095,Consumer,West,Ahmedabad,Fashion,Denim Jacket,2499,3,0.0,7497.0,2983.55,UPI,False,2025,2,2025-02
+ORD-11054,2025-04-05,CUST-1252,Small Business,South,Bengaluru,Electronics,Smart Watch,4999,2,20.0,7998.4,1452.95,Credit Card,False,2025,4,2025-04
+ORD-10649,2026-03-17,CUST-1235,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,1,10.0,4499.1,1157.11,UPI,False,2026,3,2026-03
+ORD-11100,2026-03-07,CUST-1008,Corporate,West,Mumbai,Office Supplies,Unspecified Product,499,4,0.0,1996.0,613.69,Cash on Delivery,False,2026,3,2026-03
+ORD-11115,2026-04-20,CUST-1198,Corporate,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,649.49,Debit Card,False,2026,4,2026-04
+ORD-10302,2026-01-10,CUST-1114,Consumer,West,Pune,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1458.56,Net Banking,False,2026,1,2026-01
+ORD-10254,2025-01-02,CUST-1289,Consumer,North,Lucknow,Electronics,USB-C Hub,1499,1,0.0,1499.0,515.22,Net Banking,False,2025,1,2025-01
+ORD-10991,2026-08-24,CUST-1060,Corporate,North,Lucknow,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,322.18,Credit Card,False,2026,8,2026-08
+ORD-10963,2026-07-04,CUST-1084,Corporate,North,Delhi,Electronics,Mechanical Keyboard,3899,1,15.0,3314.15,444.08,Debit Card,False,2026,7,2026-07
+ORD-10312,2025-08-14,CUST-1179,Consumer,West,Surat,Electronics,USB-C Hub,1499,3,15.0,3822.45,1101.57,Credit Card,False,2025,8,2025-08
+ORD-10908,2025-05-17,CUST-1136,Corporate,North,Delhi,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,268.87,UPI,False,2025,5,2025-05
+ORD-10221,2025-10-07,CUST-1301,Small Business,East,Kolkata,Electronics,Mechanical Keyboard,3899,2,15.0,6628.3,784.18,Debit Card,False,2025,10,2025-10
+ORD-10477,2026-10-26,CUST-1226,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,3899,2,5.0,7408.1,2653.65,Net Banking,False,2026,10,2026-10
+ORD-10388,2025-05-30,CUST-1199,Corporate,East,Guwahati,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,813.66,Net Banking,False,2025,5,2025-05
+ORD-10235,2025-12-12,CUST-1221,Consumer,West,Mumbai,Electronics,Smart Watch,4999,5,0.0,24995.0,7100.83,Debit Card,False,2025,12,2025-12
+ORD-11058,2025-03-10,CUST-1241,Small Business,North,Jaipur,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,542.96,Debit Card,False,2025,3,2025-03
+ORD-10636,2026-07-10,CUST-1024,Consumer,North,Delhi,Electronics,Smart Watch,4999,5,0.0,24995.0,7305.18,Credit Card,False,2026,7,2026-07
+ORD-10898,2025-10-04,CUST-1348,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,736.62,UPI,False,2025,10,2025-10
+ORD-10305,2025-02-07,CUST-1246,Consumer,West,Ahmedabad,Fashion,Denim Jacket,2499,1,20.0,1999.2,59.42,Credit Card,False,2025,2,2025-02
+ORD-11127,2025-06-26,CUST-1094,Small Business,West,Pune,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1200.78,Credit Card,False,2025,6,2025-06
+ORD-10573,2026-10-20,CUST-1314,Corporate,South,Bengaluru,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,1745.97,Credit Card,False,2026,10,2026-10
+ORD-11102,2025-05-17,CUST-1109,Corporate,West,Mumbai,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,2226.66,Credit Card,False,2025,5,2025-05
+ORD-10947,2026-05-26,CUST-1047,Consumer,North,Jaipur,Fashion,Running Shoes,2999,1,0.0,2999.0,936.85,Debit Card,False,2026,5,2026-05
+ORD-11155,2026-04-22,CUST-1113,Small Business,East,Bhubaneswar,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,1072.94,UPI,False,2026,4,2026-04
+ORD-10249,2025-09-20,CUST-1168,Small Business,West,Mumbai,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,1406.31,Cash on Delivery,False,2025,9,2025-09
+ORD-10836,2025-02-25,CUST-1235,Consumer,North,Lucknow,Electronics,Smart Watch,4999,2,10.0,8998.2,2607.97,Credit Card,False,2025,2,2025-02
+ORD-10614,2026-03-27,CUST-1332,Corporate,East,Bhubaneswar,Office Supplies,Notebook Pack,499,2,0.0,998.0,227.08,Cash on Delivery,False,2026,3,2026-03
+ORD-10071,2026-02-06,CUST-1110,Corporate,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,769.78,Credit Card,False,2026,2,2026-02
+ORD-10094,2026-10-10,CUST-1206,Corporate,West,Surat,Fashion,Denim Jacket,2499,1,0.0,2499.0,702.24,Credit Card,False,2026,10,2026-10
+ORD-10849,2025-01-03,CUST-1095,Small Business,North,Ghaziabad,Fashion,Cotton T-Shirt,799,3,15.0,2037.45,209.13,Debit Card,False,2025,1,2025-01
+ORD-10033,2026-05-26,CUST-1223,Corporate,South,Hyderabad,Electronics,USB-C Hub,1499,2,20.0,2398.4,280.72,Net Banking,False,2026,5,2026-05
+ORD-10892,2026-03-19,CUST-1146,Small Business,South,Hyderabad,Fashion,Denim Jacket,2499,1,0.0,2499.0,1035.0,Credit Card,False,2026,3,2026-03
+ORD-10448,2025-02-16,CUST-1075,Corporate,North,Ghaziabad,Fashion,Backpack,1599,1,0.0,1599.0,651.21,Cash on Delivery,False,2025,2,2025-02
+ORD-10445,2025-10-12,CUST-1030,Small Business,West,Surat,Office Supplies,Notebook Pack,499,1,10.0,449.1,95.65,UPI,False,2025,10,2025-10
+ORD-10850,2026-09-15,CUST-1133,Small Business,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,475.39,Cash on Delivery,False,2026,9,2026-09
+ORD-10605,2025-09-09,CUST-1099,Corporate,East,Patna,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,555.77,Net Banking,False,2025,9,2025-09
+ORD-10787,2025-04-05,CUST-1219,Consumer,North,Delhi,Electronics,USB-C Hub,1499,2,0.0,2998.0,1178.69,Debit Card,False,2025,4,2025-04
+ORD-10077,2026-04-01,CUST-1241,Corporate,South,Hyderabad,Fashion,Backpack,1599,3,0.0,4797.0,1731.45,Cash on Delivery,False,2026,4,2026-04
+ORD-10084,2025-07-07,CUST-1109,Corporate,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,1576.23,Net Banking,False,2025,7,2025-07
+ORD-10557,2026-07-19,CUST-1176,Corporate,East,Kolkata,Office Supplies,Notebook Pack,499,1,5.0,474.05,171.32,UPI,False,2026,7,2026-07
+ORD-10082,2025-02-22,CUST-1138,Consumer,North,Delhi,Electronics,USB-C Hub,1499,2,10.0,2698.2,631.56,Cash on Delivery,False,2025,2,2025-02
+ORD-10457,2026-09-04,CUST-1245,Corporate,North,Delhi,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,3711.73,Debit Card,False,2026,9,2026-09
+ORD-10759,2025-12-01,CUST-1038,Consumer,South,Chennai,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,381.49,Net Banking,False,2025,12,2025-12
+ORD-10436,2026-03-23,CUST-1030,Consumer,East,Patna,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,963.7,Net Banking,False,2026,3,2026-03
+ORD-10940,2026-07-13,CUST-1250,Consumer,East,Bhubaneswar,Fashion,Denim Jacket,2499,2,15.0,4248.3,1060.08,Debit Card,False,2026,7,2026-07
+ORD-10920,2026-10-08,CUST-1240,Small Business,East,Guwahati,Home & Kitchen,Water Purifier Filter,1899,3,15.0,4842.45,1406.57,Cash on Delivery,False,2026,10,2026-10
+ORD-10404,2025-07-15,CUST-1306,Corporate,East,Kolkata,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,2834.22,Debit Card,False,2025,7,2025-07
+ORD-11061,2025-09-11,CUST-1178,Consumer,South,Chennai,Electronics,Wireless Earbuds,2499,2,5.0,4748.1,1702.52,Cash on Delivery,False,2025,9,2025-09
+ORD-11001,2026-02-26,CUST-1312,Corporate,West,Surat,Fashion,Cotton T-Shirt,799,1,5.0,759.05,210.6,Debit Card,False,2026,2,2026-02
+ORD-10934,2026-02-14,CUST-1187,Consumer,South,Kochi,Electronics,Smart Watch,4999,4,5.0,18996.2,5750.48,Net Banking,False,2026,2,2026-02
+ORD-10104,2026-01-14,CUST-1256,Small Business,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,770.25,Cash on Delivery,False,2026,1,2026-01
+ORD-10593,2026-10-10,CUST-1298,Consumer,West,Pune,Fashion,Cotton T-Shirt,799,1,10.0,719.1,160.53,Net Banking,False,2026,10,2026-10
+ORD-10712,2026-02-09,CUST-1072,Corporate,West,Pune,Electronics,Smart Watch,4999,2,0.0,9998.0,2275.15,Cash on Delivery,False,2026,2,2026-02
+ORD-10062,2025-07-25,CUST-1181,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1950.88,Debit Card,False,2025,7,2025-07
+ORD-10281,2026-05-25,CUST-1141,Corporate,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,0.0,1598.0,511.32,UPI,False,2026,5,2026-05
+ORD-11072,2025-07-29,CUST-1217,Consumer,East,Bhubaneswar,Electronics,Wireless Earbuds,2499,3,0.0,7497.0,2952.55,Credit Card,False,2025,7,2025-07
+ORD-10238,2025-05-28,CUST-1040,Small Business,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1371.22,Cash on Delivery,False,2025,5,2025-05
+ORD-10223,2025-07-17,CUST-1248,Corporate,South,Hyderabad,Fashion,Backpack,1599,2,20.0,2558.4,385.48,UPI,False,2025,7,2025-07
+ORD-10145,2026-11-30,CUST-1316,Corporate,North,Lucknow,Fashion,Denim Jacket,2499,1,15.0,2124.15,414.74,Net Banking,False,2026,11,2026-11
+ORD-11135,2025-03-25,CUST-1050,Corporate,East,Patna,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,682.56,Net Banking,False,2025,3,2025-03
+ORD-10373,2025-01-20,CUST-1034,Consumer,South,Kochi,Fashion,Running Shoes,2999,3,5.0,8547.15,2721.53,Debit Card,False,2025,1,2025-01
+ORD-10118,2026-07-01,CUST-1118,Small Business,North,Lucknow,Fashion,Denim Jacket,2499,3,10.0,6747.3,1481.5,Cash on Delivery,False,2026,7,2026-07
+ORD-10935,2025-04-28,CUST-1028,Corporate,West,Pune,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,409.06,Credit Card,False,2025,4,2025-04
+ORD-10250,2025-05-24,CUST-1204,Small Business,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,302.81,Debit Card,False,2025,5,2025-05
+ORD-11173,2026-10-05,CUST-1178,Small Business,South,Bengaluru,Office Supplies,Desk Lamp,1199,1,15.0,1019.15,120.46,Cash on Delivery,False,2026,10,2026-10
+ORD-10009,2025-08-03,CUST-1069,Consumer,East,Bhubaneswar,Fashion,Backpack,1599,1,10.0,1439.1,212.08,Credit Card,False,2025,8,2025-08
+ORD-10449,2025-04-04,CUST-1059,Small Business,North,Ghaziabad,Electronics,Bluetooth Speaker,3299,3,20.0,7917.6,1557.95,UPI,False,2025,4,2025-04
+ORD-10903,2025-12-16,CUST-1037,Consumer,South,Chennai,Fashion,Running Shoes,2999,2,5.0,5698.1,1968.2,Credit Card,False,2025,12,2025-12
+ORD-10389,2025-11-10,CUST-1256,Small Business,West,Pune,Office Supplies,Desk Lamp,1199,1,15.0,1019.15,169.08,Debit Card,False,2025,11,2025-11
+ORD-11192,2026-09-01,CUST-1308,Consumer,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1216.97,Debit Card,False,2026,9,2026-09
+ORD-10931,2025-10-27,CUST-1143,Small Business,North,Lucknow,Office Supplies,Notebook Pack,499,3,15.0,1272.45,267.36,Credit Card,False,2025,10,2025-10
+ORD-10460,2025-12-23,CUST-1157,Corporate,West,Pune,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,1992.81,Debit Card,False,2025,12,2025-12
+ORD-11121,2025-07-01,CUST-1106,Small Business,West,Mumbai,Fashion,Running Shoes,2999,1,10.0,2699.1,784.79,Cash on Delivery,False,2025,7,2025-07
+ORD-10144,2025-06-09,CUST-1008,Consumer,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1338.91,Net Banking,False,2025,6,2025-06
+ORD-10501,2026-08-25,CUST-1294,Corporate,North,Delhi,Electronics,Mechanical Keyboard,3899,4,5.0,14816.2,4747.78,Cash on Delivery,False,2026,8,2026-08
+ORD-11124,2025-06-29,CUST-1265,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,850.03,Cash on Delivery,False,2025,6,2025-06
+ORD-10539,2026-09-04,CUST-1047,Small Business,South,Hyderabad,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1244.17,Debit Card,False,2026,9,2026-09
+ORD-10177,2025-08-13,CUST-1288,Small Business,South,Hyderabad,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,576.56,Debit Card,False,2025,8,2025-08
+ORD-11175,2025-06-11,CUST-1112,Consumer,North,Delhi,Home & Kitchen,Electric Kettle,1299,2,10.0,2338.2,565.08,Debit Card,False,2025,6,2025-06
+ORD-10720,2026-04-03,CUST-1239,Corporate,Unknown,Kochi,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,293.91,Credit Card,False,2026,4,2026-04
+ORD-11024,2026-04-23,CUST-1310,Consumer,North,Ghaziabad,Electronics,USB-C Hub,1499,1,5.0,1424.05,528.59,Net Banking,False,2026,4,2026-04
+ORD-10007,2025-05-02,CUST-1190,Corporate,East,Guwahati,Fashion,Running Shoes,2999,1,15.0,2549.15,558.55,Credit Card,False,2025,5,2025-05
+ORD-10575,2025-01-09,CUST-1301,Corporate,North,Delhi,Home & Kitchen,Mixer Grinder,3499,3,10.0,9447.3,2901.94,Cash on Delivery,False,2025,1,2025-01
+ORD-11103,2025-07-21,CUST-1173,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,699.64,Net Banking,False,2025,7,2025-07
+ORD-10357,2025-06-04,CUST-1194,Small Business,South,Kochi,Fashion,Backpack,1599,1,0.0,1599.0,505.84,Debit Card,False,2025,6,2025-06
+ORD-10329,2025-02-15,CUST-1246,Corporate,West,Mumbai,Home & Kitchen,Air Fryer,6499,3,10.0,17547.3,3839.92,UPI,False,2025,2,2025-02
+ORD-10994,2026-02-06,CUST-1206,Consumer,North,Delhi,Fashion,Running Shoes,2999,2,0.0,5998.0,1399.56,Net Banking,False,2026,2,2026-02
+ORD-10857,2026-09-23,CUST-1148,Corporate,East,Bhubaneswar,Electronics,Smart Watch,4999,2,0.0,9998.0,3699.55,Cash on Delivery,False,2026,9,2026-09
+ORD-10258,2026-03-29,CUST-1157,Small Business,North,Lucknow,Home & Kitchen,Electric Kettle,1299,5,10.0,5845.5,1978.4,Net Banking,False,2026,3,2026-03
+ORD-11170,2026-10-06,CUST-1264,Small Business,West,Mumbai,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,373.91,Credit Card,True,2026,10,2026-10
+ORD-10921,2025-04-28,CUST-1027,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,2,0.0,9998.0,3011.99,Cash on Delivery,False,2025,4,2025-04
+ORD-10798,2025-03-02,CUST-1203,Consumer,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,712.28,Cash on Delivery,False,2025,3,2025-03
+ORD-10620,2026-10-22,CUST-1151,Corporate,West,Pune,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,1074.09,UPI,False,2026,10,2026-10
+ORD-11194,2025-09-21,CUST-1025,Consumer,East,Guwahati,Electronics,Mechanical Keyboard,3899,1,15.0,3314.15,541.83,Debit Card,False,2025,9,2025-09
+ORD-10525,2025-02-06,CUST-1037,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1050.59,Debit Card,False,2025,2,2025-02
+ORD-11179,2026-04-21,CUST-1217,Corporate,North,Ghaziabad,Electronics,USB-C Hub,1499,3,20.0,3597.6,559.53,Net Banking,False,2026,4,2026-04
+ORD-10679,2025-02-10,CUST-1195,Corporate,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,2021.7,UPI,False,2025,2,2025-02
+ORD-10774,2026-02-05,CUST-1341,Corporate,North,Jaipur,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,1009.24,Net Banking,False,2026,2,2026-02
+ORD-11157,2025-05-24,CUST-1236,Corporate,South,Hyderabad,Fashion,Denim Jacket,2499,2,5.0,4748.1,1229.23,Net Banking,False,2025,5,2025-05
+ORD-10440,2025-06-03,CUST-1037,Corporate,North,Jaipur,Electronics,Unspecified Product,1499,1,0.0,1499.0,504.78,Net Banking,False,2025,6,2025-06
+ORD-10531,2025-09-30,CUST-1312,Corporate,South,Chennai,Office Supplies,Notebook Pack,499,1,10.0,449.1,67.17,Net Banking,False,2025,9,2025-09
+ORD-10992,2025-02-11,CUST-1229,Consumer,East,Patna,Home & Kitchen,Water Purifier Filter,1899,2,5.0,3608.1,1019.26,Credit Card,False,2025,2,2025-02
+ORD-10228,2025-05-04,CUST-1247,Consumer,West,Mumbai,Office Supplies,Desk Lamp,1199,2,5.0,2278.1,430.25,Credit Card,False,2025,5,2025-05
+ORD-11057,2025-10-10,CUST-1337,Consumer,South,Chennai,Office Supplies,Desk Lamp,1199,2,5.0,2278.1,731.05,Net Banking,False,2025,10,2025-10
+ORD-10212,2026-11-03,CUST-1028,Corporate,South,Kochi,Fashion,Backpack,1599,2,20.0,2558.4,670.17,UPI,False,2026,11,2026-11
+ORD-10079,2025-09-09,CUST-1121,Consumer,East,Patna,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,565.53,Credit Card,False,2025,9,2025-09
+ORD-10148,2026-08-01,CUST-1059,Small Business,South,Hyderabad,Electronics,USB-C Hub,1499,1,20.0,1199.2,36.04,Debit Card,False,2026,8,2026-08
+ORD-10682,2025-07-20,CUST-1220,Small Business,South,Kochi,Office Supplies,Ergonomic Chair,8999,5,15.0,38245.75,11608.64,UPI,False,2025,7,2025-07
+ORD-11060,2025-01-11,CUST-1332,Consumer,North,Lucknow,Fashion,Denim Jacket,2499,4,5.0,9496.2,1767.62,Credit Card,False,2025,1,2025-01
+ORD-10609,2025-06-16,CUST-1168,Corporate,West,Pune,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,167.96,Net Banking,False,2025,6,2025-06
+ORD-10133,2025-08-29,CUST-1220,Corporate,East,Guwahati,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1422.57,Credit Card,False,2025,8,2025-08
+ORD-10408,2025-09-26,CUST-1292,Corporate,South,Bengaluru,Fashion,Backpack,1599,1,10.0,1439.1,218.81,Credit Card,False,2025,9,2025-09
+ORD-10693,2025-09-08,CUST-1292,Consumer,East,Bhubaneswar,Office Supplies,Desk Lamp,1199,3,0.0,3597.0,1045.74,Debit Card,False,2025,9,2025-09
+ORD-10507,2026-09-18,CUST-1210,Consumer,West,Pune,Office Supplies,Notebook Pack,499,1,5.0,474.05,99.98,Debit Card,False,2026,9,2026-09
+ORD-10906,2026-08-30,CUST-1011,Consumer,West,Surat,Electronics,USB-C Hub,1499,1,15.0,1274.15,395.62,UPI,False,2026,8,2026-08
+ORD-10504,2026-09-09,CUST-1057,Corporate,North,Delhi,Fashion,Cotton T-Shirt,799,5,5.0,3795.25,845.39,Cash on Delivery,False,2026,9,2026-09
+ORD-10695,2025-04-29,CUST-1285,Small Business,North,Jaipur,Electronics,USB-C Hub,1499,2,0.0,2998.0,1035.71,Debit Card,False,2025,4,2025-04
+ORD-10347,2025-05-08,CUST-1030,Small Business,West,Mumbai,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,2068.55,Net Banking,False,2025,5,2025-05
+ORD-10386,2025-07-09,CUST-1206,Small Business,North,Ghaziabad,Office Supplies,Desk Lamp,1199,1,10.0,1079.1,313.33,Cash on Delivery,False,2025,7,2025-07
+ORD-10000,2025-04-13,CUST-1007,Corporate,Unknown,Ahmedabad,Office Supplies,Unspecified Product,8999,1,5.0,8549.05,2746.51,UPI,True,2025,4,2025-04
+ORD-10360,2025-04-14,CUST-1006,Corporate,East,Patna,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,346.02,Credit Card,False,2025,4,2025-04
+ORD-11150,2025-02-01,CUST-1191,Consumer,South,Chennai,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,2185.99,Cash on Delivery,False,2025,2,2025-02
+ORD-10475,2025-06-09,CUST-1097,Small Business,East,Guwahati,Electronics,Bluetooth Speaker,3299,4,0.0,13196.0,3527.25,Cash on Delivery,False,2025,6,2025-06
+ORD-10973,2025-05-17,CUST-1256,Small Business,East,Guwahati,Electronics,Wireless Earbuds,2499,2,10.0,4498.2,1046.15,Debit Card,False,2025,5,2025-05
+ORD-11172,2025-02-24,CUST-1321,Corporate,South,Kochi,Fashion,Backpack,1599,3,10.0,4317.3,1280.28,Cash on Delivery,False,2025,2,2025-02
+ORD-10172,2026-04-01,CUST-1084,Consumer,East,Patna,Fashion,Running Shoes,2999,1,5.0,2849.05,1037.04,UPI,False,2026,4,2026-04
+ORD-10450,2026-03-29,CUST-1237,Small Business,West,Mumbai,Fashion,Cotton T-Shirt,799,2,10.0,1438.2,307.34,Debit Card,False,2026,3,2026-03
+ORD-10125,2026-02-02,CUST-1082,Small Business,North,Lucknow,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,1440.34,Net Banking,False,2026,2,2026-02
+ORD-10660,2025-09-16,CUST-1337,Corporate,North,Jaipur,Home & Kitchen,Unspecified Product,1299,2,10.0,2338.2,502.06,Net Banking,False,2025,9,2025-09
+ORD-10530,2025-08-05,CUST-1292,Corporate,North,Lucknow,Home & Kitchen,Air Fryer,6499,3,15.0,16572.45,3576.37,Net Banking,False,2025,8,2025-08
+ORD-10090,2025-03-06,CUST-1038,Corporate,East,Guwahati,Fashion,Backpack,1599,3,15.0,4077.45,711.41,Cash on Delivery,False,2025,3,2025-03
+ORD-11178,2025-02-24,CUST-1146,Corporate,South,Kochi,Fashion,Running Shoes,2999,1,5.0,2849.05,974.02,Net Banking,False,2025,2,2025-02
+ORD-10976,2026-05-28,CUST-1161,Corporate,West,Pune,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,990.43,UPI,False,2026,5,2026-05
+ORD-10414,2026-10-19,CUST-1179,Small Business,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,3,0.0,5697.0,1919.75,UPI,False,2026,10,2026-10
+ORD-10251,2025-12-12,CUST-1328,Small Business,West,Surat,Fashion,Cotton T-Shirt,799,1,15.0,679.15,108.23,Debit Card,False,2025,12,2025-12
+ORD-10069,2025-04-16,CUST-1279,Small Business,West,Mumbai,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,187.83,Cash on Delivery,False,2025,4,2025-04
+ORD-10131,2026-11-22,CUST-1070,Corporate,West,Mumbai,Home & Kitchen,Water Purifier Filter,1899,3,5.0,5412.15,1557.6,Net Banking,False,2026,11,2026-11
+ORD-10300,2026-04-05,CUST-1299,Consumer,West,Ahmedabad,Fashion,Running Shoes,2999,1,0.0,2999.0,660.44,Debit Card,False,2026,4,2026-04
+ORD-10737,2025-06-03,CUST-1140,Corporate,East,Guwahati,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,414.21,Credit Card,False,2025,6,2025-06
+ORD-10326,2025-08-08,CUST-1254,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer,6499,1,10.0,5849.1,1793.07,Credit Card,False,2025,8,2025-08
+ORD-11191,2025-02-20,CUST-1240,Small Business,South,Hyderabad,Electronics,USB-C Hub,1499,1,5.0,1424.05,303.63,Credit Card,False,2025,2,2025-02
+ORD-10499,2025-03-31,CUST-1140,Consumer,North,Ghaziabad,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,693.22,Credit Card,False,2025,3,2025-03
+ORD-11186,2025-11-24,CUST-1104,Consumer,East,Patna,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,1024.1,UPI,False,2025,11,2025-11
+ORD-10949,2026-11-04,CUST-1279,Consumer,South,Chennai,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,335.17,Credit Card,False,2026,11,2026-11
+ORD-10495,2025-10-29,CUST-1093,Corporate,East,Bhubaneswar,Home & Kitchen,Electric Kettle,1299,2,10.0,2338.2,769.47,UPI,False,2025,10,2025-10
+ORD-10338,2025-06-30,CUST-1284,Consumer,South,Kochi,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,428.48,Credit Card,False,2025,6,2025-06
+ORD-10996,2025-10-22,CUST-1003,Consumer,East,Guwahati,Electronics,Smart Watch,4999,2,20.0,7998.4,2182.43,UPI,False,2025,10,2025-10
+ORD-10164,2025-08-13,CUST-1342,Corporate,West,Ahmedabad,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1062.35,Credit Card,False,2025,8,2025-08
+ORD-10028,2025-01-22,CUST-1037,Consumer,East,Patna,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,1085.54,Net Banking,False,2025,1,2025-01
+ORD-10516,2026-04-02,CUST-1324,Consumer,West,Mumbai,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,2370.36,UPI,False,2026,4,2026-04
+ORD-10193,2026-01-21,CUST-1189,Small Business,East,Kolkata,Office Supplies,Notebook Pack,499,1,0.0,499.0,206.51,Credit Card,False,2026,1,2026-01
+ORD-10654,2026-06-10,CUST-1308,Small Business,West,Surat,Electronics,USB-C Hub,1499,2,10.0,2698.2,476.22,Cash on Delivery,False,2026,6,2026-06
+ORD-10802,2025-01-05,CUST-1011,Consumer,West,Pune,Fashion,Cotton T-Shirt,799,1,0.0,799.0,272.84,Net Banking,False,2025,1,2025-01
+ORD-10169,2026-09-20,CUST-1147,Small Business,North,Jaipur,Office Supplies,Notebook Pack,499,4,5.0,1896.2,458.18,Cash on Delivery,False,2026,9,2026-09
+ORD-10731,2026-05-03,CUST-1133,Small Business,East,Patna,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,618.1,Cash on Delivery,False,2026,5,2026-05
+ORD-10173,2026-02-15,CUST-1307,Small Business,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,667.29,Cash on Delivery,False,2026,2,2026-02
+ORD-10518,2026-11-20,CUST-1215,Corporate,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,4,0.0,15596.0,5493.49,Net Banking,False,2026,11,2026-11
+ORD-10950,2026-11-21,CUST-1224,Corporate,East,Kolkata,Electronics,Smart Watch,4999,4,0.0,19996.0,7835.82,Net Banking,False,2026,11,2026-11
+ORD-10723,2025-03-26,CUST-1047,Corporate,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,279.02,Net Banking,False,2025,3,2025-03
+ORD-10491,2025-10-12,CUST-1205,Small Business,East,Kolkata,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1358.44,UPI,False,2025,10,2025-10
+ORD-10073,2025-06-11,CUST-1326,Corporate,South,Chennai,Home & Kitchen,Mixer Grinder,3499,2,10.0,6298.2,1168.83,Credit Card,False,2025,6,2025-06
+ORD-11015,2026-01-26,CUST-1070,Corporate,South,Bengaluru,Electronics,USB-C Hub,1499,1,10.0,1349.1,187.07,Debit Card,False,2026,1,2026-01
+ORD-10587,2025-07-13,CUST-1320,Corporate,East,Kolkata,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1654.72,Cash on Delivery,False,2025,7,2025-07
+ORD-10234,2026-02-07,CUST-1116,Small Business,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,3,15.0,4842.45,538.53,Credit Card,False,2026,2,2026-02
+ORD-10214,2025-09-04,CUST-1163,Consumer,East,Kolkata,Home & Kitchen,Water Purifier Filter,1899,3,10.0,5127.3,741.92,Debit Card,False,2025,9,2025-09
+ORD-10979,2026-07-26,CUST-1306,Corporate,North,Lucknow,Fashion,Backpack,1599,2,0.0,3198.0,1010.2,UPI,False,2026,7,2026-07
+ORD-10132,2026-07-29,CUST-1174,Consumer,North,Jaipur,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,7965.38,Net Banking,False,2026,7,2026-07
+ORD-10852,2026-05-23,CUST-1127,Consumer,South,Bengaluru,Home & Kitchen,Air Fryer,6499,3,10.0,17547.3,3473.66,Cash on Delivery,False,2026,5,2026-05
+ORD-10754,2026-03-11,CUST-1280,Corporate,North,Delhi,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,377.37,Cash on Delivery,False,2026,3,2026-03
+ORD-11144,2026-07-15,CUST-1175,Small Business,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,2255.22,Net Banking,False,2026,7,2026-07
+ORD-10185,2025-08-21,CUST-1042,Corporate,West,Mumbai,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,327.72,Cash on Delivery,False,2025,8,2025-08
+ORD-10041,2026-05-20,CUST-1309,Small Business,East,Patna,Office Supplies,Notebook Pack,499,5,0.0,2495.0,614.46,Debit Card,False,2026,5,2026-05
+ORD-10108,2025-01-28,CUST-1333,Consumer,North,Lucknow,Office Supplies,Ergonomic Chair,8999,2,5.0,17098.1,4210.71,Debit Card,False,2025,1,2025-01
+ORD-10983,2025-10-18,CUST-1342,Small Business,North,Lucknow,Electronics,Wireless Earbuds,2499,3,0.0,7497.0,2377.26,Credit Card,False,2025,10,2025-10
+ORD-10568,2026-09-26,CUST-1341,Corporate,North,Delhi,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,7192.44,Credit Card,False,2026,9,2026-09
+ORD-10671,2025-12-14,CUST-1180,Small Business,East,Kolkata,Fashion,Denim Jacket,2499,5,0.0,12495.0,4576.91,UPI,False,2025,12,2025-12
+ORD-11030,2025-04-07,CUST-1036,Consumer,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,20.0,5199.2,1331.19,Net Banking,False,2025,4,2025-04
+ORD-11171,2025-09-21,CUST-1101,Consumer,South,Chennai,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,468.18,Credit Card,False,2025,9,2025-09
+ORD-10483,2026-03-03,CUST-1157,Small Business,South,Chennai,Fashion,Cotton T-Shirt,799,4,0.0,3196.0,1104.49,Net Banking,False,2026,3,2026-03
+ORD-10024,2025-10-04,CUST-1241,Corporate,West,Pune,Fashion,Running Shoes,2999,1,0.0,2999.0,1029.2,Debit Card,False,2025,10,2025-10
+ORD-10838,2026-04-19,CUST-1114,Small Business,South,Kochi,Office Supplies,Desk Lamp,1199,1,20.0,959.2,192.38,UPI,False,2026,4,2026-04
+ORD-10700,2025-08-27,CUST-1161,Corporate,North,Jaipur,Fashion,Running Shoes,2999,2,0.0,5998.0,2114.46,Net Banking,False,2025,8,2025-08
+ORD-10861,2025-09-30,CUST-1001,Small Business,North,Delhi,Electronics,Wireless Earbuds,2499,5,10.0,11245.5,1995.77,Net Banking,False,2025,9,2025-09
+ORD-11107,2026-10-28,CUST-1313,Corporate,North,Delhi,Electronics,Wireless Earbuds,2499,2,10.0,4498.2,1110.78,Net Banking,False,2026,10,2026-10
+ORD-10366,2026-11-13,CUST-1214,Consumer,North,Jaipur,Fashion,Backpack,1599,1,0.0,1599.0,406.1,UPI,False,2026,11,2026-11
+ORD-10867,2025-05-25,CUST-1235,Small Business,East,Bhubaneswar,Home & Kitchen,Mixer Grinder,3499,3,10.0,9447.3,2548.34,Credit Card,False,2025,5,2025-05
+ORD-11069,2025-08-06,CUST-1209,Consumer,South,Hyderabad,Home & Kitchen,Electric Kettle,1299,2,20.0,2078.4,364.18,Net Banking,False,2025,8,2025-08
+ORD-10383,2026-10-27,CUST-1201,Corporate,East,Patna,Electronics,Wireless Earbuds,2499,4,0.0,9996.0,3268.02,UPI,False,2026,10,2026-10
+ORD-10454,2026-03-08,CUST-1190,Small Business,South,Chennai,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,1754.33,Cash on Delivery,False,2026,3,2026-03
+ORD-10264,2026-10-21,CUST-1093,Small Business,South,Hyderabad,Office Supplies,Ergonomic Chair,8999,4,5.0,34196.2,11456.0,UPI,False,2026,10,2026-10
+ORD-10783,2025-02-12,CUST-1311,Consumer,North,Lucknow,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,541.52,Net Banking,False,2025,2,2025-02
+ORD-11013,2026-10-08,CUST-1322,Consumer,West,Mumbai,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,4374.68,Credit Card,False,2026,10,2026-10
+ORD-10444,2026-11-28,CUST-1216,Consumer,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,500.05,Net Banking,False,2026,11,2026-11
+ORD-10395,2025-02-23,CUST-1342,Small Business,East,Kolkata,Fashion,Running Shoes,2999,1,0.0,2999.0,993.85,Debit Card,False,2025,2,2025-02
+ORD-10764,2025-06-15,CUST-1187,Corporate,North,Lucknow,Office Supplies,Ergonomic Chair,8999,3,20.0,21597.6,2546.23,UPI,False,2025,6,2025-06
+ORD-10176,2026-11-08,CUST-1294,Consumer,South,Bengaluru,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,516.43,Debit Card,False,2026,11,2026-11
+ORD-10018,2025-11-05,CUST-1311,Small Business,South,Chennai,Electronics,Smart Watch,4999,2,5.0,9498.1,1946.28,Credit Card,False,2025,11,2025-11
+ORD-10727,2025-02-20,CUST-1043,Small Business,East,Patna,Electronics,Bluetooth Speaker,3299,5,10.0,14845.5,4476.92,Cash on Delivery,False,2025,2,2025-02
+ORD-10841,2025-08-04,CUST-1284,Small Business,South,Kochi,Fashion,Denim Jacket,2499,3,5.0,7122.15,2038.26,Cash on Delivery,False,2025,8,2025-08
+ORD-10595,2025-12-31,CUST-1115,Consumer,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,124.94,Debit Card,False,2025,12,2025-12
+ORD-10061,2025-02-04,CUST-1001,Small Business,South,Kochi,Electronics,Smart Watch,4999,1,0.0,4999.0,2047.89,Debit Card,False,2025,2,2025-02
+ORD-10272,2026-09-20,CUST-1121,Consumer,South,Kochi,Office Supplies,Notebook Pack,499,1,10.0,449.1,158.53,Cash on Delivery,False,2026,9,2026-09
+ORD-11142,2025-03-04,CUST-1072,Corporate,West,Mumbai,Office Supplies,Notebook Pack,499,4,5.0,1896.2,480.48,Credit Card,False,2025,3,2025-03
+ORD-10278,2025-09-11,CUST-1134,Corporate,East,Guwahati,Electronics,USB-C Hub,1499,1,0.0,1499.0,414.1,UPI,False,2025,9,2025-09
+ORD-10869,2025-07-31,CUST-1085,Small Business,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,1029.3,UPI,False,2025,7,2025-07
+ORD-10368,2026-02-12,CUST-1298,Consumer,West,Ahmedabad,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,1443.55,Net Banking,False,2026,2,2026-02
+ORD-10916,2025-11-18,CUST-1338,Small Business,East,Guwahati,Office Supplies,Notebook Pack,499,1,0.0,499.0,114.18,Net Banking,False,2025,11,2025-11
+ORD-10846,2026-11-30,CUST-1079,Corporate,West,Ahmedabad,Electronics,Mechanical Keyboard,3899,3,10.0,10527.3,2347.07,UPI,False,2026,11,2026-11
+ORD-10888,2026-06-02,CUST-1265,Small Business,East,Patna,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,994.21,Debit Card,False,2026,6,2026-06
+ORD-11096,2025-01-01,CUST-1083,Small Business,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,15.0,1614.15,227.44,UPI,False,2025,1,2025-01
+ORD-10547,2026-07-18,CUST-1231,Consumer,North,Delhi,Electronics,Wireless Earbuds,2499,2,5.0,4748.1,1723.67,Net Banking,False,2026,7,2026-07
+ORD-10909,2025-08-31,CUST-1056,Small Business,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,2,5.0,17098.1,3257.69,UPI,False,2025,8,2025-08
+ORD-10688,2026-08-17,CUST-1268,Corporate,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,5,0.0,9495.0,3852.86,Credit Card,False,2026,8,2026-08
+ORD-10930,2025-06-22,CUST-1111,Corporate,North,Ghaziabad,Fashion,Running Shoes,2999,3,0.0,8997.0,2542.99,Cash on Delivery,False,2025,6,2025-06
+ORD-10456,2026-07-05,CUST-1038,Corporate,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,513.91,Debit Card,False,2026,7,2026-07
+ORD-10393,2026-11-23,CUST-1112,Small Business,South,Bengaluru,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,378.7,UPI,False,2026,11,2026-11
+ORD-10675,2026-11-29,CUST-1016,Small Business,East,Bhubaneswar,Office Supplies,Notebook Pack,499,2,10.0,898.2,225.21,Cash on Delivery,False,2026,11,2026-11
+ORD-10942,2025-03-31,CUST-1188,Small Business,North,Delhi,Office Supplies,Notebook Pack,499,1,0.0,499.0,174.05,Cash on Delivery,False,2025,3,2025-03
+ORD-10997,2026-09-08,CUST-1333,Consumer,South,Chennai,Electronics,Smart Watch,4999,1,20.0,3999.2,872.94,UPI,False,2026,9,2026-09
+ORD-10375,2026-05-27,CUST-1075,Consumer,East,Kolkata,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1125.73,Credit Card,False,2026,5,2026-05
+ORD-10412,2026-11-01,CUST-1095,Corporate,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,485.98,Debit Card,False,2026,11,2026-11
+ORD-10074,2025-07-21,CUST-1281,Small Business,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,463.16,Debit Card,False,2025,7,2025-07
+ORD-11138,2025-05-28,CUST-1120,Small Business,South,Bengaluru,Fashion,Backpack,1599,3,0.0,4797.0,1303.33,Debit Card,False,2025,5,2025-05
+ORD-10918,2025-03-16,CUST-1293,Consumer,West,Ahmedabad,Fashion,Running Shoes,2999,4,0.0,11996.0,3701.85,Credit Card,False,2025,3,2025-03
+ORD-10500,2026-08-28,CUST-1253,Corporate,South,Hyderabad,Electronics,Mechanical Keyboard,3899,1,15.0,3314.15,907.86,Credit Card,False,2026,8,2026-08
+ORD-10826,2026-07-27,CUST-1269,Small Business,South,Kochi,Office Supplies,Notebook Pack,499,2,0.0,998.0,343.71,Cash on Delivery,False,2026,7,2026-07
+ORD-10616,2026-10-15,CUST-1039,Consumer,North,Ghaziabad,Fashion,Cotton T-Shirt,799,1,5.0,759.05,159.28,Net Banking,False,2026,10,2026-10
+ORD-10114,2026-02-11,CUST-1172,Small Business,South,Chennai,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,1522.95,UPI,False,2026,2,2026-02
+ORD-10417,2025-02-27,CUST-1045,Small Business,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,1289.5,Cash on Delivery,False,2025,2,2025-02
+ORD-10601,2025-08-05,CUST-1151,Small Business,South,Bengaluru,Electronics,Smart Watch,4999,2,10.0,8998.2,2113.7,Credit Card,False,2025,8,2025-08
+ORD-10604,2025-03-11,CUST-1129,Small Business,North,Jaipur,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2156.05,Net Banking,False,2025,3,2025-03
+ORD-10089,2025-01-15,CUST-1248,Consumer,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,1,20.0,7199.2,1943.74,UPI,False,2025,1,2025-01
+ORD-11165,2026-05-17,CUST-1161,Small Business,West,Pune,Home & Kitchen,Water Purifier Filter,1899,4,0.0,7596.0,1938.92,UPI,False,2026,5,2026-05
+ORD-10498,2025-02-04,CUST-1197,Small Business,South,Kochi,Electronics,Smart Watch,4999,1,10.0,4499.1,630.06,Credit Card,False,2025,2,2025-02
+ORD-10905,2025-12-16,CUST-1252,Corporate,West,Surat,Home & Kitchen,Water Purifier Filter,1899,2,5.0,3608.1,1045.84,Debit Card,False,2025,12,2025-12
+ORD-10912,2025-08-17,CUST-1077,Consumer,East,Patna,Home & Kitchen,Electric Kettle,1299,2,20.0,2078.4,569.99,Net Banking,False,2025,8,2025-08
+ORD-10910,2026-06-27,CUST-1270,Small Business,North,Lucknow,Office Supplies,Ergonomic Chair,8999,5,15.0,38245.75,9715.47,Cash on Delivery,True,2026,6,2026-06
+ORD-10011,2026-04-04,CUST-1039,Small Business,North,Delhi,Home & Kitchen,Air Fryer,6499,1,10.0,5849.1,1514.49,Debit Card,False,2026,4,2026-04
+ORD-10396,2026-03-20,CUST-1020,Small Business,North,Lucknow,Office Supplies,Notebook Pack,499,1,5.0,474.05,130.6,Debit Card,False,2026,3,2026-03
+ORD-10777,2025-03-10,CUST-1058,Small Business,North,Delhi,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2157.37,Net Banking,False,2025,3,2025-03
+ORD-10555,2026-04-14,CUST-1166,Corporate,South,Hyderabad,Office Supplies,Notebook Pack,499,1,0.0,499.0,147.59,Net Banking,False,2026,4,2026-04
+ORD-10042,2025-05-11,CUST-1046,Small Business,West,Surat,Electronics,USB-C Hub,1499,1,0.0,1499.0,353.51,UPI,False,2025,5,2025-05
+ORD-10167,2025-10-10,CUST-1090,Small Business,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,987.25,Cash on Delivery,False,2025,10,2025-10
+ORD-10416,2026-08-27,CUST-1006,Small Business,North,Delhi,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1130.43,Cash on Delivery,False,2026,8,2026-08
+ORD-10576,2025-03-15,CUST-1249,Corporate,North,Jaipur,Office Supplies,Notebook Pack,499,2,0.0,998.0,387.87,Debit Card,False,2025,3,2025-03
+ORD-10267,2026-02-08,CUST-1138,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1148.05,Debit Card,False,2026,2,2026-02
+ORD-10889,2026-11-23,CUST-1255,Consumer,South,Chennai,Fashion,Running Shoes,2999,1,0.0,2999.0,1214.89,Credit Card,False,2026,11,2026-11
+ORD-10426,2026-05-28,CUST-1168,Corporate,West,Ahmedabad,Electronics,Wireless Earbuds,2499,5,15.0,10620.75,1743.61,Cash on Delivery,False,2026,5,2026-05
+ORD-10690,2026-03-26,CUST-1319,Small Business,North,Lucknow,Fashion,Denim Jacket,2499,3,5.0,7122.15,1432.31,Cash on Delivery,False,2026,3,2026-03
+ORD-10544,2025-09-22,CUST-1074,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,1,10.0,4499.1,1085.7,Net Banking,False,2025,9,2025-09
+ORD-11139,2026-09-22,CUST-1124,Consumer,West,Mumbai,Electronics,Smart Watch,4999,3,5.0,14247.15,3744.61,Net Banking,False,2026,9,2026-09
+ORD-10674,2026-10-10,CUST-1128,Corporate,West,Pune,Office Supplies,Ergonomic Chair,8999,3,10.0,24297.3,5893.56,Cash on Delivery,False,2026,10,2026-10
+ORD-10689,2025-09-13,CUST-1152,Consumer,East,Bhubaneswar,Fashion,Denim Jacket,2499,2,5.0,4748.1,1210.14,Cash on Delivery,False,2025,9,2025-09
+ORD-11117,2025-12-13,CUST-1013,Corporate,North,Ghaziabad,Fashion,Cotton T-Shirt,799,1,0.0,799.0,333.44,Cash on Delivery,False,2025,12,2025-12
+ORD-11193,2026-08-27,CUST-1237,Consumer,East,Bhubaneswar,Electronics,USB-C Hub,1499,2,5.0,2848.1,575.77,Net Banking,False,2026,8,2026-08
+ORD-11162,2026-01-06,CUST-1027,Corporate,North,Jaipur,Home & Kitchen,Mixer Grinder,3499,2,5.0,6648.1,1539.58,Credit Card,False,2026,1,2026-01
+ORD-10985,2025-01-05,CUST-1124,Corporate,East,Kolkata,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,6711.31,Cash on Delivery,False,2025,1,2025-01
+ORD-10257,2026-10-14,CUST-1098,Consumer,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,2091.73,Debit Card,False,2026,10,2026-10
+ORD-10335,2025-12-15,CUST-1344,Consumer,South,Bengaluru,Fashion,Backpack,1599,1,0.0,1599.0,537.72,Cash on Delivery,False,2025,12,2025-12
+ORD-10015,2026-10-26,CUST-1007,Consumer,East,Kolkata,Electronics,USB-C Hub,1499,1,0.0,1499.0,593.45,Debit Card,False,2026,10,2026-10
+ORD-10932,2026-10-07,CUST-1293,Small Business,West,Mumbai,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,532.04,UPI,False,2026,10,2026-10
+ORD-10324,2025-01-17,CUST-1246,Corporate,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,1,15.0,3314.15,670.03,Cash on Delivery,False,2025,1,2025-01
+ORD-10607,2026-03-21,CUST-1195,Corporate,West,Surat,Electronics,Smart Watch,4999,2,15.0,8498.3,2406.3,UPI,False,2026,3,2026-03
+ORD-11070,2025-05-21,CUST-1288,Consumer,North,Lucknow,Office Supplies,Desk Lamp,1199,3,0.0,3597.0,1358.83,UPI,False,2025,5,2025-05
+ORD-10814,2026-06-30,CUST-1089,Small Business,East,Bhubaneswar,Fashion,Denim Jacket,2499,3,5.0,7122.15,2237.83,Cash on Delivery,False,2026,6,2026-06
+ORD-10222,2026-09-02,CUST-1175,Corporate,West,Surat,Fashion,Denim Jacket,2499,1,10.0,2249.1,394.91,Net Banking,False,2026,9,2026-09
+ORD-10179,2026-11-15,CUST-1321,Consumer,South,Kochi,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,590.67,Net Banking,False,2026,11,2026-11
+ORD-10099,2026-08-16,CUST-1156,Corporate,East,Bhubaneswar,Fashion,Running Shoes,2999,1,0.0,2999.0,1214.82,Debit Card,False,2026,8,2026-08
+ORD-10757,2025-11-02,CUST-1307,Small Business,South,Chennai,Fashion,Cotton T-Shirt,799,3,5.0,2277.15,824.05,Credit Card,False,2025,11,2025-11
+ORD-10521,2025-04-06,CUST-1294,Small Business,North,Jaipur,Electronics,Bluetooth Speaker,3299,2,10.0,5938.2,2089.37,Net Banking,False,2025,4,2025-04
+ORD-10022,2026-01-21,CUST-1061,Consumer,West,Mumbai,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1149.58,Debit Card,False,2026,1,2026-01
+ORD-10356,2026-10-01,CUST-1239,Corporate,West,Ahmedabad,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,4086.31,Net Banking,False,2026,10,2026-10
+ORD-10733,2025-12-14,CUST-1283,Small Business,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,405.6,UPI,False,2025,12,2025-12
+ORD-10993,2025-03-30,CUST-1331,Consumer,South,Bengaluru,Electronics,Smart Watch,4999,1,5.0,4749.05,1680.56,Credit Card,False,2025,3,2025-03
+ORD-11128,2025-10-12,CUST-1001,Corporate,East,Patna,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,1188.59,Net Banking,False,2025,10,2025-10
+ORD-10611,2026-06-15,CUST-1220,Small Business,North,Delhi,Home & Kitchen,Mixer Grinder,3499,2,10.0,6298.2,2215.61,Debit Card,False,2026,6,2026-06
+ORD-11035,2026-08-21,CUST-1054,Corporate,East,Patna,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,1053.17,Net Banking,False,2026,8,2026-08
+ORD-10340,2025-04-09,CUST-1118,Corporate,North,Jaipur,Office Supplies,Ergonomic Chair,8999,4,0.0,35996.0,15082.13,UPI,False,2025,4,2025-04
+ORD-10431,2026-08-24,CUST-1028,Consumer,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,902.09,Credit Card,False,2026,8,2026-08
+ORD-10806,2026-06-18,CUST-1183,Small Business,West,Mumbai,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,2457.0,Credit Card,False,2026,6,2026-06
+ORD-10217,2025-07-03,CUST-1244,Consumer,North,Ghaziabad,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,410.96,Net Banking,False,2025,7,2025-07
+ORD-10203,2025-08-08,CUST-1127,Small Business,North,Jaipur,Fashion,Cotton T-Shirt,799,1,0.0,799.0,314.19,UPI,False,2025,8,2025-08
+ORD-10936,2025-08-13,CUST-1087,Consumer,South,Hyderabad,Electronics,Smart Watch,4999,2,0.0,9998.0,3401.64,Cash on Delivery,False,2025,8,2025-08
+ORD-10953,2026-10-12,CUST-1024,Corporate,East,Guwahati,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1257.96,Credit Card,False,2026,10,2026-10
+ORD-10093,2025-05-09,CUST-1158,Corporate,North,Jaipur,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,757.6,Debit Card,False,2025,5,2025-05
+ORD-10823,2025-12-16,CUST-1223,Small Business,West,Ahmedabad,Fashion,Cotton T-Shirt,799,1,10.0,719.1,229.48,Credit Card,False,2025,12,2025-12
+ORD-10068,2026-07-20,CUST-1159,Consumer,East,Bhubaneswar,Office Supplies,Ergonomic Chair,8999,5,10.0,40495.5,13584.16,Debit Card,False,2026,7,2026-07
+ORD-10925,2026-03-17,CUST-1175,Small Business,North,Delhi,Fashion,Denim Jacket,2499,4,10.0,8996.4,2172.98,Debit Card,False,2026,3,2026-03
+ORD-10284,2025-06-02,CUST-1144,Consumer,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,4,0.0,13996.0,3877.9,Net Banking,False,2025,6,2025-06
+ORD-10696,2026-01-09,CUST-1026,Small Business,North,Jaipur,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,251.88,UPI,False,2026,1,2026-01
+ORD-10085,2026-01-15,CUST-1196,Consumer,North,Delhi,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2268.16,UPI,False,2026,1,2026-01
+ORD-10434,2025-09-29,CUST-1211,Consumer,North,Delhi,Home & Kitchen,Electric Kettle,1299,2,15.0,2208.3,391.29,Debit Card,False,2025,9,2025-09
+ORD-10820,2025-08-02,CUST-1279,Small Business,North,Delhi,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1399.47,Credit Card,False,2025,8,2025-08
+ORD-10153,2025-01-28,CUST-1201,Consumer,East,Guwahati,Fashion,Backpack,1599,1,10.0,1439.1,489.41,Debit Card,False,2025,1,2025-01
+ORD-10075,2025-09-27,CUST-1052,Corporate,North,Delhi,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,1114.94,Debit Card,False,2025,9,2025-09
+ORD-11088,2025-10-24,CUST-1045,Corporate,West,Pune,Electronics,Smart Watch,4999,1,10.0,4499.1,725.35,UPI,False,2025,10,2025-10
+ORD-10580,2026-06-03,CUST-1107,Consumer,North,Delhi,Home & Kitchen,Mixer Grinder,3499,3,0.0,10497.0,4135.15,Net Banking,False,2026,6,2026-06
+ORD-10446,2025-08-08,CUST-1042,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,851.92,Cash on Delivery,False,2025,8,2025-08
+ORD-10703,2025-03-04,CUST-1105,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1136.65,Credit Card,False,2025,3,2025-03
+ORD-10188,2026-05-12,CUST-1147,Small Business,West,Ahmedabad,Electronics,USB-C Hub,1499,1,15.0,1274.15,191.61,Debit Card,False,2026,5,2026-05
+ORD-10271,2026-11-04,CUST-1205,Corporate,North,Jaipur,Electronics,Smart Watch,4999,2,10.0,8998.2,2001.91,Cash on Delivery,False,2026,11,2026-11
+ORD-10236,2026-05-26,CUST-1327,Corporate,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,1301.52,Cash on Delivery,False,2026,5,2026-05
+ORD-10487,2026-02-21,CUST-1310,Corporate,West,Surat,Office Supplies,Notebook Pack,499,1,5.0,474.05,180.53,UPI,False,2026,2,2026-02
+ORD-11176,2026-01-15,CUST-1349,Consumer,North,Lucknow,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,796.48,Net Banking,False,2026,1,2026-01
+ORD-10559,2025-05-24,CUST-1128,Small Business,West,Mumbai,Fashion,Running Shoes,2999,1,0.0,2999.0,1230.0,Credit Card,False,2025,5,2025-05
+ORD-10117,2026-11-15,CUST-1050,Small Business,North,Lucknow,Electronics,Smart Watch,4999,1,10.0,4499.1,1507.83,Debit Card,False,2026,11,2026-11
+ORD-10637,2026-11-16,CUST-1163,Consumer,West,Mumbai,Office Supplies,Notebook Pack,499,1,20.0,399.2,44.88,Credit Card,False,2026,11,2026-11
+ORD-11093,2026-09-14,CUST-1280,Small Business,South,Kochi,Home & Kitchen,Electric Kettle,1299,3,20.0,3117.6,363.0,Net Banking,False,2026,9,2026-09
+ORD-10750,2025-07-26,CUST-1277,Small Business,West,Mumbai,Fashion,Denim Jacket,2499,2,10.0,4498.2,943.42,Net Banking,False,2025,7,2025-07
+ORD-10512,2026-02-24,CUST-1198,Consumer,South,Hyderabad,Fashion,Cotton T-Shirt,799,1,10.0,719.1,230.93,Net Banking,False,2026,2,2026-02
+ORD-10633,2025-04-27,CUST-1146,Consumer,West,Surat,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1560.35,Debit Card,False,2025,4,2025-04
+ORD-10809,2026-10-07,CUST-1214,Corporate,West,Mumbai,Electronics,USB-C Hub,1499,1,10.0,1349.1,375.56,Net Banking,False,2026,10,2026-10
+ORD-11032,2025-10-16,CUST-1051,Consumer,East,Patna,Electronics,Mechanical Keyboard,3899,4,15.0,13256.6,1157.67,UPI,False,2025,10,2025-10
+ORD-10881,2025-02-03,CUST-1271,Consumer,West,Mumbai,Fashion,Backpack,1599,3,0.0,4797.0,1775.65,Credit Card,False,2025,2,2025-02
+ORD-10126,2026-01-28,CUST-1117,Small Business,West,Mumbai,Fashion,Denim Jacket,2499,1,0.0,2499.0,657.29,Net Banking,False,2026,1,2026-01
+ORD-10790,2025-12-26,CUST-1161,Consumer,West,Pune,Office Supplies,Ergonomic Chair,8999,1,15.0,7649.15,1258.44,Cash on Delivery,False,2025,12,2025-12
+ORD-10116,2025-04-09,CUST-1256,Corporate,North,Ghaziabad,Fashion,Cotton T-Shirt,799,2,0.0,1598.0,653.95,Debit Card,False,2025,4,2025-04
+ORD-10473,2025-09-15,CUST-1239,Consumer,North,Delhi,Home & Kitchen,Electric Kettle,1299,2,5.0,2468.1,616.58,Credit Card,False,2025,9,2025-09
+ORD-10740,2026-03-14,CUST-1257,Corporate,South,Hyderabad,Home & Kitchen,Electric Kettle,1299,1,15.0,1104.15,232.49,Credit Card,False,2026,3,2026-03
+ORD-11027,2025-06-06,CUST-1342,Consumer,West,Pune,Office Supplies,Notebook Pack,499,2,0.0,998.0,359.78,Net Banking,False,2025,6,2025-06
+ORD-10057,2026-01-02,CUST-1261,Small Business,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,654.53,UPI,False,2026,1,2026-01
+ORD-10603,2025-05-12,CUST-1192,Consumer,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,693.67,Debit Card,False,2025,5,2025-05
+ORD-10786,2025-07-02,CUST-1067,Consumer,East,Patna,Electronics,USB-C Hub,1499,1,15.0,1274.15,152.01,Debit Card,False,2025,7,2025-07
+ORD-11004,2025-05-23,CUST-1037,Consumer,West,Ahmedabad,Fashion,Running Shoes,2999,1,5.0,2849.05,996.35,UPI,False,2025,5,2025-05
+ORD-10656,2026-02-19,CUST-1145,Corporate,South,Bengaluru,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,5882.73,Cash on Delivery,False,2026,2,2026-02
+ORD-10933,2025-11-22,CUST-1162,Consumer,East,Guwahati,Fashion,Cotton T-Shirt,799,1,0.0,799.0,242.28,Cash on Delivery,False,2025,11,2025-11
+ORD-10952,2025-09-18,CUST-1155,Corporate,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,441.15,Net Banking,False,2025,9,2025-09
+ORD-10105,2026-05-05,CUST-1042,Consumer,South,Kochi,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,349.03,Credit Card,False,2026,5,2026-05
+ORD-10635,2025-02-27,CUST-1326,Small Business,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,1,20.0,1519.2,409.43,Debit Card,False,2025,2,2025-02
+ORD-10369,2026-06-09,CUST-1063,Consumer,West,Pune,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,1577.92,Debit Card,False,2026,6,2026-06
+ORD-10268,2025-06-01,CUST-1091,Corporate,South,Hyderabad,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,414.81,Debit Card,False,2025,6,2025-06
+ORD-10655,2025-05-23,CUST-1231,Corporate,West,Mumbai,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1287.4,Credit Card,False,2025,5,2025-05
+ORD-10819,2025-05-01,CUST-1054,Corporate,North,Ghaziabad,Fashion,Backpack,1599,2,10.0,2878.2,805.76,Debit Card,False,2025,5,2025-05
+ORD-10822,2025-02-25,CUST-1336,Small Business,East,Bhubaneswar,Home & Kitchen,Water Purifier Filter,1899,1,20.0,1519.2,271.5,Cash on Delivery,False,2025,2,2025-02
+ORD-10046,2025-06-16,CUST-1077,Corporate,East,Patna,Fashion,Backpack,1599,1,5.0,1519.05,563.53,Credit Card,False,2025,6,2025-06
+ORD-10349,2026-07-20,CUST-1278,Consumer,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1450.51,UPI,False,2026,7,2026-07
+ORD-10773,2025-07-03,CUST-1186,Small Business,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1319.43,Debit Card,False,2025,7,2025-07
+ORD-10195,2025-04-23,CUST-1113,Small Business,North,Lucknow,Home & Kitchen,Electric Kettle,1299,1,20.0,1039.2,109.94,Debit Card,True,2025,4,2025-04
+ORD-10102,2026-02-23,CUST-1246,Corporate,South,Hyderabad,Fashion,Backpack,1599,5,0.0,7995.0,3143.95,Cash on Delivery,False,2026,2,2026-02
+ORD-10004,2025-03-13,CUST-1235,Corporate,South,Bengaluru,Electronics,Smart Watch,4999,2,0.0,9998.0,3920.5,Net Banking,False,2025,3,2025-03
+ORD-10619,2025-02-27,CUST-1279,Consumer,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1345.78,Debit Card,False,2025,2,2025-02
+ORD-10571,2025-08-03,CUST-1220,Small Business,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,5,5.0,9020.25,3018.64,Cash on Delivery,False,2025,8,2025-08
+ORD-10052,2025-08-30,CUST-1207,Consumer,West,Mumbai,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,580.26,Net Banking,False,2025,8,2025-08
+ORD-10263,2025-04-09,CUST-1330,Corporate,North,Delhi,Fashion,Backpack,1599,2,0.0,3198.0,917.83,Debit Card,False,2025,4,2025-04
+ORD-11109,2025-09-01,CUST-1027,Corporate,East,Patna,Electronics,Smart Watch,4999,2,15.0,8498.3,783.6,UPI,False,2025,9,2025-09
+ORD-10443,2025-03-27,CUST-1075,Corporate,West,Pune,Home & Kitchen,Electric Kettle,1299,2,5.0,2468.1,884.76,Net Banking,False,2025,3,2025-03
+ORD-11005,2026-10-27,CUST-1090,Corporate,West,Surat,Fashion,Denim Jacket,2499,4,0.0,9996.0,2584.58,Debit Card,False,2026,10,2026-10
+ORD-10782,2025-05-06,CUST-1254,Consumer,West,Pune,Fashion,Running Shoes,2999,1,10.0,2699.1,616.35,Debit Card,False,2025,5,2025-05
+ORD-10837,2026-06-10,CUST-1234,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,2499,4,5.0,9496.2,3118.99,Net Banking,False,2026,6,2026-06
+ORD-10875,2025-04-19,CUST-1119,Consumer,North,Delhi,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2900.37,UPI,False,2025,4,2025-04
+ORD-10691,2025-01-10,CUST-1105,Corporate,West,Pune,Electronics,Wireless Earbuds,2499,3,0.0,7497.0,1851.77,Net Banking,False,2025,1,2025-01
+ORD-10304,2026-11-01,CUST-1048,Small Business,North,Delhi,Fashion,Denim Jacket,2499,2,0.0,4998.0,1520.55,Debit Card,False,2026,11,2026-11
+ORD-10341,2025-04-26,CUST-1113,Small Business,East,Guwahati,Electronics,Bluetooth Speaker,3299,4,15.0,11216.6,1564.92,Debit Card,False,2025,4,2025-04
+ORD-11022,2026-10-31,CUST-1249,Corporate,South,Bengaluru,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,5277.85,Debit Card,False,2026,10,2026-10
+ORD-10313,2025-10-04,CUST-1231,Consumer,East,Bhubaneswar,Office Supplies,Notebook Pack,499,3,0.0,1497.0,528.36,Net Banking,False,2025,10,2025-10
+ORD-10149,2026-11-13,CUST-1227,Consumer,East,Bhubaneswar,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,6710.76,Net Banking,False,2026,11,2026-11
+ORD-10124,2026-05-18,CUST-1221,Corporate,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1268.26,Debit Card,False,2026,5,2026-05
+ORD-11079,2025-05-13,CUST-1244,Corporate,North,Lucknow,Electronics,USB-C Hub,1499,3,5.0,4272.15,824.5,UPI,False,2025,5,2025-05
+ORD-10574,2026-08-11,CUST-1209,Small Business,West,Surat,Fashion,Cotton T-Shirt,799,3,0.0,2397.0,699.71,UPI,False,2026,8,2026-08
+ORD-10697,2025-03-06,CUST-1022,Corporate,South,Chennai,Home & Kitchen,Air Fryer,6499,2,10.0,11698.2,3174.23,UPI,False,2025,3,2025-03
+ORD-10664,2025-11-26,CUST-1249,Corporate,West,Pune,Office Supplies,Notebook Pack,499,1,0.0,499.0,151.02,Cash on Delivery,False,2025,11,2025-11
+ORD-10050,2025-11-12,CUST-1122,Small Business,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,957.76,Net Banking,False,2025,11,2025-11
+ORD-10726,2025-01-01,CUST-1084,Small Business,South,Chennai,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,340.94,UPI,False,2025,1,2025-01
+ORD-10799,2026-09-26,CUST-1238,Corporate,West,Surat,Fashion,Running Shoes,2999,1,0.0,2999.0,1222.86,UPI,False,2026,9,2026-09
+ORD-10833,2026-11-23,CUST-1317,Consumer,South,Hyderabad,Fashion,Backpack,1599,1,15.0,1359.15,129.81,Net Banking,False,2026,11,2026-11
+ORD-11169,2026-11-09,CUST-1101,Consumer,West,Pune,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,349.51,Debit Card,False,2026,11,2026-11
+ORD-10142,2025-02-05,CUST-1058,Corporate,South,Kochi,Electronics,Mechanical Keyboard,3899,4,0.0,15596.0,5142.81,UPI,False,2025,2,2025-02
+ORD-10470,2026-05-31,CUST-1277,Consumer,East,Kolkata,Fashion,Running Shoes,2999,1,0.0,2999.0,973.76,Net Banking,False,2026,5,2026-05
+ORD-10653,2025-11-01,CUST-1056,Corporate,East,Patna,Electronics,USB-C Hub,1499,1,10.0,1349.1,429.24,Net Banking,False,2025,11,2025-11
+ORD-10399,2025-02-22,CUST-1309,Consumer,West,Surat,Fashion,Backpack,1599,1,20.0,1279.2,182.38,Cash on Delivery,False,2025,2,2025-02
+ORD-11036,2026-06-06,CUST-1300,Small Business,South,Chennai,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1058.44,Debit Card,False,2026,6,2026-06
+ORD-10946,2025-05-19,CUST-1348,Small Business,North,Lucknow,Fashion,Backpack,1599,1,0.0,1599.0,456.88,UPI,False,2025,5,2025-05
+ORD-10320,2026-07-01,CUST-1167,Consumer,Unknown,Hyderabad,Office Supplies,Ergonomic Chair,8999,3,0.0,26997.0,8433.74,UPI,False,2026,7,2026-07
+ORD-10019,2025-12-10,CUST-1302,Consumer,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,1,20.0,7199.2,1853.74,UPI,False,2025,12,2025-12
+ORD-10684,2026-07-12,CUST-1094,Small Business,North,Jaipur,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,258.66,Net Banking,False,2026,7,2026-07
+ORD-10035,2026-04-21,CUST-1193,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,1085.35,Credit Card,False,2026,4,2026-04
+ORD-10824,2025-04-17,CUST-1137,Consumer,East,Kolkata,Electronics,USB-C Hub,1499,1,10.0,1349.1,432.23,Net Banking,False,2025,4,2025-04
+ORD-10505,2025-07-15,CUST-1084,Small Business,East,Bhubaneswar,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2218.42,Debit Card,False,2025,7,2025-07
+ORD-10827,2025-12-03,CUST-1163,Consumer,West,Mumbai,Electronics,Smart Watch,4999,1,10.0,4499.1,969.25,Cash on Delivery,False,2025,12,2025-12
+ORD-11087,2025-10-23,CUST-1108,Consumer,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,2,10.0,7018.2,1284.48,UPI,False,2025,10,2025-10
+ORD-10407,2026-10-18,CUST-1017,Small Business,South,Kochi,Office Supplies,Notebook Pack,499,1,5.0,474.05,125.18,Credit Card,False,2026,10,2026-10
+ORD-10817,2025-09-06,CUST-1330,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,832.77,Debit Card,False,2025,9,2025-09
+ORD-10866,2026-06-21,CUST-1259,Corporate,North,Ghaziabad,Office Supplies,Desk Lamp,1199,2,0.0,2398.0,853.6,Cash on Delivery,False,2026,6,2026-06
+ORD-10537,2025-01-19,CUST-1211,Corporate,West,Mumbai,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1325.83,UPI,False,2025,1,2025-01
+ORD-10758,2025-04-08,CUST-1261,Small Business,East,Bhubaneswar,Electronics,Smart Watch,4999,1,15.0,4249.15,1056.44,Debit Card,False,2025,4,2025-04
+ORD-11085,2025-01-29,CUST-1249,Corporate,North,Lucknow,Home & Kitchen,Mixer Grinder,3499,4,0.0,13996.0,4180.86,Credit Card,False,2025,1,2025-01
+ORD-10923,2026-05-19,CUST-1195,Corporate,South,Bengaluru,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,3296.19,Cash on Delivery,False,2026,5,2026-05
+ORD-10038,2026-07-17,CUST-1130,Small Business,South,Bengaluru,Office Supplies,Notebook Pack,499,3,10.0,1347.3,412.94,Net Banking,False,2026,7,2026-07
+ORD-10175,2025-11-14,CUST-1235,Consumer,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,3,10.0,5127.3,1216.32,Cash on Delivery,False,2025,11,2025-11
+ORD-10245,2025-05-31,CUST-1088,Corporate,North,Delhi,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1127.13,Debit Card,False,2025,5,2025-05
+ORD-10810,2025-08-21,CUST-1046,Small Business,North,Ghaziabad,Office Supplies,Notebook Pack,499,2,0.0,998.0,313.91,Cash on Delivery,False,2025,8,2025-08
+ORD-11101,2025-11-05,CUST-1039,Small Business,West,Mumbai,Electronics,Smart Watch,4999,2,5.0,9498.1,3466.1,Net Banking,False,2025,11,2025-11
+ORD-11153,2025-11-01,CUST-1069,Corporate,South,Kochi,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,2358.75,UPI,False,2025,11,2025-11
+ORD-10784,2025-04-21,CUST-1160,Corporate,South,Hyderabad,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,1486.33,Cash on Delivery,False,2025,4,2025-04
+ORD-10489,2025-02-12,CUST-1068,Consumer,North,Ghaziabad,Electronics,Wireless Earbuds,2499,2,5.0,4748.1,1633.31,Credit Card,False,2025,2,2025-02
+ORD-10154,2026-09-12,CUST-1142,Consumer,East,Kolkata,Electronics,USB-C Hub,1499,1,0.0,1499.0,433.76,UPI,False,2026,9,2026-09
+ORD-10638,2026-11-03,CUST-1100,Consumer,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1346.47,UPI,False,2026,11,2026-11
+ORD-10662,2026-04-16,CUST-1349,Consumer,East,Guwahati,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2225.2,Net Banking,False,2026,4,2026-04
+ORD-10853,2025-10-01,CUST-1061,Corporate,East,Bhubaneswar,Electronics,Mechanical Keyboard,3899,1,0.0,3899.0,983.35,Cash on Delivery,False,2025,10,2025-10
+ORD-10287,2026-11-12,CUST-1116,Consumer,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,586.47,UPI,False,2026,11,2026-11
+ORD-10625,2026-01-22,CUST-1199,Corporate,West,Mumbai,Fashion,Denim Jacket,2499,1,15.0,2124.15,333.2,Credit Card,False,2026,1,2026-01
+ORD-11143,2025-12-26,CUST-1185,Small Business,South,Bengaluru,Fashion,Cotton T-Shirt,799,2,0.0,1598.0,361.39,Debit Card,False,2025,12,2025-12
+ORD-10685,2026-07-01,CUST-1185,Consumer,North,Delhi,Office Supplies,Ergonomic Chair,8999,2,20.0,14398.4,3195.45,Credit Card,False,2026,7,2026-07
+ORD-11033,2025-09-11,CUST-1343,Small Business,South,Chennai,Electronics,Mechanical Keyboard,3899,2,15.0,6628.3,702.99,UPI,False,2025,9,2025-09
+ORD-10902,2026-05-31,CUST-1221,Small Business,North,Jaipur,Fashion,Denim Jacket,2499,3,10.0,6747.3,1514.8,Cash on Delivery,False,2026,5,2026-05
+ORD-10569,2025-05-13,CUST-1084,Consumer,South,Kochi,Home & Kitchen,Electric Kettle,1299,3,5.0,3702.15,1296.46,Cash on Delivery,False,2025,5,2025-05
+ORD-11160,2025-01-18,CUST-1316,Corporate,South,Chennai,Home & Kitchen,Air Fryer,6499,1,20.0,5199.2,660.14,Net Banking,False,2025,1,2025-01
+ORD-10734,2025-04-05,CUST-1158,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,1623.09,Debit Card,False,2025,4,2025-04
+ORD-10792,2025-10-08,CUST-1248,Consumer,South,Chennai,Fashion,Denim Jacket,2499,1,5.0,2374.05,585.44,Debit Card,False,2025,10,2025-10
+ORD-10017,2026-10-24,CUST-1039,Small Business,South,Bengaluru,Electronics,USB-C Hub,1499,2,5.0,2848.1,866.73,UPI,False,2026,10,2026-10
+ORD-10127,2025-07-26,CUST-1116,Consumer,South,Kochi,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,457.61,Debit Card,False,2025,7,2025-07
+ORD-10322,2025-02-18,CUST-1224,Corporate,East,Kolkata,Office Supplies,Desk Lamp,1199,1,10.0,1079.1,283.89,Cash on Delivery,False,2025,2,2025-02
+ORD-10255,2025-10-31,CUST-1280,Corporate,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,3,10.0,8907.3,1206.72,Credit Card,False,2025,10,2025-10
+ORD-11189,2025-08-17,CUST-1084,Small Business,South,Hyderabad,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2480.86,Cash on Delivery,False,2025,8,2025-08
+ORD-11196,2025-04-06,CUST-1122,Consumer,South,Chennai,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,614.87,Debit Card,False,2025,4,2025-04
+ORD-10190,2026-07-18,CUST-1308,Corporate,South,Chennai,Office Supplies,Ergonomic Chair,8999,4,5.0,34196.2,12644.15,Credit Card,False,2026,7,2026-07
+ORD-10115,2026-07-28,CUST-1018,Consumer,East,Bhubaneswar,Fashion,Backpack,1599,3,15.0,4077.45,413.57,Cash on Delivery,False,2026,7,2026-07
+ORD-11190,2026-08-02,CUST-1106,Consumer,West,Mumbai,Fashion,Running Shoes,2999,1,10.0,2699.1,556.81,Credit Card,False,2026,8,2026-08
+ORD-11002,2025-01-23,CUST-1003,Small Business,West,Surat,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,426.92,Debit Card,False,2025,1,2025-01
+ORD-10606,2026-02-19,CUST-1299,Corporate,West,Pune,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2498.27,UPI,False,2026,2,2026-02
+ORD-10180,2026-10-26,CUST-1305,Consumer,South,Chennai,Fashion,Cotton T-Shirt,799,1,5.0,759.05,169.11,Cash on Delivery,False,2026,10,2026-10
+ORD-10301,2026-04-15,CUST-1291,Small Business,West,Pune,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,1114.28,Debit Card,False,2026,4,2026-04
+ORD-10496,2025-09-10,CUST-1119,Corporate,South,Kochi,Electronics,Bluetooth Speaker,3299,2,20.0,5278.4,476.71,Credit Card,False,2025,9,2025-09
+ORD-10348,2025-01-18,CUST-1220,Corporate,North,Jaipur,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,2116.32,UPI,False,2025,1,2025-01
+ORD-11052,2025-05-10,CUST-1178,Small Business,East,Bhubaneswar,Electronics,USB-C Hub,1499,4,0.0,5996.0,1993.34,UPI,False,2025,5,2025-05
+ORD-11125,2026-05-16,CUST-1316,Consumer,North,Delhi,Electronics,Smart Watch,4999,1,20.0,3999.2,306.93,Credit Card,False,2026,5,2026-05
+ORD-10744,2025-02-23,CUST-1073,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2657.95,UPI,False,2025,2,2025-02
+ORD-11098,2026-01-06,CUST-1136,Small Business,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,698.75,Net Banking,False,2026,1,2026-01
+ORD-10988,2026-02-14,CUST-1304,Corporate,East,Bhubaneswar,Fashion,Cotton T-Shirt,799,2,5.0,1518.1,487.11,Net Banking,False,2026,2,2026-02
+ORD-10517,2025-07-11,CUST-1261,Consumer,North,Delhi,Fashion,Cotton T-Shirt,799,5,0.0,3995.0,1489.67,Debit Card,False,2025,7,2025-07
+ORD-10372,2026-11-16,CUST-1285,Consumer,East,Guwahati,Electronics,Smart Watch,4999,1,0.0,4999.0,1188.96,Net Banking,False,2026,11,2026-11
+ORD-10045,2025-01-21,CUST-1076,Consumer,East,Kolkata,Office Supplies,Ergonomic Chair,8999,1,5.0,8549.05,3140.78,Net Banking,False,2025,1,2025-01
+ORD-10476,2026-04-20,CUST-1003,Corporate,South,Hyderabad,Fashion,Running Shoes,2999,1,20.0,2399.2,109.38,Credit Card,False,2026,4,2026-04
+ORD-10157,2025-11-27,CUST-1284,Consumer,West,Pune,Office Supplies,Notebook Pack,499,5,15.0,2120.75,324.69,UPI,False,2025,11,2025-11
+ORD-11063,2025-05-14,CUST-1003,Small Business,West,Surat,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,509.63,Net Banking,False,2025,5,2025-05
+ORD-10171,2025-12-25,CUST-1215,Consumer,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,1,10.0,8099.1,2787.65,Net Banking,False,2025,12,2025-12
+ORD-10016,2025-05-11,CUST-1103,Consumer,West,Pune,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,656.98,Debit Card,False,2025,5,2025-05
+ORD-10511,2026-01-11,CUST-1178,Small Business,West,Ahmedabad,Office Supplies,Ergonomic Chair,8999,1,10.0,8099.1,2390.94,Credit Card,False,2026,1,2026-01
+ORD-10048,2026-01-23,CUST-1178,Corporate,North,Ghaziabad,Fashion,Denim Jacket,2499,2,10.0,4498.2,728.74,Net Banking,False,2026,1,2026-01
+ORD-10191,2025-09-25,CUST-1179,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1679.48,Debit Card,False,2025,9,2025-09
+ORD-10546,2026-01-19,CUST-1003,Corporate,East,Patna,Electronics,Smart Watch,4999,3,0.0,14997.0,3767.81,Credit Card,False,2026,1,2026-01
+ORD-10515,2026-01-29,CUST-1099,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,3899,1,10.0,3509.1,763.28,Credit Card,False,2026,1,2026-01
+ORD-11011,2025-02-08,CUST-1096,Corporate,North,Lucknow,Fashion,Running Shoes,2999,3,5.0,8547.15,1982.88,Credit Card,False,2025,2,2025-02
+ORD-10970,2025-11-30,CUST-1015,Small Business,West,Pune,Fashion,Running Shoes,2999,1,0.0,2999.0,788.76,Debit Card,False,2025,11,2025-11
+ORD-10828,2025-01-26,CUST-1151,Small Business,West,Pune,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1805.65,Cash on Delivery,False,2025,1,2025-01
+ORD-11018,2026-03-24,CUST-1294,Consumer,South,Hyderabad,Electronics,Smart Watch,4999,2,5.0,9498.1,2039.09,Net Banking,False,2026,3,2026-03
+ORD-10480,2026-01-15,CUST-1117,Corporate,Unknown,Patna,Electronics,Smart Watch,4999,1,0.0,4999.0,1489.89,UPI,False,2026,1,2026-01
+ORD-11145,2025-11-23,CUST-1207,Small Business,West,Mumbai,Electronics,Mechanical Keyboard,3899,3,10.0,10527.3,3550.66,Debit Card,False,2025,11,2025-11
+ORD-10283,2025-04-09,CUST-1241,Corporate,North,Delhi,Fashion,Denim Jacket,2499,1,5.0,2374.05,715.08,UPI,False,2025,4,2025-04
+ORD-11046,2026-10-10,CUST-1278,Consumer,North,Delhi,Electronics,Smart Watch,4999,3,0.0,14997.0,5079.28,Credit Card,False,2026,10,2026-10
+ORD-10797,2026-11-03,CUST-1226,Consumer,South,Chennai,Home & Kitchen,Mixer Grinder,3499,5,20.0,13996.0,1086.86,Credit Card,False,2026,11,2026-11
+ORD-10971,2026-01-11,CUST-1166,Corporate,South,Chennai,Office Supplies,Ergonomic Chair,8999,2,5.0,17098.1,4008.95,Debit Card,False,2026,1,2026-01
+ORD-10225,2025-05-24,CUST-1235,Consumer,South,Chennai,Home & Kitchen,Electric Kettle,1299,2,15.0,2208.3,451.36,UPI,False,2025,5,2025-05
+ORD-10026,2026-04-05,CUST-1098,Small Business,North,Lucknow,Home & Kitchen,Air Fryer,6499,1,5.0,6174.05,1633.93,UPI,False,2026,4,2026-04
+ORD-10282,2026-04-18,CUST-1344,Corporate,East,Guwahati,Office Supplies,Ergonomic Chair,8999,1,20.0,7199.2,1189.5,UPI,False,2026,4,2026-04
+ORD-11166,2025-04-23,CUST-1231,Corporate,North,Lucknow,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,487.14,Net Banking,False,2025,4,2025-04
+ORD-10437,2026-08-04,CUST-1109,Consumer,South,Kochi,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,2564.56,Credit Card,False,2026,8,2026-08
+ORD-11199,2025-10-15,CUST-1210,Small Business,East,Patna,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,670.04,Credit Card,False,2025,10,2025-10
+ORD-10364,2025-02-08,CUST-1256,Small Business,South,Hyderabad,Office Supplies,Notebook Pack,499,1,15.0,424.15,92.83,UPI,False,2025,2,2025-02
+ORD-10229,2025-07-06,CUST-1242,Corporate,South,Kochi,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,319.79,Cash on Delivery,False,2025,7,2025-07
+ORD-10037,2026-11-18,CUST-1226,Consumer,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1358.35,Net Banking,False,2026,11,2026-11
+ORD-10669,2025-01-08,CUST-1177,Small Business,West,Ahmedabad,Fashion,Backpack,1599,3,5.0,4557.15,1524.11,Credit Card,False,2025,1,2025-01
+ORD-10749,2025-10-30,CUST-1288,Corporate,South,Chennai,Office Supplies,Notebook Pack,499,4,5.0,1896.2,528.08,Credit Card,False,2025,10,2025-10
+ORD-11197,2025-03-29,CUST-1287,Corporate,South,Chennai,Office Supplies,Notebook Pack,499,2,10.0,898.2,123.93,Cash on Delivery,False,2025,3,2025-03
+ORD-10374,2025-11-17,CUST-1038,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,3899,4,0.0,15596.0,5832.92,Net Banking,False,2025,11,2025-11
+ORD-10469,2025-11-21,CUST-1057,Corporate,North,Ghaziabad,Fashion,Denim Jacket,2499,3,0.0,7497.0,2196.76,Debit Card,False,2025,11,2025-11
+ORD-10882,2026-09-15,CUST-1149,Small Business,South,Chennai,Office Supplies,Notebook Pack,499,2,5.0,948.1,328.74,UPI,False,2026,9,2026-09
+ORD-11041,2025-08-16,CUST-1296,Small Business,South,Chennai,Electronics,USB-C Hub,1499,1,0.0,1499.0,488.6,UPI,False,2025,8,2025-08
+ORD-11198,2025-03-19,CUST-1036,Small Business,South,Bengaluru,Electronics,USB-C Hub,1499,1,5.0,1424.05,342.15,Debit Card,False,2025,3,2025-03
+ORD-10687,2026-01-25,CUST-1051,Corporate,North,Delhi,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,673.88,Cash on Delivery,False,2026,1,2026-01
+ORD-10032,2025-02-28,CUST-1258,Corporate,North,Jaipur,Electronics,Bluetooth Speaker,3299,1,15.0,2804.15,889.99,Cash on Delivery,False,2025,2,2025-02
+ORD-10639,2025-06-22,CUST-1127,Small Business,West,Pune,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,910.82,Net Banking,False,2025,6,2025-06
+ORD-11055,2026-09-19,CUST-1206,Corporate,West,Pune,Home & Kitchen,Electric Kettle,1299,4,5.0,4936.2,1298.74,Cash on Delivery,False,2026,9,2026-09
+ORD-10194,2026-01-22,CUST-1204,Corporate,South,Bengaluru,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,2376.08,UPI,False,2026,1,2026-01
+ORD-11122,2026-10-26,CUST-1321,Consumer,West,Mumbai,Office Supplies,Ergonomic Chair,8999,2,10.0,16198.2,2914.21,Cash on Delivery,False,2026,10,2026-10
+ORD-10984,2025-06-14,CUST-1227,Consumer,West,Ahmedabad,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,814.75,Credit Card,False,2025,6,2025-06
+ORD-10503,2025-04-25,CUST-1304,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,996.52,Debit Card,False,2025,4,2025-04
+ORD-10915,2025-01-06,CUST-1337,Consumer,East,Bhubaneswar,Fashion,Running Shoes,2999,1,5.0,2849.05,528.9,Debit Card,False,2025,1,2025-01
+ORD-11010,2025-04-14,CUST-1230,Small Business,South,Chennai,Home & Kitchen,Water Purifier Filter,1899,4,15.0,6456.6,720.53,Net Banking,False,2025,4,2025-04
+ORD-10627,2025-07-09,CUST-1328,Corporate,South,Kochi,Electronics,Smart Watch,4999,4,5.0,18996.2,5584.59,Credit Card,False,2025,7,2025-07
+ORD-11163,2025-06-24,CUST-1041,Consumer,North,Jaipur,Office Supplies,Notebook Pack,499,1,20.0,399.2,57.77,Net Banking,False,2025,6,2025-06
+ORD-10800,2025-02-20,CUST-1307,Corporate,Unknown,Ghaziabad,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,839.75,Credit Card,False,2025,2,2025-02
+ORD-10579,2025-08-18,CUST-1001,Small Business,West,Ahmedabad,Electronics,Mechanical Keyboard,3899,1,20.0,3119.2,330.0,Net Banking,False,2025,8,2025-08
+ORD-10160,2025-12-14,CUST-1016,Consumer,Unknown,Pune,Fashion,Backpack,1599,1,20.0,1279.2,151.53,UPI,False,2025,12,2025-12
+ORD-10680,2026-05-17,CUST-1086,Consumer,East,Bhubaneswar,Home & Kitchen,Electric Kettle,1299,3,20.0,3117.6,670.17,UPI,False,2026,5,2026-05
+ORD-10956,2025-06-17,CUST-1032,Consumer,South,Bengaluru,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,205.69,Credit Card,False,2025,6,2025-06
+ORD-11147,2025-08-03,CUST-1214,Corporate,South,Kochi,Electronics,USB-C Hub,1499,5,10.0,6745.5,914.42,Debit Card,False,2025,8,2025-08
+ORD-10162,2025-08-19,CUST-1065,Consumer,South,Bengaluru,Electronics,USB-C Hub,1499,1,15.0,1274.15,385.34,Net Banking,False,2025,8,2025-08
+ORD-10821,2025-08-27,CUST-1040,Corporate,North,Delhi,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,477.29,Debit Card,False,2025,8,2025-08
+ORD-10705,2026-11-20,CUST-1208,Corporate,South,Kochi,Electronics,Smart Watch,4999,1,5.0,4749.05,1043.11,Net Banking,False,2026,11,2026-11
+ORD-11034,2025-07-15,CUST-1006,Small Business,North,Lucknow,Electronics,Mechanical Keyboard,3899,2,0.0,7798.0,2731.67,Cash on Delivery,False,2025,7,2025-07
+ORD-10877,2025-04-21,CUST-1316,Corporate,North,Delhi,Home & Kitchen,Air Fryer,6499,4,5.0,24696.2,7721.76,UPI,False,2025,4,2025-04
+ORD-10895,2025-10-16,CUST-1341,Consumer,West,Mumbai,Home & Kitchen,Air Fryer,6499,1,20.0,5199.2,797.59,Credit Card,False,2025,10,2025-10
+ORD-10913,2026-07-02,CUST-1061,Consumer,East,Guwahati,Electronics,USB-C Hub,1499,1,20.0,1199.2,303.87,Cash on Delivery,False,2026,7,2026-07
+ORD-10152,2026-10-08,CUST-1108,Small Business,East,Patna,Fashion,Running Shoes,2999,1,5.0,2849.05,666.94,Debit Card,False,2026,10,2026-10
+ORD-11083,2026-01-13,CUST-1282,Consumer,North,Ghaziabad,Fashion,Backpack,1599,2,0.0,3198.0,884.08,Cash on Delivery,False,2026,1,2026-01
+ORD-11031,2026-02-15,CUST-1016,Corporate,South,Kochi,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,1668.89,Cash on Delivery,False,2026,2,2026-02
+ORD-10509,2025-03-16,CUST-1255,Corporate,North,Ghaziabad,Electronics,USB-C Hub,1499,1,5.0,1424.05,523.94,Debit Card,False,2025,3,2025-03
+ORD-10111,2025-02-02,CUST-1292,Corporate,West,Surat,Fashion,Running Shoes,2999,5,10.0,13495.5,4767.13,Net Banking,False,2025,2,2025-02
+ORD-10226,2026-09-01,CUST-1252,Small Business,West,Mumbai,Home & Kitchen,Mixer Grinder,3499,1,20.0,2799.2,631.97,Credit Card,False,2026,9,2026-09
+ORD-11094,2026-02-24,CUST-1174,Small Business,South,Bengaluru,Office Supplies,Notebook Pack,499,1,0.0,499.0,206.24,UPI,False,2026,2,2026-02
+ORD-10851,2025-12-29,CUST-1259,Small Business,East,Kolkata,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,478.24,Credit Card,False,2025,12,2025-12
+ORD-10103,2025-10-16,CUST-1213,Consumer,East,Patna,Electronics,USB-C Hub,1499,1,0.0,1499.0,557.27,Credit Card,False,2025,10,2025-10
+ORD-10421,2025-05-07,CUST-1232,Consumer,North,Lucknow,Electronics,Mechanical Keyboard,3899,2,5.0,7408.1,2121.61,Net Banking,False,2025,5,2025-05
+ORD-10419,2026-04-19,CUST-1154,Corporate,East,Kolkata,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,986.13,UPI,False,2026,4,2026-04
+ORD-10967,2026-08-04,CUST-1180,Consumer,North,Delhi,Electronics,Smart Watch,4999,1,0.0,4999.0,1952.06,UPI,False,2026,8,2026-08
+ORD-10624,2025-01-01,CUST-1103,Consumer,South,Hyderabad,Fashion,Backpack,1599,1,10.0,1439.1,435.71,UPI,False,2025,1,2025-01
+ORD-10586,2026-09-26,CUST-1335,Consumer,North,Delhi,Fashion,Backpack,1599,1,0.0,1599.0,418.5,Net Banking,False,2026,9,2026-09
+ORD-11077,2025-12-22,CUST-1076,Consumer,East,Guwahati,Office Supplies,Notebook Pack,499,5,0.0,2495.0,693.49,Cash on Delivery,False,2025,12,2025-12
+ORD-10919,2025-01-04,CUST-1197,Corporate,South,Bengaluru,Electronics,USB-C Hub,1499,1,15.0,1274.15,229.09,Debit Card,False,2025,1,2025-01
+ORD-10672,2026-11-07,CUST-1311,Consumer,North,Delhi,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,479.15,Credit Card,False,2026,11,2026-11
+ORD-10119,2026-09-05,CUST-1072,Consumer,North,Lucknow,Fashion,Cotton T-Shirt,799,1,0.0,799.0,246.4,Net Banking,False,2026,9,2026-09
+ORD-10053,2025-12-12,CUST-1020,Corporate,North,Delhi,Fashion,Running Shoes,2999,3,10.0,8097.3,1555.85,UPI,False,2025,12,2025-12
+ORD-10151,2026-07-28,CUST-1163,Corporate,West,Pune,Electronics,USB-C Hub,1499,1,0.0,1499.0,414.0,UPI,False,2026,7,2026-07
+ORD-10403,2025-04-13,CUST-1087,Consumer,South,Chennai,Fashion,Running Shoes,2999,1,10.0,2699.1,922.82,Credit Card,False,2025,4,2025-04
+ORD-10207,2026-02-07,CUST-1175,Small Business,North,Jaipur,Home & Kitchen,Air Fryer,6499,4,15.0,22096.6,3505.05,Cash on Delivery,False,2026,2,2026-02
+ORD-11151,2026-11-01,CUST-1327,Small Business,South,Bengaluru,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,982.75,Credit Card,False,2026,11,2026-11
+ORD-10658,2026-01-08,CUST-1229,Corporate,North,Lucknow,Office Supplies,Notebook Pack,499,2,10.0,898.2,203.3,Debit Card,False,2026,1,2026-01
+ORD-11113,2026-01-21,CUST-1252,Corporate,South,Chennai,Electronics,USB-C Hub,1499,1,0.0,1499.0,391.06,Debit Card,False,2026,1,2026-01
+ORD-10232,2025-12-15,CUST-1327,Consumer,West,Pune,Home & Kitchen,Mixer Grinder,3499,5,5.0,16620.25,4679.14,Debit Card,False,2025,12,2025-12
+ORD-10008,2026-04-12,CUST-1296,Small Business,North,Jaipur,Electronics,USB-C Hub,1499,2,0.0,2998.0,1025.74,Net Banking,False,2026,4,2026-04
+ORD-11014,2026-08-02,CUST-1207,Small Business,South,Chennai,Office Supplies,Desk Lamp,1199,3,0.0,3597.0,859.97,UPI,False,2026,8,2026-08
+ORD-10159,2026-05-21,CUST-1041,Small Business,North,Lucknow,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,903.76,Net Banking,False,2026,5,2026-05
+ORD-10036,2025-07-09,CUST-1007,Consumer,North,Ghaziabad,Office Supplies,Notebook Pack,499,5,10.0,2245.5,733.49,Debit Card,False,2025,7,2025-07
+ORD-10452,2025-08-06,CUST-1175,Corporate,South,Hyderabad,Fashion,Denim Jacket,2499,3,20.0,5997.6,251.17,Debit Card,False,2025,8,2025-08
+ORD-10651,2025-02-16,CUST-1197,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1197.33,Debit Card,False,2025,2,2025-02
+ORD-10253,2026-07-26,CUST-1118,Small Business,South,Hyderabad,Home & Kitchen,Electric Kettle,1299,1,10.0,1169.1,310.58,UPI,False,2026,7,2026-07
+ORD-10303,2025-01-22,CUST-1138,Small Business,North,Jaipur,Home & Kitchen,Electric Kettle,1299,2,10.0,2338.2,382.2,UPI,False,2025,1,2025-01
+ORD-10896,2026-03-13,CUST-1108,Small Business,West,Surat,Electronics,Smart Watch,4999,5,10.0,22495.5,3943.4,Credit Card,False,2026,3,2026-03
+ORD-11065,2025-12-12,CUST-1205,Consumer,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,0.0,1598.0,456.93,Net Banking,False,2025,12,2025-12
+ORD-10880,2026-04-15,CUST-1282,Small Business,Unknown,Surat,Electronics,Unspecified Product,1499,4,10.0,5396.4,1478.62,Credit Card,False,2026,4,2026-04
+ORD-11149,2025-11-14,CUST-1109,Small Business,North,Delhi,Fashion,Running Shoes,2999,1,0.0,2999.0,899.59,UPI,False,2025,11,2025-11
+ORD-10623,2025-12-27,CUST-1228,Consumer,North,Lucknow,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,212.1,UPI,False,2025,12,2025-12
+ORD-10345,2025-09-13,CUST-1040,Corporate,East,Guwahati,Home & Kitchen,Air Fryer,6499,3,5.0,18522.15,4651.87,Credit Card,False,2025,9,2025-09
+ORD-11047,2025-09-18,CUST-1149,Corporate,South,Chennai,Fashion,Running Shoes,2999,2,0.0,5998.0,1421.82,Credit Card,False,2025,9,2025-09
+ORD-10262,2025-08-21,CUST-1164,Small Business,East,Kolkata,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,798.13,UPI,False,2025,8,2025-08
+ORD-10150,2026-07-11,CUST-1213,Corporate,West,Surat,Office Supplies,Desk Lamp,1199,2,0.0,2398.0,781.19,Debit Card,False,2026,7,2026-07
+ORD-10472,2025-12-02,CUST-1147,Corporate,East,Guwahati,Electronics,USB-C Hub,1499,1,5.0,1424.05,506.7,Credit Card,False,2025,12,2025-12
+ORD-10640,2025-05-29,CUST-1230,Consumer,Unknown,Delhi,Electronics,Mechanical Keyboard,3899,1,5.0,3704.05,1050.25,Debit Card,False,2025,5,2025-05
+ORD-10995,2025-10-23,CUST-1024,Corporate,South,Chennai,Office Supplies,Notebook Pack,499,1,0.0,499.0,183.04,Debit Card,False,2025,10,2025-10
+ORD-11146,2025-05-21,CUST-1187,Small Business,North,Jaipur,Fashion,Backpack,1599,1,0.0,1599.0,560.89,Credit Card,False,2025,5,2025-05
+ORD-10550,2025-05-24,CUST-1180,Corporate,South,Bengaluru,Electronics,Unspecified Product,2499,1,10.0,2249.1,794.77,Net Banking,False,2025,5,2025-05
+ORD-10928,2025-01-26,CUST-1314,Small Business,North,Delhi,Electronics,Wireless Earbuds,2499,1,15.0,2124.15,178.35,Net Banking,False,2025,1,2025-01
+ORD-10488,2025-06-17,CUST-1148,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,2,5.0,9498.1,2461.1,UPI,False,2025,6,2025-06
+ORD-11097,2026-07-21,CUST-1302,Small Business,West,Ahmedabad,Fashion,Cotton T-Shirt,799,3,10.0,2157.3,480.4,Credit Card,False,2026,7,2026-07
+ORD-10146,2025-08-31,CUST-1220,Consumer,North,Lucknow,Office Supplies,Notebook Pack,499,4,0.0,1996.0,635.91,Cash on Delivery,False,2025,8,2025-08
+ORD-10402,2025-01-05,CUST-1093,Consumer,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,5,5.0,18520.25,5830.06,UPI,False,2025,1,2025-01
+ORD-10954,2025-06-21,CUST-1166,Corporate,South,Kochi,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1444.01,Credit Card,False,2025,6,2025-06
+ORD-11141,2026-04-21,CUST-1021,Small Business,West,Surat,Electronics,Bluetooth Speaker,3299,2,0.0,6598.0,1633.55,Debit Card,False,2026,4,2026-04
+ORD-10659,2026-07-20,CUST-1067,Corporate,North,Delhi,Home & Kitchen,Air Fryer,6499,2,15.0,11048.3,1604.27,Cash on Delivery,False,2026,7,2026-07
+ORD-10463,2025-04-10,CUST-1295,Consumer,North,Lucknow,Fashion,Cotton T-Shirt,799,3,0.0,2397.0,793.8,Credit Card,False,2025,4,2025-04
+ORD-10186,2026-11-23,CUST-1092,Small Business,North,Delhi,Home & Kitchen,Mixer Grinder,3499,1,20.0,2799.2,379.5,Cash on Delivery,False,2026,11,2026-11
+ORD-10608,2025-07-01,CUST-1321,Consumer,North,Delhi,Fashion,Backpack,1599,4,10.0,5756.4,1875.28,Debit Card,False,2025,7,2025-07
+ORD-10143,2026-06-09,CUST-1262,Small Business,North,Delhi,Electronics,Bluetooth Speaker,3299,4,5.0,12536.2,3568.69,Net Banking,False,2026,6,2026-06
+ORD-10751,2025-08-17,CUST-1288,Small Business,North,Delhi,Fashion,Cotton T-Shirt,799,4,5.0,3036.2,1133.21,UPI,False,2025,8,2025-08
+ORD-10981,2025-08-17,CUST-1168,Small Business,South,Kochi,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,302.2,UPI,False,2025,8,2025-08
+ORD-10197,2026-09-17,CUST-1075,Small Business,West,Pune,Electronics,Wireless Earbuds,2499,2,0.0,4998.0,1412.03,Debit Card,False,2026,9,2026-09
+ORD-10883,2026-01-04,CUST-1274,Small Business,South,Kochi,Electronics,USB-C Hub,1499,2,10.0,2698.2,582.14,UPI,False,2026,1,2026-01
+ORD-10279,2025-08-15,CUST-1115,Corporate,South,Chennai,Electronics,Smart Watch,4999,4,0.0,19996.0,5860.27,UPI,False,2025,8,2025-08
+ORD-10293,2026-01-27,CUST-1269,Small Business,South,Chennai,Office Supplies,Ergonomic Chair,8999,2,10.0,16198.2,4654.63,Debit Card,False,2026,1,2026-01
+ORD-11105,2025-11-09,CUST-1316,Small Business,North,Lucknow,Fashion,Denim Jacket,2499,1,20.0,1999.2,255.68,UPI,True,2025,11,2025-11
+ORD-10400,2026-07-26,CUST-1122,Small Business,Unknown,Patna,Electronics,Mechanical Keyboard,3899,2,5.0,7408.1,1705.81,Net Banking,False,2026,7,2026-07
+ORD-10122,2025-01-05,CUST-1101,Corporate,West,Mumbai,Fashion,Cotton T-Shirt,799,1,0.0,799.0,195.49,Net Banking,False,2025,1,2025-01
+ORD-10202,2026-10-04,CUST-1053,Small Business,East,Guwahati,Home & Kitchen,Water Purifier Filter,1899,2,0.0,3798.0,1052.84,Net Banking,False,2026,10,2026-10
+ORD-10835,2026-10-01,CUST-1205,Small Business,South,Bengaluru,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,737.71,Credit Card,False,2026,10,2026-10
+ORD-10246,2026-02-19,CUST-1169,Consumer,West,Ahmedabad,Fashion,Denim Jacket,2499,3,0.0,7497.0,3102.47,UPI,False,2026,2,2026-02
+ORD-11156,2025-10-13,CUST-1063,Small Business,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,227.06,UPI,False,2025,10,2025-10
+ORD-10384,2026-11-29,CUST-1159,Consumer,North,Lucknow,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,435.26,Credit Card,False,2026,11,2026-11
+ORD-10854,2026-05-21,CUST-1336,Small Business,North,Ghaziabad,Electronics,Mechanical Keyboard,3899,2,5.0,7408.1,1386.3,Net Banking,False,2026,5,2026-05
+ORD-10219,2026-02-05,CUST-1226,Consumer,North,Delhi,Home & Kitchen,Water Purifier Filter,1899,4,10.0,6836.4,1006.65,Net Banking,False,2026,2,2026-02
+ORD-10641,2025-03-21,CUST-1263,Small Business,South,Hyderabad,Home & Kitchen,Water Purifier Filter,1899,1,5.0,1804.05,543.31,Cash on Delivery,False,2025,3,2025-03
+ORD-10001,2026-03-12,CUST-1303,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1263.29,Net Banking,False,2026,3,2026-03
+ORD-10112,2025-02-17,CUST-1140,Small Business,East,Kolkata,Office Supplies,Notebook Pack,499,1,20.0,399.2,30.07,Credit Card,False,2025,2,2025-02
+ORD-10698,2025-05-26,CUST-1150,Corporate,West,Surat,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,608.36,Net Banking,False,2025,5,2025-05
+ORD-10951,2025-01-10,CUST-1050,Corporate,South,Bengaluru,Electronics,USB-C Hub,1499,3,0.0,4497.0,1456.32,Net Banking,False,2025,1,2025-01
+ORD-10441,2026-10-18,CUST-1341,Small Business,East,Guwahati,Home & Kitchen,Electric Kettle,1299,1,0.0,1299.0,291.87,Cash on Delivery,False,2026,10,2026-10
+ORD-10663,2025-01-12,CUST-1096,Consumer,North,Lucknow,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,606.8,Credit Card,False,2025,1,2025-01
+ORD-11112,2025-03-16,CUST-1027,Consumer,North,Lucknow,Office Supplies,Ergonomic Chair,8999,2,10.0,16198.2,2937.54,Net Banking,False,2025,3,2025-03
+ORD-10317,2026-03-29,CUST-1130,Small Business,West,Ahmedabad,Fashion,Backpack,1599,3,0.0,4797.0,1935.36,Debit Card,False,2026,3,2026-03
+ORD-10648,2026-06-16,CUST-1310,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,448.97,UPI,False,2026,6,2026-06
+ORD-10709,2025-04-09,CUST-1320,Small Business,North,Ghaziabad,Electronics,Bluetooth Speaker,3299,2,5.0,6268.1,1734.73,UPI,False,2025,4,2025-04
+ORD-10972,2026-04-04,CUST-1100,Corporate,South,Kochi,Home & Kitchen,Air Fryer,6499,1,0.0,6499.0,2510.91,Cash on Delivery,False,2026,4,2026-04
+ORD-10632,2026-02-13,CUST-1306,Small Business,East,Kolkata,Fashion,Denim Jacket,2499,5,10.0,11245.5,2765.19,Cash on Delivery,False,2026,2,2026-02
+ORD-11188,2025-08-27,CUST-1300,Corporate,South,Kochi,Office Supplies,Desk Lamp,1199,2,15.0,2038.3,568.73,Credit Card,False,2025,8,2025-08
+ORD-10795,2026-10-29,CUST-1016,Consumer,North,Delhi,Home & Kitchen,Electric Kettle,1299,4,5.0,4936.2,1729.3,Cash on Delivery,False,2026,10,2026-10
+ORD-10645,2026-11-07,CUST-1222,Corporate,South,Kochi,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,935.66,UPI,False,2026,11,2026-11
+ORD-11012,2025-07-17,CUST-1298,Consumer,East,Kolkata,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,528.56,Debit Card,False,2025,7,2025-07
+ORD-10556,2026-04-29,CUST-1133,Small Business,North,Lucknow,Electronics,USB-C Hub,1499,3,0.0,4497.0,1163.13,Credit Card,False,2026,4,2026-04
+ORD-10681,2025-05-25,CUST-1089,Corporate,South,Chennai,Electronics,Mechanical Keyboard,3899,3,0.0,11697.0,3378.09,Net Banking,False,2025,5,2025-05
+ORD-10577,2026-05-07,CUST-1103,Consumer,West,Pune,Electronics,Bluetooth Speaker,3299,4,0.0,13196.0,5536.19,Credit Card,False,2026,5,2026-05
+ORD-10524,2025-07-09,CUST-1044,Small Business,North,Delhi,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,2471.35,Credit Card,False,2025,7,2025-07
+ORD-11059,2026-10-22,CUST-1235,Consumer,South,Chennai,Fashion,Backpack,1599,2,0.0,3198.0,867.62,UPI,False,2026,10,2026-10
+ORD-10540,2026-01-31,CUST-1167,Consumer,North,Jaipur,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,1085.74,Cash on Delivery,False,2026,1,2026-01
+ORD-10748,2026-09-16,CUST-1222,Consumer,South,Hyderabad,Fashion,Cotton T-Shirt,799,2,15.0,1358.3,300.42,UPI,False,2026,9,2026-09
+ORD-10484,2026-09-05,CUST-1271,Consumer,West,Surat,Home & Kitchen,Mixer Grinder,3499,4,0.0,13996.0,5158.75,Debit Card,False,2026,9,2026-09
+ORD-10095,2026-04-17,CUST-1310,Corporate,West,Mumbai,Home & Kitchen,Air Fryer,6499,4,5.0,24696.2,6466.49,Cash on Delivery,False,2026,4,2026-04
+ORD-11020,2025-01-15,CUST-1319,Consumer,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,2,20.0,5278.4,1376.71,Debit Card,False,2025,1,2025-01
+ORD-10563,2026-11-24,CUST-1281,Small Business,West,Pune,Office Supplies,Notebook Pack,499,1,10.0,449.1,61.63,Net Banking,False,2026,11,2026-11
+ORD-10742,2025-11-02,CUST-1093,Consumer,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,10.0,1709.1,579.41,Net Banking,False,2025,11,2025-11
+ORD-10863,2025-03-27,CUST-1282,Corporate,North,Jaipur,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,984.66,Cash on Delivery,False,2025,3,2025-03
+ORD-10891,2025-11-16,CUST-1257,Corporate,North,Delhi,Fashion,Running Shoes,2999,2,0.0,5998.0,2369.57,Debit Card,False,2025,11,2025-11
+ORD-11038,2026-09-27,CUST-1218,Consumer,North,Lucknow,Electronics,Mechanical Keyboard,3899,5,15.0,16570.75,4153.95,Net Banking,False,2026,9,2026-09
+ORD-10206,2026-01-20,CUST-1112,Small Business,West,Surat,Home & Kitchen,Electric Kettle,1299,4,5.0,4936.2,976.91,Cash on Delivery,False,2026,1,2026-01
+ORD-10392,2025-11-01,CUST-1046,Small Business,South,Hyderabad,Electronics,Bluetooth Speaker,3299,2,15.0,5608.3,467.71,UPI,False,2025,11,2025-11
+ORD-10794,2025-07-14,CUST-1197,Corporate,West,Surat,Office Supplies,Notebook Pack,499,2,15.0,848.3,244.49,Credit Card,False,2025,7,2025-07
+ORD-10870,2025-01-25,CUST-1204,Corporate,North,Jaipur,Electronics,USB-C Hub,1499,1,15.0,1274.15,395.04,Cash on Delivery,False,2025,1,2025-01
+ORD-10397,2026-09-05,CUST-1275,Corporate,East,Bhubaneswar,Electronics,Bluetooth Speaker,3299,2,15.0,5608.3,1726.59,Net Banking,False,2026,9,2026-09
+ORD-10766,2025-12-01,CUST-1325,Corporate,South,Hyderabad,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,986.4,Net Banking,False,2025,12,2025-12
+ORD-11116,2026-02-22,CUST-1039,Corporate,North,Ghaziabad,Fashion,Denim Jacket,2499,2,10.0,4498.2,920.32,Net Banking,False,2026,2,2026-02
+ORD-11028,2026-07-04,CUST-1013,Small Business,North,Ghaziabad,Electronics,Smart Watch,4999,2,0.0,9998.0,2255.22,Net Banking,False,2026,7,2026-07
+ORD-10642,2025-08-01,CUST-1173,Corporate,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,2,5.0,2468.1,873.34,UPI,False,2025,8,2025-08
+ORD-10612,2025-02-08,CUST-1180,Consumer,North,Ghaziabad,Fashion,Denim Jacket,2499,4,10.0,8996.4,1554.06,Cash on Delivery,False,2025,2,2025-02
+ORD-10960,2025-11-15,CUST-1334,Consumer,Unknown,Pune,Electronics,Bluetooth Speaker,3299,3,15.0,8412.45,2336.56,Cash on Delivery,False,2025,11,2025-11
+ORD-10725,2026-04-02,CUST-1077,Consumer,East,Patna,Electronics,USB-C Hub,1499,2,0.0,2998.0,1227.11,Credit Card,False,2026,4,2026-04
+ORD-10683,2026-04-06,CUST-1141,Consumer,East,Patna,Fashion,Cotton T-Shirt,799,2,5.0,1518.1,482.69,Cash on Delivery,False,2026,4,2026-04
+ORD-10098,2026-05-14,CUST-1130,Corporate,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,1,10.0,3149.1,797.91,Debit Card,False,2026,5,2026-05
+ORD-10804,2026-08-27,CUST-1283,Consumer,East,Guwahati,Fashion,Running Shoes,2999,2,5.0,5698.1,2217.72,Net Banking,False,2026,8,2026-08
+ORD-10406,2025-02-16,CUST-1032,Corporate,West,Ahmedabad,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,773.03,UPI,False,2025,2,2025-02
+ORD-10502,2026-02-22,CUST-1051,Corporate,South,Kochi,Office Supplies,Desk Lamp,1199,1,5.0,1139.05,266.02,Cash on Delivery,False,2026,2,2026-02
+ORD-11071,2026-09-08,CUST-1316,Consumer,North,Lucknow,Home & Kitchen,Electric Kettle,1299,1,5.0,1234.05,295.64,Net Banking,False,2026,9,2026-09
+ORD-11056,2025-10-19,CUST-1282,Corporate,South,Bengaluru,Fashion,Running Shoes,2999,2,5.0,5698.1,1396.69,Cash on Delivery,False,2025,10,2025-10
+ORD-10929,2026-03-11,CUST-1259,Small Business,East,Kolkata,Electronics,USB-C Hub,1499,1,15.0,1274.15,230.14,Credit Card,False,2026,3,2026-03
+ORD-10779,2025-02-22,CUST-1158,Consumer,South,Kochi,Electronics,Smart Watch,4999,1,0.0,4999.0,1936.0,Debit Card,False,2025,2,2025-02
+ORD-10200,2025-04-23,CUST-1233,Corporate,West,Pune,Electronics,Bluetooth Speaker,3299,1,5.0,3134.05,664.93,Cash on Delivery,False,2025,4,2025-04
+ORD-10134,2026-07-18,CUST-1184,Small Business,North,Ghaziabad,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,6287.5,Net Banking,False,2026,7,2026-07
+ORD-11051,2026-11-16,CUST-1101,Corporate,South,Kochi,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,845.54,Credit Card,False,2026,11,2026-11
+ORD-10040,2025-09-01,CUST-1320,Consumer,North,Jaipur,Electronics,Smart Watch,4999,4,0.0,19996.0,7546.07,UPI,False,2025,9,2025-09
+ORD-11017,2026-07-08,CUST-1156,Consumer,East,Guwahati,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,803.61,Credit Card,False,2026,7,2026-07
+ORD-10230,2025-11-22,CUST-1171,Consumer,South,Bengaluru,Fashion,Cotton T-Shirt,799,1,20.0,639.2,139.24,Credit Card,False,2025,11,2025-11
+ORD-10378,2026-04-16,CUST-1095,Consumer,South,Kochi,Fashion,Denim Jacket,2499,1,10.0,2249.1,537.98,UPI,False,2026,4,2026-04
+ORD-10288,2025-06-10,CUST-1221,Small Business,North,Ghaziabad,Home & Kitchen,Electric Kettle,1299,1,20.0,1039.2,140.54,Debit Card,False,2025,6,2025-06
+ORD-10418,2025-12-12,CUST-1226,Consumer,West,Mumbai,Home & Kitchen,Air Fryer,6499,1,15.0,5524.15,743.73,UPI,False,2025,12,2025-12
+ORD-10391,2025-12-08,CUST-1089,Small Business,South,Chennai,Fashion,Denim Jacket,2499,1,10.0,2249.1,605.39,UPI,False,2025,12,2025-12
+ORD-10592,2025-12-05,CUST-1162,Consumer,North,Delhi,Fashion,Backpack,1599,1,10.0,1439.1,197.08,Debit Card,False,2025,12,2025-12
+ORD-11086,2026-04-07,CUST-1113,Consumer,North,Lucknow,Electronics,Bluetooth Speaker,3299,4,0.0,13196.0,4108.65,Cash on Delivery,False,2026,4,2026-04
+ORD-10647,2026-10-21,CUST-1288,Consumer,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,5.0,3324.05,983.61,UPI,False,2026,10,2026-10
+ORD-10520,2026-07-02,CUST-1234,Consumer,South,Hyderabad,Home & Kitchen,Mixer Grinder,3499,1,20.0,2799.2,608.56,Credit Card,True,2026,7,2026-07
+ORD-10064,2026-07-16,CUST-1008,Corporate,South,Hyderabad,Electronics,USB-C Hub,1499,1,20.0,1199.2,110.06,Cash on Delivery,False,2026,7,2026-07
+ORD-10014,2025-04-10,CUST-1026,Small Business,East,Patna,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,266.74,Credit Card,False,2025,4,2025-04
+ORD-11064,2025-01-23,CUST-1126,Small Business,South,Bengaluru,Fashion,Backpack,1599,2,5.0,3038.1,785.45,Net Banking,False,2025,1,2025-01
+ORD-10492,2026-02-01,CUST-1322,Corporate,West,Surat,Fashion,Cotton T-Shirt,799,2,10.0,1438.2,277.65,Debit Card,False,2026,2,2026-02
+ORD-10379,2025-05-23,CUST-1260,Small Business,South,Kochi,Electronics,Mechanical Keyboard,3899,3,10.0,10527.3,2333.62,Credit Card,False,2025,5,2025-05
+ORD-10187,2025-04-23,CUST-1104,Corporate,South,Hyderabad,Fashion,Cotton T-Shirt,799,1,20.0,639.2,35.11,UPI,False,2025,4,2025-04
+ORD-10763,2025-09-06,CUST-1222,Small Business,South,Kochi,Fashion,Cotton T-Shirt,799,1,5.0,759.05,250.16,Credit Card,False,2025,9,2025-09
+ORD-10216,2025-07-22,CUST-1170,Small Business,South,Kochi,Fashion,Cotton T-Shirt,799,1,15.0,679.15,123.79,UPI,False,2025,7,2025-07
+ORD-10791,2026-11-27,CUST-1077,Small Business,North,Lucknow,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,793.3,Debit Card,False,2026,11,2026-11
+ORD-11076,2026-04-05,CUST-1321,Small Business,South,Hyderabad,Fashion,Running Shoes,2999,5,0.0,14995.0,6253.07,UPI,False,2026,4,2026-04
+ORD-10878,2025-08-16,CUST-1216,Small Business,East,Patna,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,508.6,Debit Card,False,2025,8,2025-08
+ORD-10337,2025-10-29,CUST-1288,Consumer,West,Surat,Home & Kitchen,Air Fryer,6499,1,20.0,5199.2,1416.41,UPI,False,2025,10,2025-10
+ORD-10719,2026-11-08,CUST-1331,Corporate,North,Delhi,Electronics,Smart Watch,4999,1,5.0,4749.05,906.62,Net Banking,False,2026,11,2026-11
+ORD-10295,2025-07-14,CUST-1239,Small Business,South,Chennai,Home & Kitchen,Electric Kettle,1299,3,0.0,3897.0,1097.12,Debit Card,False,2025,7,2025-07
+ORD-11016,2025-06-28,CUST-1100,Consumer,East,Kolkata,Office Supplies,Ergonomic Chair,8999,3,0.0,26997.0,5947.86,UPI,False,2025,6,2025-06
+ORD-10455,2025-12-07,CUST-1001,Corporate,North,Lucknow,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,2800.03,Net Banking,True,2025,12,2025-12
+ORD-10815,2025-03-19,CUST-1210,Corporate,East,Guwahati,Home & Kitchen,Air Fryer,6499,3,5.0,18522.15,3771.36,Credit Card,False,2025,3,2025-03
+ORD-10269,2025-02-23,CUST-1182,Consumer,East,Kolkata,Office Supplies,Desk Lamp,1199,3,0.0,3597.0,888.32,UPI,False,2025,2,2025-02
+ORD-10201,2025-01-02,CUST-1032,Corporate,North,Jaipur,Home & Kitchen,Air Fryer,6499,3,0.0,19497.0,5381.99,Credit Card,False,2025,1,2025-01
+ORD-10161,2026-04-18,CUST-1304,Consumer,North,Lucknow,Home & Kitchen,Water Purifier Filter,1899,3,5.0,5412.15,1357.22,Debit Card,False,2026,4,2026-04
+ORD-10729,2026-03-22,CUST-1301,Corporate,West,Surat,Fashion,Denim Jacket,2499,1,10.0,2249.1,348.45,Net Banking,False,2026,3,2026-03
+ORD-10401,2026-09-12,CUST-1054,Consumer,West,Ahmedabad,Fashion,Backpack,1599,2,20.0,2558.4,461.89,Debit Card,False,2026,9,2026-09
+ORD-10702,2025-10-09,CUST-1188,Small Business,East,Kolkata,Home & Kitchen,Air Fryer,6499,3,10.0,17547.3,2798.97,Debit Card,False,2025,10,2025-10
+ORD-11129,2025-03-04,CUST-1328,Consumer,East,Patna,Home & Kitchen,Air Fryer,6499,2,10.0,11698.2,1582.03,Net Banking,False,2025,3,2025-03
+ORD-10565,2025-07-05,CUST-1218,Consumer,West,Pune,Electronics,USB-C Hub,1499,1,20.0,1199.2,221.83,Cash on Delivery,False,2025,7,2025-07
+ORD-11021,2026-09-15,CUST-1067,Consumer,South,Hyderabad,Fashion,Denim Jacket,2499,2,15.0,4248.3,437.34,Credit Card,False,2026,9,2026-09
+ORD-11025,2025-08-19,CUST-1134,Consumer,East,Patna,Electronics,USB-C Hub,1499,2,10.0,2698.2,874.49,Cash on Delivery,False,2025,8,2025-08
+ORD-11104,2026-03-12,CUST-1014,Corporate,East,Patna,Office Supplies,Notebook Pack,499,4,15.0,1696.6,285.19,Debit Card,False,2026,3,2026-03
+ORD-10205,2025-08-13,CUST-1107,Small Business,South,Chennai,Electronics,Wireless Earbuds,2499,1,20.0,1999.2,136.59,UPI,False,2025,8,2025-08
+ORD-10034,2026-11-13,CUST-1319,Small Business,North,Delhi,Fashion,Backpack,1599,1,0.0,1599.0,533.35,Cash on Delivery,False,2026,11,2026-11
+ORD-10775,2025-11-26,CUST-1017,Consumer,North,Jaipur,Office Supplies,Notebook Pack,499,4,5.0,1896.2,461.53,Debit Card,False,2025,11,2025-11
+ORD-10508,2026-05-08,CUST-1018,Consumer,North,Jaipur,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,868.0,Cash on Delivery,False,2026,5,2026-05
+ORD-10091,2026-06-05,CUST-1331,Small Business,North,Delhi,Electronics,USB-C Hub,1499,1,0.0,1499.0,348.68,Net Banking,False,2026,6,2026-06
+ORD-10897,2026-10-24,CUST-1235,Consumer,East,Patna,Office Supplies,Ergonomic Chair,8999,1,10.0,8099.1,1379.77,Cash on Delivery,False,2026,10,2026-10
+ORD-10564,2025-02-11,CUST-1188,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,3899,2,15.0,6628.3,766.81,Cash on Delivery,False,2025,2,2025-02
+ORD-10776,2026-05-23,CUST-1113,Small Business,North,Delhi,Fashion,Running Shoes,2999,2,20.0,4798.4,924.51,Net Banking,False,2026,5,2026-05
+ORD-10241,2026-07-05,CUST-1239,Consumer,South,Hyderabad,Office Supplies,Desk Lamp,1199,2,20.0,1918.4,419.99,Cash on Delivery,False,2026,7,2026-07
+ORD-10013,2026-01-08,CUST-1149,Consumer,West,Ahmedabad,Home & Kitchen,Water Purifier Filter,1899,2,15.0,3228.3,469.26,Cash on Delivery,False,2026,1,2026-01
+ORD-10315,2025-10-11,CUST-1296,Small Business,South,Chennai,Office Supplies,Notebook Pack,499,1,20.0,399.2,34.0,Debit Card,False,2025,10,2025-10
+ORD-10600,2025-11-23,CUST-1072,Corporate,South,Bengaluru,Office Supplies,Desk Lamp,1199,1,10.0,1079.1,243.1,UPI,False,2025,11,2025-11
+ORD-10387,2025-05-05,CUST-1123,Small Business,West,Mumbai,Electronics,USB-C Hub,1499,2,20.0,2398.4,482.18,Cash on Delivery,False,2025,5,2025-05
+ORD-10166,2026-01-12,CUST-1142,Small Business,West,Ahmedabad,Electronics,Wireless Earbuds,2499,1,5.0,2374.05,613.49,Cash on Delivery,False,2026,1,2026-01
+ORD-10840,2025-03-19,CUST-1107,Corporate,South,Bengaluru,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,797.74,Cash on Delivery,False,2025,3,2025-03
+ORD-10020,2026-05-07,CUST-1340,Consumer,South,Bengaluru,Home & Kitchen,Water Purifier Filter,1899,4,20.0,6076.8,503.96,UPI,False,2026,5,2026-05
+ORD-10646,2025-08-15,CUST-1111,Corporate,East,Kolkata,Home & Kitchen,Electric Kettle,1299,5,10.0,5845.5,1270.5,Net Banking,False,2025,8,2025-08
+ORD-11154,2026-03-05,CUST-1212,Consumer,West,Pune,Fashion,Cotton T-Shirt,799,2,0.0,1598.0,592.39,Debit Card,False,2026,3,2026-03
+ORD-10831,2026-09-17,CUST-1231,Consumer,South,Hyderabad,Fashion,Backpack,1599,2,15.0,2718.3,710.45,Debit Card,False,2026,9,2026-09
+ORD-10562,2025-04-19,CUST-1066,Small Business,East,Patna,Fashion,Denim Jacket,2499,1,5.0,2374.05,750.81,Net Banking,False,2025,4,2025-04
+ORD-11187,2025-02-23,CUST-1249,Corporate,West,Ahmedabad,Fashion,Running Shoes,2999,1,5.0,2849.05,751.34,Cash on Delivery,False,2025,2,2025-02
+ORD-10686,2025-09-10,CUST-1186,Consumer,North,Jaipur,Fashion,Cotton T-Shirt,799,4,0.0,3196.0,786.51,Cash on Delivery,False,2025,9,2025-09
+ORD-10957,2026-10-04,CUST-1119,Consumer,West,Pune,Home & Kitchen,Air Fryer,6499,2,5.0,12348.1,4486.01,Debit Card,False,2026,10,2026-10
+ORD-10189,2026-03-18,CUST-1005,Consumer,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3499,3,0.0,10497.0,2749.14,Net Banking,False,2026,3,2026-03
+ORD-10975,2026-07-01,CUST-1061,Consumer,West,Mumbai,Office Supplies,Ergonomic Chair,8999,2,0.0,17998.0,7410.76,UPI,True,2026,7,2026-07
+ORD-10699,2025-08-12,CUST-1272,Consumer,North,Jaipur,Home & Kitchen,Mixer Grinder,3499,2,0.0,6998.0,2283.3,Debit Card,False,2025,8,2025-08
+ORD-10510,2026-02-17,CUST-1088,Small Business,East,Patna,Home & Kitchen,Electric Kettle,1299,2,0.0,2598.0,886.39,Net Banking,False,2026,2,2026-02
+ORD-11082,2026-08-27,CUST-1304,Consumer,North,Jaipur,Fashion,Backpack,1599,1,0.0,1599.0,494.89,Net Banking,False,2026,8,2026-08
+ORD-10474,2026-05-12,CUST-1044,Small Business,North,Ghaziabad,Electronics,Wireless Earbuds,2499,1,0.0,2499.0,571.95,Credit Card,False,2026,5,2026-05
+ORD-10856,2025-07-11,CUST-1228,Small Business,East,Kolkata,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,499.44,Net Banking,False,2025,7,2025-07
+ORD-10747,2026-02-05,CUST-1231,Corporate,West,Pune,Fashion,Running Shoes,2999,2,15.0,5098.3,654.53,Cash on Delivery,False,2026,2,2026-02
+ORD-10252,2026-09-16,CUST-1012,Corporate,West,Ahmedabad,Office Supplies,Desk Lamp,1199,1,0.0,1199.0,458.76,Cash on Delivery,False,2026,9,2026-09
+ORD-10021,2026-02-18,CUST-1153,Consumer,North,Jaipur,Home & Kitchen,Water Purifier Filter,1899,1,0.0,1899.0,708.86,Cash on Delivery,False,2026,2,2026-02
+ORD-10459,2025-09-11,CUST-1165,Consumer,East,Kolkata,Office Supplies,Ergonomic Chair,8999,1,0.0,8999.0,3102.11,Cash on Delivery,False,2025,9,2025-09
+ORD-11184,2025-11-09,CUST-1221,Small Business,North,Delhi,Home & Kitchen,Mixer Grinder,3499,3,0.0,10497.0,3303.11,Net Banking,False,2025,11,2025-11
+ORD-10276,2026-02-26,CUST-1150,Consumer,West,Mumbai,Electronics,USB-C Hub,1499,1,5.0,1424.05,403.79,Cash on Delivery,False,2026,2,2026-02
+ORD-10955,2025-01-13,CUST-1116,Consumer,West,Ahmedabad,Electronics,USB-C Hub,1499,2,20.0,2398.4,630.08,Credit Card,False,2025,1,2025-01
+ORD-10385,2026-07-29,CUST-1334,Consumer,North,Lucknow,Home & Kitchen,Water Purifier Filter,1899,2,5.0,3608.1,1352.55,Credit Card,False,2026,7,2026-07
+ORD-10805,2026-11-13,CUST-1005,Small Business,East,Guwahati,Electronics,USB-C Hub,1499,2,0.0,2998.0,1144.03,Credit Card,False,2026,11,2026-11
+ORD-10343,2025-09-10,CUST-1294,Consumer,South,Chennai,Electronics,Smart Watch,4999,2,15.0,8498.3,1054.8,Credit Card,False,2025,9,2025-09
+ORD-10769,2026-07-17,CUST-1131,Consumer,South,Kochi,Electronics,Wireless Earbuds,2499,1,10.0,2249.1,505.96,Debit Card,False,2026,7,2026-07
+ORD-10130,2026-04-06,CUST-1035,Corporate,North,Jaipur,Electronics,USB-C Hub,1499,2,20.0,2398.4,190.32,Credit Card,True,2026,4,2026-04
+ORD-10871,2026-08-03,CUST-1138,Corporate,South,Kochi,Fashion,Running Shoes,2999,1,10.0,2699.1,545.25,Cash on Delivery,False,2026,8,2026-08
+ORD-11123,2025-01-25,CUST-1120,Consumer,East,Bhubaneswar,Home & Kitchen,Electric Kettle,1299,5,0.0,6495.0,2277.09,UPI,False,2025,1,2025-01
+ORD-10087,2025-02-10,CUST-1286,Corporate,South,Hyderabad,Electronics,Smart Watch,4999,5,10.0,22495.5,5210.04,Net Banking,False,2025,2,2025-02
+ORD-10330,2026-01-08,CUST-1094,Consumer,East,Kolkata,Fashion,Unspecified Product,2999,2,5.0,5698.1,1410.25,UPI,False,2026,1,2026-01
+ORD-10466,2026-10-21,CUST-1328,Consumer,South,Hyderabad,Electronics,Smart Watch,4999,1,15.0,4249.15,1012.47,UPI,False,2026,10,2026-10
+ORD-10121,2026-10-05,CUST-1054,Consumer,North,Delhi,Home & Kitchen,Air Fryer,6499,2,0.0,12998.0,3480.89,UPI,False,2026,10,2026-10
+ORD-11044,2025-01-15,CUST-1065,Small Business,South,Kochi,Home & Kitchen,Mixer Grinder,3499,1,15.0,2974.15,835.64,Net Banking,False,2025,1,2025-01
+ORD-11095,2025-07-01,CUST-1306,Consumer,East,Kolkata,Home & Kitchen,Air Fryer,6499,4,15.0,22096.6,6252.49,Cash on Delivery,False,2025,7,2025-07
+ORD-11130,2026-10-24,CUST-1099,Small Business,East,Patna,Electronics,Bluetooth Speaker,3299,1,10.0,2969.1,736.31,Net Banking,False,2026,10,2026-10
+ORD-10860,2025-02-08,CUST-1035,Consumer,South,Chennai,Electronics,Bluetooth Speaker,3299,1,0.0,3299.0,918.76,Net Banking,False,2025,2,2025-02
+ORD-11126,2025-06-10,CUST-1016,Consumer,North,Ghaziabad,Home & Kitchen,Mixer Grinder,3499,1,0.0,3499.0,1256.67,Cash on Delivery,False,2025,6,2025-06
